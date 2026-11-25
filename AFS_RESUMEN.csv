@@ -1,0 +1,13 @@
+﻿archivo;tamano_bytes;afs_valido;entradas;primer_offset;adx;wesys;otros;errores
+rs0e_e.img;575899648;True;10454;0x14800;10453;0;0;
+rs0e_f.img;453480448;True;9521;0x13000;9520;0;0;
+rs0e_g.img;572393472;True;9606;0x13000;9605;0;0;
+rs0e_i.img;432582656;True;7185;0xe800;7184;0;0;
+rs0e_j.img;1029638144;True;39226;0x4d000;39225;0;0;
+rs0e_s.img;509198336;True;9566;0x13000;9565;0;0;
+rv0c_e.img;8833024;True;109;0x800;0;108;0;
+rv0c_f.img;8855552;True;109;0x800;0;108;0;
+rv0c_g.img;8853504;True;109;0x800;0;108;0;
+rv0c_i.img;8845312;True;109;0x800;0;108;0;
+rv0c_q.img;8847360;True;109;0x800;0;108;0;
+rv0c_s.img;8845312;True;109;0x800;0;108;0;

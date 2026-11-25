@@ -1,0 +1,142 @@
+AUDITORIA PES 2009 / WINNING ELEVEN 2009
+Modo: SOLO LECTURA
+Fecha: 2026-11-22T21:52:03.801152
+Carpeta: C:\Program Files (x86)\KONAMI\Pro Evolution Soccer 2009\img
+
+--------------------------------------------------
+archivo: rs0e_e.img
+tamano_bytes: 575899648
+afs_valido: True
+entradas: 10454
+primer_offset: 0x14800
+adx: 10453
+wesys: 0
+otros: 0
+errores: 
+
+--------------------------------------------------
+archivo: rs0e_f.img
+tamano_bytes: 453480448
+afs_valido: True
+entradas: 9521
+primer_offset: 0x13000
+adx: 9520
+wesys: 0
+otros: 0
+errores: 
+
+--------------------------------------------------
+archivo: rs0e_g.img
+tamano_bytes: 572393472
+afs_valido: True
+entradas: 9606
+primer_offset: 0x13000
+adx: 9605
+wesys: 0
+otros: 0
+errores: 
+
+--------------------------------------------------
+archivo: rs0e_i.img
+tamano_bytes: 432582656
+afs_valido: True
+entradas: 7185
+primer_offset: 0xe800
+adx: 7184
+wesys: 0
+otros: 0
+errores: 
+
+--------------------------------------------------
+archivo: rs0e_j.img
+tamano_bytes: 1029638144
+afs_valido: True
+entradas: 39226
+primer_offset: 0x4d000
+adx: 39225
+wesys: 0
+otros: 0
+errores: 
+
+--------------------------------------------------
+archivo: rs0e_s.img
+tamano_bytes: 509198336
+afs_valido: True
+entradas: 9566
+primer_offset: 0x13000
+adx: 9565
+wesys: 0
+otros: 0
+errores: 
+
+--------------------------------------------------
+archivo: rv0c_e.img
+tamano_bytes: 8833024
+afs_valido: True
+entradas: 109
+primer_offset: 0x800
+adx: 0
+wesys: 108
+otros: 0
+errores: 
+
+--------------------------------------------------
+archivo: rv0c_f.img
+tamano_bytes: 8855552
+afs_valido: True
+entradas: 109
+primer_offset: 0x800
+adx: 0
+wesys: 108
+otros: 0
+errores: 
+
+--------------------------------------------------
+archivo: rv0c_g.img
+tamano_bytes: 8853504
+afs_valido: True
+entradas: 109
+primer_offset: 0x800
+adx: 0
+wesys: 108
+otros: 0
+errores: 
+
+--------------------------------------------------
+archivo: rv0c_i.img
+tamano_bytes: 8845312
+afs_valido: True
+entradas: 109
+primer_offset: 0x800
+adx: 0
+wesys: 108
+otros: 0
+errores: 
+
+--------------------------------------------------
+archivo: rv0c_q.img
+tamano_bytes: 8847360
+afs_valido: True
+entradas: 109
+primer_offset: 0x800
+adx: 0
+wesys: 108
+otros: 0
+errores: 
+
+--------------------------------------------------
+archivo: rv0c_s.img
+tamano_bytes: 8845312
+afs_valido: True
+entradas: 109
+primer_offset: 0x800
+adx: 0
+wesys: 108
+otros: 0
+errores: 
+
+
+Archivos generados:
+AFS_RESUMEN.csv
+AFS_ENTRADAS.csv
+INFORME.txt

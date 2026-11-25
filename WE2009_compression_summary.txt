@@ -1,0 +1,15 @@
+------------------------------
+GUARDADO: EOPTION01
+Tamaño: 46960
+Candidatos: 3
+Flujos válidos: 0
+------------------------------
+GUARDADO: ML02
+Tamaño: 3740608
+Candidatos: 570
+Flujos válidos: 0
+------------------------------
+GUARDADO: EEDIT01
+Tamaño: 3747344
+Candidatos: 550
+Flujos válidos: 0

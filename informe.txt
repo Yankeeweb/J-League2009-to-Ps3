@@ -1,0 +1,107 @@
+JUEGO: Winning Eleven 2009 (BLJM60098).iso
+FECHA: 2026-11-18 18:26:42.295200
+TOTAL DE ENTRADAS: 59
+
+======================================================================
+ARCHIVOS DE MAYOR TAMAÑO
+======================================================================
+ 1,556,459,520 bytes | PS3_GAME\USRDIR\cv06.img
+ 1,516,216,320 bytes | PS3_GAME\USRDIR\cs0d.img
+ 1,349,322,752 bytes | PS3_GAME\USRDIR\cv09.img
+ 1,029,638,144 bytes | PS3_GAME\USRDIR\rs0e_j.img
+   575,899,648 bytes | PS3_GAME\USRDIR\rs0e_e.img
+   273,618,944 bytes | PS3_GAME\USRDIR\cv03.img
+   227,434,496 bytes | PS3_GAME\USRDIR\we09title.pam
+   181,710,848 bytes | PS3_GAME\USRDIR\cv0f.img
+    65,769,472 bytes | PS3_GAME\USRDIR\pes09cl_A.pam
+    43,841,536 bytes | PS3_GAME\USRDIR\cv08.img
+    43,409,408 bytes | PS3_GAME\USRDIR\cv05.img
+    40,837,120 bytes | PS3_GAME\USRDIR\cv00.img
+    38,199,296 bytes | PS3_GAME\USRDIR\pes09cl_B_HD.pam
+    35,051,520 bytes | PS3_GAME\USRDIR\pes09cl_C.pam
+    24,956,256 bytes | PS3_GAME\USRDIR\EBOOT.BIN
+    21,827,584 bytes | PS3_GAME\USRDIR\pes09ci.pam
+    20,473,856 bytes | PS3_GAME\USRDIR\pes09cl_B.pam
+    16,371,712 bytes | PS3_GAME\USRDIR\pes09intro_B.pam
+    16,369,664 bytes | PS3_GAME\USRDIR\pes09intro_A.pam
+     8,818,688 bytes | PS3_GAME\USRDIR\rv0c_e.img
+     8,810,496 bytes | PS3_GAME\USRDIR\rv0c_j.img
+     7,319,552 bytes | PS3_GAME\USRDIR\pes09eye_K.pam
+     7,317,504 bytes | PS3_GAME\USRDIR\pes09eye_F.pam
+     7,315,456 bytes | PS3_GAME\USRDIR\pes09eye_E.pam
+     7,315,456 bytes | PS3_GAME\USRDIR\pes09eye_G.pam
+     7,315,456 bytes | PS3_GAME\USRDIR\pes09eye_H.pam
+     7,315,456 bytes | PS3_GAME\USRDIR\pes09eye_I.pam
+     7,315,456 bytes | PS3_GAME\USRDIR\pes09eye_J.pam
+     7,313,408 bytes | PS3_GAME\USRDIR\pes09eye_C.pam
+     7,313,408 bytes | PS3_GAME\USRDIR\pes09eye_D.pam
+     6,709,248 bytes | PS3_GAME\USRDIR\cv07.img
+     4,685,824 bytes | PS3_GAME\USRDIR\cv01.img
+     2,662,400 bytes | PS3_GAME\USRDIR\cv0a.img
+     2,151,882 bytes | PS3_GAME\PIC1.PNG
+     1,501,184 bytes | PS3_GAME\USRDIR\cv04.img
+     1,056,768 bytes | PS3_GAME\ICON1.PAM
+       600,064 bytes | PS3_GAME\USRDIR\cv02.img
+       528,384 bytes | PS3_GAME\USRDIR\cv0b.img
+       151,720 bytes | PS3_GAME\SND0.AT3
+        22,178 bytes | PS3_GAME\ICON0.PNG
+         5,120 bytes | PS3_GAME\PS3LOGO.DAT
+         1,536 bytes | PS3_DISC.SFB
+         1,040 bytes | PS3_GAME\PARAM.SFO
+             4 bytes | PS3_GAME\USRDIR\cv00.crc
+             4 bytes | PS3_GAME\USRDIR\cv01.crc
+             4 bytes | PS3_GAME\USRDIR\cv02.crc
+             4 bytes | PS3_GAME\USRDIR\cv03.crc
+             4 bytes | PS3_GAME\USRDIR\cv04.crc
+             4 bytes | PS3_GAME\USRDIR\cv05.crc
+             4 bytes | PS3_GAME\USRDIR\cv06.crc
+             4 bytes | PS3_GAME\USRDIR\cv07.crc
+             4 bytes | PS3_GAME\USRDIR\cv08.crc
+             4 bytes | PS3_GAME\USRDIR\cv09.crc
+             4 bytes | PS3_GAME\USRDIR\cv0a.crc
+             4 bytes | PS3_GAME\USRDIR\cv0b.crc
+             4 bytes | PS3_GAME\USRDIR\rv0c_e.crc
+             4 bytes | PS3_GAME\USRDIR\rv0c_j.crc
+             0 bytes | PS3_GAME
+             0 bytes | PS3_GAME\USRDIR
+
+======================================================================
+ARCHIVOS DE INTERES POTENCIAL
+======================================================================
+ 1,556,459,520 bytes | .img     |                                | PS3_GAME\USRDIR\cv06.img
+ 1,516,216,320 bytes | .img     |                                | PS3_GAME\USRDIR\cs0d.img
+ 1,349,322,752 bytes | .img     |                                | PS3_GAME\USRDIR\cv09.img
+ 1,029,638,144 bytes | .img     |                                | PS3_GAME\USRDIR\rs0e_j.img
+   575,899,648 bytes | .img     |                                | PS3_GAME\USRDIR\rs0e_e.img
+   273,618,944 bytes | .img     |                                | PS3_GAME\USRDIR\cv03.img
+   181,710,848 bytes | .img     |                                | PS3_GAME\USRDIR\cv0f.img
+    43,841,536 bytes | .img     |                                | PS3_GAME\USRDIR\cv08.img
+    43,409,408 bytes | .img     |                                | PS3_GAME\USRDIR\cv05.img
+    40,837,120 bytes | .img     |                                | PS3_GAME\USRDIR\cv00.img
+    24,956,256 bytes | .bin     |                                | PS3_GAME\USRDIR\EBOOT.BIN
+     8,818,688 bytes | .img     |                                | PS3_GAME\USRDIR\rv0c_e.img
+     8,810,496 bytes | .img     |                                | PS3_GAME\USRDIR\rv0c_j.img
+     6,709,248 bytes | .img     |                                | PS3_GAME\USRDIR\cv07.img
+     4,685,824 bytes | .img     |                                | PS3_GAME\USRDIR\cv01.img
+     2,662,400 bytes | .img     |                                | PS3_GAME\USRDIR\cv0a.img
+     2,151,882 bytes | .png     |                                | PS3_GAME\PIC1.PNG
+     1,501,184 bytes | .img     |                                | PS3_GAME\USRDIR\cv04.img
+       600,064 bytes | .img     |                                | PS3_GAME\USRDIR\cv02.img
+       528,384 bytes | .img     |                                | PS3_GAME\USRDIR\cv0b.img
+        22,178 bytes | .png     |                                | PS3_GAME\ICON0.PNG
+         5,120 bytes | .dat     |                                | PS3_GAME\PS3LOGO.DAT
+         1,040 bytes | .sfo     | param                          | PS3_GAME\PARAM.SFO
+
+======================================================================
+RESUMEN DE EXTENSIONES
+======================================================================
+.pam                 18
+.img                 18
+.crc                 14
+[sin extensión]      2
+.png                 2
+.sfb                 1
+.sfo                 1
+.dat                 1
+.at3                 1
+.bin                 1

@@ -1,0 +1,33 @@
+{
+  "generated": "2026-11-19T11:32:30.220230",
+  "mode": "SOLO LECTURA",
+  "results": [
+    {
+      "save": "EOPTION01",
+      "file": "F:\\PS3\\SAVEDATA\\BLJM60098EOPTION01\\DATA.BIN",
+      "file_size": 46960,
+      "file_sha256": "65a36d25dc2227c5d4413b3a37533b875e72d4d2255a9e7adc3f78e6c72d4b96",
+      "candidates_found": 3,
+      "valid_streams": 0,
+      "streams": []
+    },
+    {
+      "save": "ML02",
+      "file": "F:\\PS3\\SAVEDATA\\BLJM60098ML02\\DATA.BIN",
+      "file_size": 3740608,
+      "file_sha256": "9f04d04e8b8ed662813933c6a6c195fa56702a599e8441575e33cf64d67ae06b",
+      "candidates_found": 570,
+      "valid_streams": 0,
+      "streams": []
+    },
+    {
+      "save": "EEDIT01",
+      "file": "F:\\PS3\\SAVEDATA\\BLJM60098EEDIT01\\DATA.BIN",
+      "file_size": 3747344,
+      "file_sha256": "f738cd553e2e40ffdc27ba5a89fd5f654ba2f1b5b353046b27a76ca6632fbd88",
+      "candidates_found": 550,
+      "valid_streams": 0,
+      "streams": []
+    }
+  ]
+}
