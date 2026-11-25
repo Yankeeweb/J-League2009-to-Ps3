@@ -1,0 +1,188 @@
+ARCHIVO: World Soccer Winning Eleven 6.iso
+======================================================================
+
+7-Zip 24.09 (x64) : Copyright (c) 1999-2024 Igor Pavlov : 2024-11-29
+
+Scanning the drive for archives:
+1 file, 614541312 bytes (587 MiB)
+
+Listing archive: C:\Users\Yankee\OneDrive\Documentos\Games\PS2ISO\Winning Eleven\World Soccer Winning Eleven 6.iso
+
+--
+Path = C:\Users\Yankee\OneDrive\Documentos\Games\PS2ISO\Winning Eleven\World Soccer Winning Eleven 6.iso
+Type = Iso
+Physical Size = 614541312
+Comment = 
+{
+System: PLAYSTATION
+Publisher: KONAMI TYO
+Preparer: KONAMI TYO
+Application: PLAYSTATION
+Copyright: KONAMI
+VolumeSpaceSize: 614541312
+VolumeSetSize: 1
+VolumeSequenceNumber: 1
+}
+Created = 2002-03-13 20:05:23.00
+
+----------
+Path = SYSTEM.CNF
+Folder = -
+Size = 80
+Packed Size = 80
+Modified = 2002-03-10 23:05:25
+Mode = 
+Symbolic Link = 
+
+Path = SIO2MAN.IRX
+Folder = -
+Size = 6553
+Packed Size = 6553
+Modified = 2001-08-26 23:59:16
+Mode = 
+Symbolic Link = 
+
+Path = MTAPMAN.IRX
+Folder = -
+Size = 11013
+Packed Size = 11013
+Modified = 2001-08-26 23:59:16
+Mode = 
+Symbolic Link = 
+
+Path = MCMAN.IRX
+Folder = -
+Size = 90805
+Packed Size = 90805
+Modified = 2001-12-04 10:08:26
+Mode = 
+Symbolic Link = 
+
+Path = MCSERV.IRX
+Folder = -
+Size = 7353
+Packed Size = 7353
+Modified = 2001-12-04 10:08:26
+Mode = 
+Symbolic Link = 
+
+Path = PADMAN.IRX
+Folder = -
+Size = 44917
+Packed Size = 44917
+Modified = 2001-09-25 08:56:08
+Mode = 
+Symbolic Link = 
+
+Path = LIBSD.IRX
+Folder = -
+Size = 25397
+Packed Size = 25397
+Modified = 2001-12-04 09:22:19
+Mode = 
+Symbolic Link = 
+
+Path = SDRDRV.IRX
+Folder = -
+Size = 6977
+Packed Size = 6977
+Modified = 2001-08-26 23:59:16
+Mode = 
+Symbolic Link = 
+
+Path = CRI_ADXI.IRX
+Folder = -
+Size = 238771
+Packed Size = 238771
+Modified = 2002-02-21 03:23:09
+Mode = 
+Symbolic Link = 
+
+Path = ATAD.IRX
+Folder = -
+Size = 11901
+Packed Size = 11901
+Modified = 2001-12-11 06:35:19
+Mode = 
+Symbolic Link = 
+
+Path = DEV9.IRX
+Folder = -
+Size = 11461
+Packed Size = 11461
+Modified = 2001-12-11 06:35:19
+Mode = 
+Symbolic Link = 
+
+Path = HDD.IRX
+Folder = -
+Size = 29517
+Packed Size = 29517
+Modified = 2001-12-11 06:35:19
+Mode = 
+Symbolic Link = 
+
+Path = PFS.IRX
+Folder = -
+Size = 49081
+Packed Size = 49081
+Modified = 2001-12-11 06:35:19
+Mode = 
+Symbolic Link = 
+
+Path = IOPRP243.IMG
+Folder = -
+Size = 253201
+Packed Size = 253201
+Modified = 2001-12-04 23:31:59
+Mode = 
+Symbolic Link = 
+
+Path = AUDIO.IRX
+Folder = -
+Size = 324608
+Packed Size = 324608
+Modified = 2002-03-05 01:46:39
+Mode = 
+Symbolic Link = 
+
+Path = CDLIST.DIR
+Folder = -
+Size = 14
+Packed Size = 14
+Modified = 2001-12-17 02:18:42
+Mode = 
+Symbolic Link = 
+
+Path = FILEDATA.AFS
+Folder = -
+Size = 509923328
+Packed Size = 509923328
+Modified = 2002-03-13 20:03:22
+Mode = 
+Symbolic Link = 
+
+Path = WE6_OP.PSS
+Folder = -
+Size = 98959364
+Packed Size = 98959364
+Modified = 2002-03-09 10:48:54
+Mode = 
+Symbolic Link = 
+
+Path = HDDLIST.DIR
+Folder = -
+Size = 19
+Packed Size = 19
+Modified = 2002-01-17 09:42:29
+Mode = 
+Symbolic Link = 
+
+Path = SLPM_621.59
+Folder = -
+Size = 4170640
+Packed Size = 4170640
+Modified = 2002-03-13 19:49:42
+Mode = 
+Symbolic Link = 
+

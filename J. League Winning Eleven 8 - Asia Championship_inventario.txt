@@ -1,0 +1,290 @@
+ARCHIVO: J. League Winning Eleven 8 - Asia Championship.iso
+======================================================================
+
+7-Zip 24.09 (x64) : Copyright (c) 1999-2024 Igor Pavlov : 2024-11-29
+
+Scanning the drive for archives:
+1 file, 1228996608 bytes (1173 MiB)
+
+Listing archive: C:\Users\Yankee\OneDrive\Documentos\Games\PS2ISO\Winning Eleven\J. League Winning Eleven 8 - Asia Championship.iso
+
+--
+Path = C:\Users\Yankee\OneDrive\Documentos\Games\PS2ISO\Winning Eleven\J. League Winning Eleven 8 - Asia Championship.iso
+Type = Iso
+Physical Size = 1228996608
+Comment = 
+{
+System: PLAYSTATION
+Application: PLAYSTATION
+Copyright: KONAMI
+VolumeSpaceSize: 1228996608
+VolumeSetSize: 1
+VolumeSequenceNumber: 1
+}
+Created = 2004-10-07 05:35:32.00
+
+----------
+Path = SYSTEM.CNF
+Folder = -
+Size = 57
+Packed Size = 57
+Modified = 2004-10-06 10:52:04
+Mode = 
+Symbolic Link = 
+
+Path = SLPM_657.40
+Folder = -
+Size = 2192792
+Packed Size = 2192792
+Modified = 2004-10-07 05:34:28
+Mode = 
+Symbolic Link = 
+
+Path = ROMLIST.DIR
+Folder = -
+Size = 24
+Packed Size = 24
+Modified = 2004-08-12 22:55:02
+Mode = 
+Symbolic Link = 
+
+Path = OVER.AFS
+Folder = -
+Size = 9283584
+Packed Size = 9283584
+Modified = 2004-10-07 05:34:58
+Mode = 
+Symbolic Link = 
+
+Path = IOP
+Folder = +
+Size = 
+Packed Size = 
+Modified = 2004-07-10 03:50:33
+Mode = 
+Symbolic Link = 
+
+Path = IOP\ATAD.IRX
+Folder = -
+Size = 12085
+Packed Size = 12085
+Modified = 2003-10-09 02:47:26
+Mode = 
+Symbolic Link = 
+
+Path = IOP\AUDIO.IRX
+Folder = -
+Size = 60928
+Packed Size = 60928
+Modified = 2004-06-06 22:15:34
+Mode = 
+Symbolic Link = 
+
+Path = IOP\AVEDHCP.IRX
+Folder = -
+Size = 33425
+Packed Size = 33425
+Modified = 2004-05-07 02:27:14
+Mode = 
+Symbolic Link = 
+
+Path = IOP\AVEPPP.IRX
+Folder = -
+Size = 164215
+Packed Size = 164215
+Modified = 2004-05-07 02:27:14
+Mode = 
+Symbolic Link = 
+
+Path = IOP\AVETCP.IRX
+Folder = -
+Size = 201872
+Packed Size = 201872
+Modified = 2004-05-07 02:27:14
+Mode = 
+Symbolic Link = 
+
+Path = IOP\BSDSOCKI.IRX
+Folder = -
+Size = 37295
+Packed Size = 37295
+Modified = 2004-05-19 21:50:30
+Mode = 
+Symbolic Link = 
+
+Path = IOP\CDVDSTM.IRX
+Folder = -
+Size = 33521
+Packed Size = 33521
+Modified = 2003-10-09 02:44:44
+Mode = 
+Symbolic Link = 
+
+Path = IOP\CRI_ADXI.IRX
+Folder = -
+Size = 58077
+Packed Size = 58077
+Modified = 2004-04-02 02:18:32
+Mode = 
+Symbolic Link = 
+
+Path = IOP\DEV9.IRX
+Folder = -
+Size = 14301
+Packed Size = 14301
+Modified = 2003-10-20 00:47:20
+Mode = 
+Symbolic Link = 
+
+Path = IOP\DEVGLUE.IRX
+Folder = -
+Size = 91262
+Packed Size = 91262
+Modified = 2004-05-07 02:27:14
+Mode = 
+Symbolic Link = 
+
+Path = IOP\HDD.IRX
+Folder = -
+Size = 30533
+Packed Size = 30533
+Modified = 2003-11-04 03:50:32
+Mode = 
+Symbolic Link = 
+
+Path = IOP\HSTLIST.DIR
+Folder = -
+Size = 23
+Packed Size = 23
+Modified = 2004-03-06 02:16:44
+Mode = 
+Symbolic Link = 
+
+Path = IOP\IOPRP300.IMG
+Folder = -
+Size = 275345
+Packed Size = 275345
+Modified = 2003-10-22 06:01:10
+Mode = 
+Symbolic Link = 
+
+Path = IOP\LIBSD.IRX
+Folder = -
+Size = 28661
+Packed Size = 28661
+Modified = 2003-10-29 03:46:20
+Mode = 
+Symbolic Link = 
+
+Path = IOP\MCMAN.IRX
+Folder = -
+Size = 96181
+Packed Size = 96181
+Modified = 2004-03-02 22:22:36
+Mode = 
+Symbolic Link = 
+
+Path = IOP\MCSERV.IRX
+Folder = -
+Size = 7385
+Packed Size = 7385
+Modified = 2004-03-02 22:22:38
+Mode = 
+Symbolic Link = 
+
+Path = IOP\MTAPMAN.IRX
+Folder = -
+Size = 10853
+Packed Size = 10853
+Modified = 2003-10-30 00:39:06
+Mode = 
+Symbolic Link = 
+
+Path = IOP\PADMAN.IRX
+Folder = -
+Size = 45797
+Packed Size = 45797
+Modified = 2004-03-02 03:09:40
+Mode = 
+Symbolic Link = 
+
+Path = IOP\PFS.IRX
+Folder = -
+Size = 49609
+Packed Size = 49609
+Modified = 2003-10-09 02:48:00
+Mode = 
+Symbolic Link = 
+
+Path = IOP\ROMLIST.DIR
+Folder = -
+Size = 24
+Packed Size = 24
+Modified = 2004-05-15 05:56:38
+Mode = 
+Symbolic Link = 
+
+Path = IOP\SDRDRV.IRX
+Folder = -
+Size = 9161
+Packed Size = 9161
+Modified = 2003-10-09 03:29:58
+Mode = 
+Symbolic Link = 
+
+Path = IOP\SIO2MAN.IRX
+Folder = -
+Size = 6641
+Packed Size = 6641
+Modified = 2003-10-09 02:42:16
+Mode = 
+Symbolic Link = 
+
+Path = IOP\USBD.IRX
+Folder = -
+Size = 34993
+Packed Size = 34993
+Modified = 2004-03-04 07:15:40
+Mode = 
+Symbolic Link = 
+
+Path = IOP\USBKB.IRX
+Folder = -
+Size = 12853
+Packed Size = 12853
+Modified = 2003-10-09 02:50:12
+Mode = 
+Symbolic Link = 
+
+Path = IOP\USBKEYBD.IRX
+Folder = -
+Size = 19525
+Packed Size = 19525
+Modified = 2004-05-07 02:27:14
+Mode = 
+Symbolic Link = 
+
+Path = IOP\USBMOUSE.IRX
+Folder = -
+Size = 16880
+Packed Size = 16880
+Modified = 2004-01-05 04:12:44
+Mode = 
+Symbolic Link = 
+
+Path = DATA_J.AFS
+Folder = -
+Size = 941318144
+Packed Size = 941318144
+Modified = 2004-09-26 05:20:25
+Mode = 
+Symbolic Link = 
+
+Path = WE8_OP.PSS
+Folder = -
+Size = 79626244
+Packed Size = 79626244
+Modified = 2004-09-13 11:05:30
+Mode = 
+Symbolic Link = 
+

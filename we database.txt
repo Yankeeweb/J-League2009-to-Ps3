@@ -1,0 +1,67 @@
+
+
+
+
+jlWe2010
+color 1 697
+color 2 1463
+color 3 164
+color 4 160
+
+
+We2010
+color 1 856
+color 2 355
+color 3 134
+color 4 180
+
+1525 
+2284
+
+
+
+
+FACES (0_text)
+2107 FACE TYPE 1
+2804 FACE TYPE 2
+1943 FACE TYPE 3
+1783 FACE TYPE 4
+
+HAIRS (0_text)
+5758 special hairs
+5777-8061 hairs blocked
+8062 hairs of dogs
+
+
+ere the list / i forgot WE9, i believe you can found that on DKZ database editor ;)
+
+
+PES 5 WE9 US → unknow_00022
+WE 10 → unknow_00035
+PES 6 WE 2007 → unknow_00055
+PES2008 → unknow_00073
+WE2008 → unknow_00074
+PES2009 → unknow_00043
+PES2010 → unknow_00033
+PES2011 → unknow_00045
+PES2012 → unknow_00051
+PES2013 → unknow_00047
+PES2014 → unknow_00051
+
+JLWE 10 (06/07 summer) → unknow 00047
+JLWE2007 (06/07 winter) → unknow 00053
+JLWE2008 (07/08 winter) → unknow_00064 & → unknow_00065 for hidden teams (EXAMPLE) *edited
+
+Of course you have to unzlib them bit Zlib editor first, then 6 files will appears. There's a second exact samey file, it looks like some kind of "restoration" file if you mess up with the first one... No idea.
+
+Files 000 : the main players database
+001 Alphabet and numbers
+002 Alphabet and numbers
+004 ?League or Cup names probably?
+005 No idea, better to don't touch that thing
+006 Players Market "Added Values"
+! NOT exact values in points ! Players stats, and Evolution Type change it. Sorted by players ID, every 4 HEX number (so 8 digits)
+
+Also, the most important to me as i want to release a PES 5 and 2008 updated with "copied" players values to replace players i created, so no more Walcott with 218 or less points and a third division player with 700 points etc.
+And for PES or WE who got hidden players, there's often on the following unnamed (00048 for example for PES 2008) hidden players from unplayables clubs or teams like Thailand, Kazakhstan etc. you can find where you start a Continental or World cup ;)
+I may tell you more about players, the size of each players and some technical things but it deserves a thread (i don't want to open as i'm more in editing mode than professor WE lol)

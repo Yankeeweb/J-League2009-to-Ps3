@@ -1,0 +1,604 @@
+ARCHIVO: World Soccer Winning Eleven 2010 - Aoki Samurai no Chousen.iso
+======================================================================
+
+7-Zip 24.09 (x64) : Copyright (c) 1999-2024 Igor Pavlov : 2024-11-29
+
+Scanning the drive for archives:
+1 file, 2405859328 bytes (2295 MiB)
+
+Listing archive: C:\Users\Yankee\OneDrive\Documentos\Games\PS2ISO\Winning Eleven\World Soccer Winning Eleven 2010 - Aoki Samurai no Chousen.iso
+
+--
+Path = C:\Users\Yankee\OneDrive\Documentos\Games\PS2ISO\Winning Eleven\World Soccer Winning Eleven 2010 - Aoki Samurai no Chousen.iso
+Type = Iso
+Physical Size = 2405859328
+Comment = 
+{
+System: PLAYSTATION
+Volume: WE2010SAMURAI
+Publisher: KONAMI
+Application: PLAYSTATION
+Copyright: KONAMI
+VolumeSpaceSize: 2405859328
+VolumeSetSize: 1
+VolumeSequenceNumber: 1
+}
+Created = 2010-03-08 07:21:23.00
+
+----------
+Path = SYSTEM.CNF
+Folder = -
+Size = 57
+Packed Size = 57
+Modified = 2010-03-08 07:15:00
+Mode = 
+Symbolic Link = 
+
+Path = SLPM_552.58
+Folder = -
+Size = 3285936
+Packed Size = 3285936
+Modified = 2010-03-08 07:15:00
+Mode = 
+Symbolic Link = 
+
+Path = IOP
+Folder = +
+Size = 
+Packed Size = 
+Modified = 2009-12-15 03:07:00
+Mode = 
+Symbolic Link = 
+
+Path = IOP\AUDIO.IRX
+Folder = -
+Size = 66864
+Packed Size = 66864
+Modified = 2010-02-25 09:05:00
+Mode = 
+Symbolic Link = 
+
+Path = IOP\CDVDSTM.IRX
+Folder = -
+Size = 33521
+Packed Size = 33521
+Modified = 2010-02-25 09:05:00
+Mode = 
+Symbolic Link = 
+
+Path = IOP\CRI_ADXI.IRX
+Folder = -
+Size = 75173
+Packed Size = 75173
+Modified = 2010-02-25 09:05:00
+Mode = 
+Symbolic Link = 
+
+Path = IOP\IOPRP300.IMG
+Folder = -
+Size = 275345
+Packed Size = 275345
+Modified = 2010-02-25 09:05:00
+Mode = 
+Symbolic Link = 
+
+Path = IOP\LIBSD.IRX
+Folder = -
+Size = 30085
+Packed Size = 30085
+Modified = 2010-02-25 09:05:00
+Mode = 
+Symbolic Link = 
+
+Path = IOP\MCMAN.IRX
+Folder = -
+Size = 96181
+Packed Size = 96181
+Modified = 2010-02-25 09:05:00
+Mode = 
+Symbolic Link = 
+
+Path = IOP\MCSERV.IRX
+Folder = -
+Size = 7385
+Packed Size = 7385
+Modified = 2010-02-25 09:05:00
+Mode = 
+Symbolic Link = 
+
+Path = IOP\MTAPMAN.IRX
+Folder = -
+Size = 10853
+Packed Size = 10853
+Modified = 2010-02-25 09:05:00
+Mode = 
+Symbolic Link = 
+
+Path = IOP\PADMAN.IRX
+Folder = -
+Size = 45925
+Packed Size = 45925
+Modified = 2010-02-25 09:05:00
+Mode = 
+Symbolic Link = 
+
+Path = IOP\SDRDRV.IRX
+Folder = -
+Size = 9161
+Packed Size = 9161
+Modified = 2010-02-25 09:05:00
+Mode = 
+Symbolic Link = 
+
+Path = IOP\SIO2MAN.IRX
+Folder = -
+Size = 6641
+Packed Size = 6641
+Modified = 2010-02-25 09:05:00
+Mode = 
+Symbolic Link = 
+
+Path = IOP\USBD.IRX
+Folder = -
+Size = 34993
+Packed Size = 34993
+Modified = 2010-02-25 09:05:00
+Mode = 
+Symbolic Link = 
+
+Path = IOP\USBKEYBD.IRX
+Folder = -
+Size = 13701
+Packed Size = 13701
+Modified = 2010-02-25 09:05:00
+Mode = 
+Symbolic Link = 
+
+Path = IOP\USBPSPCM.IRX
+Folder = -
+Size = 54217
+Packed Size = 54217
+Modified = 2010-02-25 09:05:00
+Mode = 
+Symbolic Link = 
+
+Path = ROMLIST.DIR
+Folder = -
+Size = 65
+Packed Size = 65
+Modified = 2010-03-08 07:15:00
+Mode = 
+Symbolic Link = 
+
+Path = OVER.AFS
+Folder = -
+Size = 13717504
+Packed Size = 13717504
+Modified = 2010-03-08 07:15:00
+Mode = 
+Symbolic Link = 
+
+Path = 0_TEXT.AFS
+Folder = -
+Size = 314087424
+Packed Size = 314087424
+Modified = 2010-03-02 11:14:00
+Mode = 
+Symbolic Link = 
+
+Path = J_TEXT.AFS
+Folder = -
+Size = 33826816
+Packed Size = 33826816
+Modified = 2010-02-25 09:05:00
+Mode = 
+Symbolic Link = 
+
+Path = 0_SOUND.AFS
+Folder = -
+Size = 922339328
+Packed Size = 922339328
+Modified = 2010-02-25 08:33:00
+Mode = 
+Symbolic Link = 
+
+Path = J_SOUND.AFS
+Folder = -
+Size = 574924800
+Packed Size = 574924800
+Modified = 2010-02-25 09:00:00
+Mode = 
+Symbolic Link = 
+
+Path = PSS
+Folder = +
+Size = 
+Packed Size = 
+Modified = 2010-02-23 22:33:26
+Mode = 
+Symbolic Link = 
+
+Path = PSS\EC_A
+Folder = +
+Size = 
+Packed Size = 
+Modified = 2009-12-15 03:07:00
+Mode = 
+Symbolic Link = 
+
+Path = PSS\EC_A\EC_A1_N.PSS
+Folder = -
+Size = 10698756
+Packed Size = 10698756
+Modified = 2010-02-25 09:05:00
+Mode = 
+Symbolic Link = 
+
+Path = PSS\EC_B
+Folder = +
+Size = 
+Packed Size = 
+Modified = 2009-12-15 03:07:00
+Mode = 
+Symbolic Link = 
+
+Path = PSS\EC_B\EC_B1_N.PSS
+Folder = -
+Size = 10698756
+Packed Size = 10698756
+Modified = 2010-02-25 09:05:00
+Mode = 
+Symbolic Link = 
+
+Path = PSS\EC_C
+Folder = +
+Size = 
+Packed Size = 
+Modified = 2009-12-15 03:07:02
+Mode = 
+Symbolic Link = 
+
+Path = PSS\EC_C\EC_C1_N.PSS
+Folder = -
+Size = 6586372
+Packed Size = 6586372
+Modified = 2010-02-25 09:05:00
+Mode = 
+Symbolic Link = 
+
+Path = PSS\EC_C\EC_C2_N.PSS
+Folder = -
+Size = 6586372
+Packed Size = 6586372
+Modified = 2010-02-25 09:05:00
+Mode = 
+Symbolic Link = 
+
+Path = PSS\EC_C\EC_C3_N.PSS
+Folder = -
+Size = 6586372
+Packed Size = 6586372
+Modified = 2010-02-25 09:05:00
+Mode = 
+Symbolic Link = 
+
+Path = PSS\EC_C\EC_C4_N.PSS
+Folder = -
+Size = 6586372
+Packed Size = 6586372
+Modified = 2010-02-25 09:05:00
+Mode = 
+Symbolic Link = 
+
+Path = PSS\EC_C\EC_C5_N.PSS
+Folder = -
+Size = 6586372
+Packed Size = 6586372
+Modified = 2010-02-25 09:05:00
+Mode = 
+Symbolic Link = 
+
+Path = PSS\EC_D
+Folder = +
+Size = 
+Packed Size = 
+Modified = 2009-12-15 03:07:07
+Mode = 
+Symbolic Link = 
+
+Path = PSS\EC_D\EC_D1_N.PSS
+Folder = -
+Size = 11517956
+Packed Size = 11517956
+Modified = 2010-02-25 09:05:00
+Mode = 
+Symbolic Link = 
+
+Path = PSS\EC_D\EC_D2_N.PSS
+Folder = -
+Size = 11517956
+Packed Size = 11517956
+Modified = 2010-02-25 09:05:00
+Mode = 
+Symbolic Link = 
+
+Path = PSS\EC_D\EC_D3_N.PSS
+Folder = -
+Size = 11517956
+Packed Size = 11517956
+Modified = 2010-02-25 09:05:00
+Mode = 
+Symbolic Link = 
+
+Path = PSS\EC_D\EC_D4_N.PSS
+Folder = -
+Size = 11517956
+Packed Size = 11517956
+Modified = 2010-02-25 09:05:00
+Mode = 
+Symbolic Link = 
+
+Path = PSS\EC_D\EC_D5_N.PSS
+Folder = -
+Size = 11517956
+Packed Size = 11517956
+Modified = 2010-02-25 09:05:00
+Mode = 
+Symbolic Link = 
+
+Path = PSS\EC_D\EC_D6_N.PSS
+Folder = -
+Size = 11517956
+Packed Size = 11517956
+Modified = 2010-02-25 09:05:00
+Mode = 
+Symbolic Link = 
+
+Path = PSS\EC_D\EC_D7_N.PSS
+Folder = -
+Size = 11517956
+Packed Size = 11517956
+Modified = 2010-02-25 09:05:00
+Mode = 
+Symbolic Link = 
+
+Path = PSS\EC_E
+Folder = +
+Size = 
+Packed Size = 
+Modified = 2009-12-15 03:07:12
+Mode = 
+Symbolic Link = 
+
+Path = PSS\EC_E\EC_E1_N.PSS
+Folder = -
+Size = 10698756
+Packed Size = 10698756
+Modified = 2010-02-25 09:05:00
+Mode = 
+Symbolic Link = 
+
+Path = PSS\EC_E\EC_E2_N.PSS
+Folder = -
+Size = 10698756
+Packed Size = 10698756
+Modified = 2010-02-25 09:05:00
+Mode = 
+Symbolic Link = 
+
+Path = PSS\EC_E\EC_E3_N.PSS
+Folder = -
+Size = 10698756
+Packed Size = 10698756
+Modified = 2010-02-25 09:05:00
+Mode = 
+Symbolic Link = 
+
+Path = PSS\EC_E\EC_E4_N.PSS
+Folder = -
+Size = 10698756
+Packed Size = 10698756
+Modified = 2010-02-25 09:05:00
+Mode = 
+Symbolic Link = 
+
+Path = PSS\EC_E\EC_E5_N.PSS
+Folder = -
+Size = 10698756
+Packed Size = 10698756
+Modified = 2010-02-25 09:05:00
+Mode = 
+Symbolic Link = 
+
+Path = PSS\EC_E\EC_E6_N.PSS
+Folder = -
+Size = 10698756
+Packed Size = 10698756
+Modified = 2010-02-25 09:05:00
+Mode = 
+Symbolic Link = 
+
+Path = PSS\EC_ETC
+Folder = +
+Size = 
+Packed Size = 
+Modified = 2010-02-23 22:33:18
+Mode = 
+Symbolic Link = 
+
+Path = PSS\EC_ETC\CL_A_N.PSS
+Folder = -
+Size = 34095108
+Packed Size = 34095108
+Modified = 2010-02-25 09:06:00
+Mode = 
+Symbolic Link = 
+
+Path = PSS\EC_ETC\CL_B_N.PSS
+Folder = -
+Size = 9453572
+Packed Size = 9453572
+Modified = 2010-02-25 09:06:00
+Mode = 
+Symbolic Link = 
+
+Path = PSS\EC_ETC\CL_C_N.PSS
+Folder = -
+Size = 12730372
+Packed Size = 12730372
+Modified = 2010-02-25 09:06:00
+Mode = 
+Symbolic Link = 
+
+Path = PSS\EC_ETC\INT_BL_N.PSS
+Folder = -
+Size = 11517956
+Packed Size = 11517956
+Modified = 2010-02-25 09:06:00
+Mode = 
+Symbolic Link = 
+
+Path = PSS\EC_ETC\INT_ML_N.PSS
+Folder = -
+Size = 8028164
+Packed Size = 8028164
+Modified = 2010-02-25 09:06:00
+Mode = 
+Symbolic Link = 
+
+Path = PSS\EC_ETC\INT_NC_N.PSS
+Folder = -
+Size = 39026692
+Packed Size = 39026692
+Modified = 2010-02-25 09:08:00
+Mode = 
+Symbolic Link = 
+
+Path = PSS\EC_F
+Folder = +
+Size = 
+Packed Size = 
+Modified = 2009-12-15 03:07:19
+Mode = 
+Symbolic Link = 
+
+Path = PSS\EC_F\EC_F1_N.PSS
+Folder = -
+Size = 12353540
+Packed Size = 12353540
+Modified = 2010-02-25 09:08:00
+Mode = 
+Symbolic Link = 
+
+Path = PSS\EC_F\EC_F2_N.PSS
+Folder = -
+Size = 12353540
+Packed Size = 12353540
+Modified = 2010-02-25 09:08:00
+Mode = 
+Symbolic Link = 
+
+Path = PSS\EC_F\EC_F3_N.PSS
+Folder = -
+Size = 12353540
+Packed Size = 12353540
+Modified = 2010-02-25 09:08:00
+Mode = 
+Symbolic Link = 
+
+Path = PSS\EC_I
+Folder = +
+Size = 
+Packed Size = 
+Modified = 2010-02-23 22:33:35
+Mode = 
+Symbolic Link = 
+
+Path = PSS\EC_I\EC_I1_N.PSS
+Folder = -
+Size = 8617988
+Packed Size = 8617988
+Modified = 2010-02-25 09:08:00
+Mode = 
+Symbolic Link = 
+
+Path = PSS\EC_I\EC_I2_N.PSS
+Folder = -
+Size = 8617988
+Packed Size = 8617988
+Modified = 2010-02-25 09:08:00
+Mode = 
+Symbolic Link = 
+
+Path = PSS\EC_I\EC_I3_N.PSS
+Folder = -
+Size = 8617988
+Packed Size = 8617988
+Modified = 2010-02-25 09:09:00
+Mode = 
+Symbolic Link = 
+
+Path = PSS\EC_I\EC_I4_N.PSS
+Folder = -
+Size = 7798788
+Packed Size = 7798788
+Modified = 2010-02-25 09:09:00
+Mode = 
+Symbolic Link = 
+
+Path = PSS\EC_I\EC_I5_N.PSS
+Folder = -
+Size = 26722308
+Packed Size = 26722308
+Modified = 2010-02-25 09:10:00
+Mode = 
+Symbolic Link = 
+
+Path = PSS\EC_I\EC_I6_N.PSS
+Folder = -
+Size = 7798788
+Packed Size = 7798788
+Modified = 2010-02-25 09:11:00
+Mode = 
+Symbolic Link = 
+
+Path = PSS\EC_I\EC_I7_N.PSS
+Folder = -
+Size = 8617988
+Packed Size = 8617988
+Modified = 2010-02-25 09:11:00
+Mode = 
+Symbolic Link = 
+
+Path = PSS\EC_I\EC_I8_N.PSS
+Folder = -
+Size = 8617988
+Packed Size = 8617988
+Modified = 2010-02-25 09:11:00
+Mode = 
+Symbolic Link = 
+
+Path = PSS\EC_I\EC_I9_N.PSS
+Folder = -
+Size = 8617988
+Packed Size = 8617988
+Modified = 2010-02-25 09:12:00
+Mode = 
+Symbolic Link = 
+
+Path = PSS\OP
+Folder = +
+Size = 
+Packed Size = 
+Modified = 2010-02-23 22:33:36
+Mode = 
+Symbolic Link = 
+
+Path = PSS\OP\WE10JE_N.PSS
+Folder = -
+Size = 76005380
+Packed Size = 76005380
+Modified = 2010-02-25 09:12:00
+Mode = 
+Symbolic Link = 
+

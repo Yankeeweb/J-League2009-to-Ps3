@@ -1,0 +1,460 @@
+ARCHIVO: World Soccer Winning Eleven 10 - Liveware Evolution (Korea).iso
+======================================================================
+
+7-Zip 24.09 (x64) : Copyright (c) 1999-2024 Igor Pavlov : 2024-11-29
+
+Scanning the drive for archives:
+1 file, 1757478912 bytes (1677 MiB)
+
+Listing archive: C:\Users\Yankee\OneDrive\Documentos\Games\PS2ISO\Winning Eleven\World Soccer Winning Eleven 10 - Liveware Evolution (Korea).iso
+
+--
+Path = C:\Users\Yankee\OneDrive\Documentos\Games\PS2ISO\Winning Eleven\World Soccer Winning Eleven 10 - Liveware Evolution (Korea).iso
+Type = Iso
+Physical Size = 1757478912
+Comment = 
+{
+System: PLAYSTATION
+Volume: WE10LEK
+Publisher: KONAMI
+Application: PLAYSTATION
+Copyright: KONAMI
+VolumeSpaceSize: 1757478912
+VolumeSetSize: 1
+VolumeSequenceNumber: 1
+}
+Created = 2006-11-21 06:28:34.00
+
+----------
+Path = SYSTEM.CNF
+Folder = -
+Size = 80
+Packed Size = 80
+Modified = 2006-11-15 11:44:00
+Mode = 
+Symbolic Link = 
+
+Path = NTGUI2KR.ELF
+Folder = -
+Size = 5131712
+Packed Size = 5131712
+Modified = 2006-10-17 09:05:00
+Mode = 
+Symbolic Link = 
+
+Path = IOP
+Folder = +
+Size = 
+Packed Size = 
+Modified = 2006-10-26 23:24:43
+Mode = 
+Symbolic Link = 
+
+Path = IOP\AUDIO.IRX
+Folder = -
+Size = 66864
+Packed Size = 66864
+Modified = 2006-10-17 09:02:00
+Mode = 
+Symbolic Link = 
+
+Path = IOP\AVEDHCP.IRX
+Folder = -
+Size = 20081
+Packed Size = 20081
+Modified = 2006-10-17 09:02:00
+Mode = 
+Symbolic Link = 
+
+Path = IOP\AVEPPP.IRX
+Folder = -
+Size = 108829
+Packed Size = 108829
+Modified = 2006-10-17 09:02:00
+Mode = 
+Symbolic Link = 
+
+Path = IOP\AVETCP.IRX
+Folder = -
+Size = 121637
+Packed Size = 121637
+Modified = 2006-10-17 09:02:00
+Mode = 
+Symbolic Link = 
+
+Path = IOP\BSDSOCKI.IRX
+Folder = -
+Size = 20013
+Packed Size = 20013
+Modified = 2006-10-17 09:02:00
+Mode = 
+Symbolic Link = 
+
+Path = IOP\CDVDSTM.IRX
+Folder = -
+Size = 33521
+Packed Size = 33521
+Modified = 2006-10-17 09:02:00
+Mode = 
+Symbolic Link = 
+
+Path = IOP\CRI_ADXI.IRX
+Folder = -
+Size = 75173
+Packed Size = 75173
+Modified = 2006-10-17 09:02:00
+Mode = 
+Symbolic Link = 
+
+Path = IOP\DEV9.IRX
+Folder = -
+Size = 14309
+Packed Size = 14309
+Modified = 2006-10-17 09:02:00
+Mode = 
+Symbolic Link = 
+
+Path = IOP\DEVGLUE.IRX
+Folder = -
+Size = 59229
+Packed Size = 59229
+Modified = 2006-10-17 09:02:00
+Mode = 
+Symbolic Link = 
+
+Path = IOP\DNAS300.IMG
+Folder = -
+Size = 282513
+Packed Size = 282513
+Modified = 2006-10-17 09:02:00
+Mode = 
+Symbolic Link = 
+
+Path = IOP\IOPINT.IRX
+Folder = -
+Size = 32541
+Packed Size = 32541
+Modified = 2006-10-17 09:02:00
+Mode = 
+Symbolic Link = 
+
+Path = IOP\LIBSD.IRX
+Folder = -
+Size = 30085
+Packed Size = 30085
+Modified = 2006-10-17 09:02:00
+Mode = 
+Symbolic Link = 
+
+Path = IOP\MCMAN.IRX
+Folder = -
+Size = 96181
+Packed Size = 96181
+Modified = 2006-10-17 09:02:00
+Mode = 
+Symbolic Link = 
+
+Path = IOP\MCSERV.IRX
+Folder = -
+Size = 7385
+Packed Size = 7385
+Modified = 2006-10-17 09:03:00
+Mode = 
+Symbolic Link = 
+
+Path = IOP\MTAPMAN.IRX
+Folder = -
+Size = 10853
+Packed Size = 10853
+Modified = 2006-10-17 09:03:00
+Mode = 
+Symbolic Link = 
+
+Path = IOP\PADMAN.IRX
+Folder = -
+Size = 45925
+Packed Size = 45925
+Modified = 2006-10-17 09:03:00
+Mode = 
+Symbolic Link = 
+
+Path = IOP\SDRDRV.IRX
+Folder = -
+Size = 9161
+Packed Size = 9161
+Modified = 2006-10-17 09:03:00
+Mode = 
+Symbolic Link = 
+
+Path = IOP\SIO2MAN.IRX
+Folder = -
+Size = 6641
+Packed Size = 6641
+Modified = 2006-10-17 09:03:00
+Mode = 
+Symbolic Link = 
+
+Path = IOP\USBD.IRX
+Folder = -
+Size = 34993
+Packed Size = 34993
+Modified = 2006-10-17 09:03:00
+Mode = 
+Symbolic Link = 
+
+Path = IOP\USBKEYBD.IRX
+Folder = -
+Size = 13701
+Packed Size = 13701
+Modified = 2006-10-17 09:03:00
+Mode = 
+Symbolic Link = 
+
+Path = IOP\USBPSPCM.IRX
+Folder = -
+Size = 54217
+Packed Size = 54217
+Modified = 2006-10-17 09:03:00
+Mode = 
+Symbolic Link = 
+
+Path = IOP\NETCNFIF.IRX
+Folder = -
+Size = 15333
+Packed Size = 15333
+Modified = 2006-10-17 09:03:00
+Mode = 
+Symbolic Link = 
+
+Path = IOP\NETCNF.IRX
+Folder = -
+Size = 65909
+Packed Size = 65909
+Modified = 2006-10-17 09:03:00
+Mode = 
+Symbolic Link = 
+
+Path = IOP\SMAP.IRX
+Folder = -
+Size = 17089
+Packed Size = 17089
+Modified = 2006-10-17 09:03:00
+Mode = 
+Symbolic Link = 
+
+Path = IOP\INETCTL.IRX
+Folder = -
+Size = 24861
+Packed Size = 24861
+Modified = 2006-10-17 09:03:00
+Mode = 
+Symbolic Link = 
+
+Path = IOP\INET.IRX
+Folder = -
+Size = 143661
+Packed Size = 143661
+Modified = 2006-10-17 09:03:00
+Mode = 
+Symbolic Link = 
+
+Path = IOP\PPPOE.IRX
+Folder = -
+Size = 17305
+Packed Size = 17305
+Modified = 2006-10-17 09:03:00
+Mode = 
+Symbolic Link = 
+
+Path = IOP\PPP.IRX
+Folder = -
+Size = 102589
+Packed Size = 102589
+Modified = 2006-10-17 09:03:00
+Mode = 
+Symbolic Link = 
+
+Path = IOP\NTGUI2.IRX
+Folder = -
+Size = 31029
+Packed Size = 31029
+Modified = 2006-10-17 09:03:00
+Mode = 
+Symbolic Link = 
+
+Path = NTCNFBIN
+Folder = +
+Size = 
+Packed Size = 
+Modified = 2006-10-26 23:24:42
+Mode = 
+Symbolic Link = 
+
+Path = NTCNFBIN\AUDIO.IRX
+Folder = -
+Size = 65728
+Packed Size = 65728
+Modified = 2006-10-17 09:03:00
+Mode = 
+Symbolic Link = 
+
+Path = NTCNFBIN\BG.RGB
+Folder = -
+Size = 860160
+Packed Size = 860160
+Modified = 2006-10-17 09:03:00
+Mode = 
+Symbolic Link = 
+
+Path = NTCNFBIN\BG_PAL.RGB
+Folder = -
+Size = 983040
+Packed Size = 983040
+Modified = 2006-10-17 09:03:00
+Mode = 
+Symbolic Link = 
+
+Path = NTCNFBIN\EUROPEAN.PF
+Folder = -
+Size = 637456
+Packed Size = 637456
+Modified = 2006-10-17 09:03:00
+Mode = 
+Symbolic Link = 
+
+Path = NTCNFBIN\ICON.SYS
+Folder = -
+Size = 964
+Packed Size = 964
+Modified = 2006-10-17 09:03:00
+Mode = 
+Symbolic Link = 
+
+Path = NTCNFBIN\JAPANESE.PF
+Folder = -
+Size = 2607936
+Packed Size = 2607936
+Modified = 2006-10-17 09:04:00
+Mode = 
+Symbolic Link = 
+
+Path = NTCNFBIN\JIS2UCS.BIN
+Folder = -
+Size = 131072
+Packed Size = 131072
+Modified = 2006-10-17 09:04:00
+Mode = 
+Symbolic Link = 
+
+Path = NTCNFBIN\SOUND.BIN
+Folder = -
+Size = 847872
+Packed Size = 847872
+Modified = 2006-10-17 09:04:00
+Mode = 
+Symbolic Link = 
+
+Path = NTCNFBIN\SYS_NET.ICO
+Folder = -
+Size = 33688
+Packed Size = 33688
+Modified = 2006-10-17 09:04:00
+Mode = 
+Symbolic Link = 
+
+Path = NTCNFBIN\UCS2JIS.BIN
+Folder = -
+Size = 131072
+Packed Size = 131072
+Modified = 2006-10-17 09:04:00
+Mode = 
+Symbolic Link = 
+
+Path = NTCNFBIN\LIBNET.IRX
+Folder = -
+Size = 6693
+Packed Size = 6693
+Modified = 2006-10-17 09:04:00
+Mode = 
+Symbolic Link = 
+
+Path = NTCNFBIN\MSIFRPC.IRX
+Folder = -
+Size = 8105
+Packed Size = 8105
+Modified = 2006-10-17 09:04:00
+Mode = 
+Symbolic Link = 
+
+Path = NTCNFBIN\KOREAN.PF
+Folder = -
+Size = 4251264
+Packed Size = 4251264
+Modified = 2006-10-17 09:04:00
+Mode = 
+Symbolic Link = 
+
+Path = ROMLIST.DIR
+Folder = -
+Size = 65
+Packed Size = 65
+Modified = 2006-10-17 09:04:00
+Mode = 
+Symbolic Link = 
+
+Path = 0_SOUND.AFS
+Folder = -
+Size = 569624576
+Packed Size = 569624576
+Modified = 2006-11-06 11:33:00
+Mode = 
+Symbolic Link = 
+
+Path = 0_TEXT.AFS
+Folder = -
+Size = 438306816
+Packed Size = 438306816
+Modified = 2006-11-20 09:27:00
+Mode = 
+Symbolic Link = 
+
+Path = K_SOUND.AFS
+Folder = -
+Size = 595855360
+Packed Size = 595855360
+Modified = 2006-11-05 07:22:00
+Mode = 
+Symbolic Link = 
+
+Path = K_TEXT.AFS
+Folder = -
+Size = 24739840
+Packed Size = 24739840
+Modified = 2005-11-21 06:16:00
+Mode = 
+Symbolic Link = 
+
+Path = WE10_OP.PSS
+Folder = -
+Size = 74612740
+Packed Size = 74612740
+Modified = 2006-10-26 00:53:34
+Mode = 
+Symbolic Link = 
+
+Path = OVER.AFS
+Folder = -
+Size = 12355584
+Packed Size = 12355584
+Modified = 2006-11-20 09:29:00
+Mode = 
+Symbolic Link = 
+
+Path = SLKA_251.53
+Folder = -
+Size = 3039176
+Packed Size = 3039176
+Modified = 2006-11-20 09:28:00
+Mode = 
+Symbolic Link = 
+

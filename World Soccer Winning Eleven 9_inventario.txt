@@ -1,0 +1,844 @@
+ARCHIVO: World Soccer Winning Eleven 9.iso
+======================================================================
+
+7-Zip 24.09 (x64) : Copyright (c) 1999-2024 Igor Pavlov : 2024-11-29
+
+Scanning the drive for archives:
+1 file, 1397915648 bytes (1334 MiB)
+
+Listing archive: C:\Users\Yankee\OneDrive\Documentos\Games\PS2ISO\Winning Eleven\World Soccer Winning Eleven 9.iso
+
+--
+Path = C:\Users\Yankee\OneDrive\Documentos\Games\PS2ISO\Winning Eleven\World Soccer Winning Eleven 9.iso
+Type = Iso
+Physical Size = 1397915648
+Comment = 
+{
+System: PLAYSTATION
+Publisher: KONAMI
+Preparer: KONAMI
+Application: PLAYSTATION
+Copyright: KONAMI
+VolumeSpaceSize: 1397915648
+VolumeSetSize: 1
+VolumeSequenceNumber: 1
+}
+Created = 2005-07-03 09:52:19.00
+
+----------
+Path = 0_SOUND.AFS
+Folder = -
+Size = 366338048
+Packed Size = 366338048
+Modified = 2005-06-12 00:29:00
+Mode = 
+Symbolic Link = 
+
+Path = 0_TEXT.AFS
+Folder = -
+Size = 406558720
+Packed Size = 406558720
+Modified = 2005-07-03 08:06:33
+Mode = 
+Symbolic Link = 
+
+Path = IOP
+Folder = +
+Size = 
+Packed Size = 
+Modified = 2005-06-16 03:40:43
+Mode = 
+Symbolic Link = 
+
+Path = IOP\AUDIO.IRX
+Folder = -
+Size = 66304
+Packed Size = 66304
+Modified = 2005-06-24 11:49:17
+Mode = 
+Symbolic Link = 
+
+Path = IOP\AVEDHCP.IRX
+Folder = -
+Size = 33425
+Packed Size = 33425
+Modified = 2004-12-14 04:11:35
+Mode = 
+Symbolic Link = 
+
+Path = IOP\AVEPPP.IRX
+Folder = -
+Size = 164351
+Packed Size = 164351
+Modified = 2005-05-25 02:13:31
+Mode = 
+Symbolic Link = 
+
+Path = IOP\AVETCP.IRX
+Folder = -
+Size = 202282
+Packed Size = 202282
+Modified = 2005-05-25 02:13:31
+Mode = 
+Symbolic Link = 
+
+Path = IOP\BSDSOCKI.IRX
+Folder = -
+Size = 19893
+Packed Size = 19893
+Modified = 2005-06-12 03:56:32
+Mode = 
+Symbolic Link = 
+
+Path = IOP\CDVDSTM.IRX
+Folder = -
+Size = 33521
+Packed Size = 33521
+Modified = 2003-10-09 03:44:44
+Mode = 
+Symbolic Link = 
+
+Path = IOP\CRI_ADXI.IRX
+Folder = -
+Size = 75173
+Packed Size = 75173
+Modified = 2005-02-28 08:36:06
+Mode = 
+Symbolic Link = 
+
+Path = IOP\DEV9.IRX
+Folder = -
+Size = 14309
+Packed Size = 14309
+Modified = 2004-07-01 04:04:56
+Mode = 
+Symbolic Link = 
+
+Path = IOP\DEVGLUE.IRX
+Folder = -
+Size = 91646
+Packed Size = 91646
+Modified = 2004-12-14 04:11:35
+Mode = 
+Symbolic Link = 
+
+Path = IOP\DNAS300.IMG
+Folder = -
+Size = 282513
+Packed Size = 282513
+Modified = 2004-12-14 04:11:36
+Mode = 
+Symbolic Link = 
+
+Path = IOP\INET.IRX
+Folder = -
+Size = 143661
+Packed Size = 143661
+Modified = 2004-07-01 04:11:18
+Mode = 
+Symbolic Link = 
+
+Path = IOP\INETCTL.IRX
+Folder = -
+Size = 24861
+Packed Size = 24861
+Modified = 2004-07-01 04:11:53
+Mode = 
+Symbolic Link = 
+
+Path = IOP\IOPINT.IRX
+Folder = -
+Size = 51955
+Packed Size = 51955
+Modified = 2005-06-30 10:01:53
+Mode = 
+Symbolic Link = 
+
+Path = IOP\LIBNET.IRX
+Folder = -
+Size = 6693
+Packed Size = 6693
+Modified = 2003-10-09 04:29:58
+Mode = 
+Symbolic Link = 
+
+Path = IOP\LIBSD.IRX
+Folder = -
+Size = 30085
+Packed Size = 30085
+Modified = 2004-07-01 05:46:12
+Mode = 
+Symbolic Link = 
+
+Path = IOP\MCMAN.IRX
+Folder = -
+Size = 96181
+Packed Size = 96181
+Modified = 2004-07-01 04:49:04
+Mode = 
+Symbolic Link = 
+
+Path = IOP\MCSERV.IRX
+Folder = -
+Size = 7385
+Packed Size = 7385
+Modified = 2004-07-01 04:49:05
+Mode = 
+Symbolic Link = 
+
+Path = IOP\MTAPMAN.IRX
+Folder = -
+Size = 10853
+Packed Size = 10853
+Modified = 2003-10-30 01:39:06
+Mode = 
+Symbolic Link = 
+
+Path = IOP\NETCNF.IRX
+Folder = -
+Size = 65909
+Packed Size = 65909
+Modified = 2003-10-28 06:03:03
+Mode = 
+Symbolic Link = 
+
+Path = IOP\NETCNFIF.IRX
+Folder = -
+Size = 15333
+Packed Size = 15333
+Modified = 2003-10-09 06:26:55
+Mode = 
+Symbolic Link = 
+
+Path = IOP\NTGUI2.IRX
+Folder = -
+Size = 31093
+Packed Size = 31093
+Modified = 2004-10-19 04:50:22
+Mode = 
+Symbolic Link = 
+
+Path = IOP\PADMAN.IRX
+Folder = -
+Size = 45925
+Packed Size = 45925
+Modified = 2004-07-01 04:46:44
+Mode = 
+Symbolic Link = 
+
+Path = IOP\PPP.IRX
+Folder = -
+Size = 102589
+Packed Size = 102589
+Modified = 2004-07-01 04:11:47
+Mode = 
+Symbolic Link = 
+
+Path = IOP\PPPOE.IRX
+Folder = -
+Size = 17305
+Packed Size = 17305
+Modified = 2004-07-01 04:11:55
+Mode = 
+Symbolic Link = 
+
+Path = IOP\SDRDRV.IRX
+Folder = -
+Size = 9161
+Packed Size = 9161
+Modified = 2003-10-09 04:29:57
+Mode = 
+Symbolic Link = 
+
+Path = IOP\SIO2MAN.IRX
+Folder = -
+Size = 6641
+Packed Size = 6641
+Modified = 2003-10-09 03:42:15
+Mode = 
+Symbolic Link = 
+
+Path = IOP\SMAP.IRX
+Folder = -
+Size = 17089
+Packed Size = 17089
+Modified = 2004-07-01 04:11:50
+Mode = 
+Symbolic Link = 
+
+Path = IOP\USBD.IRX
+Folder = -
+Size = 34993
+Packed Size = 34993
+Modified = 2004-03-04 08:15:39
+Mode = 
+Symbolic Link = 
+
+Path = IOP\USBKEYBD.IRX
+Folder = -
+Size = 19813
+Packed Size = 19813
+Modified = 2004-12-14 04:11:44
+Mode = 
+Symbolic Link = 
+
+Path = IOP\USBPSPCM.IRX
+Folder = -
+Size = 54401
+Packed Size = 54401
+Modified = 2005-06-14 07:05:44
+Mode = 
+Symbolic Link = 
+
+Path = J_SOUND.AFS
+Folder = -
+Size = 477345792
+Packed Size = 477345792
+Modified = 2005-06-12 00:46:15
+Mode = 
+Symbolic Link = 
+
+Path = J_TEXT.AFS
+Folder = -
+Size = 21448704
+Packed Size = 21448704
+Modified = 2005-07-03 08:07:20
+Mode = 
+Symbolic Link = 
+
+Path = NTCNFBIN
+Folder = +
+Size = 
+Packed Size = 
+Modified = 2005-06-06 04:29:42
+Mode = 
+Symbolic Link = 
+
+Path = NTCNFBIN\BG.RGB
+Folder = -
+Size = 860160
+Packed Size = 860160
+Modified = 2005-05-21 05:29:32
+Mode = 
+Symbolic Link = 
+
+Path = NTCNFBIN\ICON.SYS
+Folder = -
+Size = 964
+Packed Size = 964
+Modified = 2004-12-14 04:11:47
+Mode = 
+Symbolic Link = 
+
+Path = NTCNFBIN\JAPANESE.PF
+Folder = -
+Size = 2607936
+Packed Size = 2607936
+Modified = 2004-12-14 04:11:47
+Mode = 
+Symbolic Link = 
+
+Path = NTCNFBIN\JIS2UCS.BIN
+Folder = -
+Size = 131072
+Packed Size = 131072
+Modified = 2004-12-14 04:11:47
+Mode = 
+Symbolic Link = 
+
+Path = NTCNFBIN\SOUND.BIN
+Folder = -
+Size = 847872
+Packed Size = 847872
+Modified = 2005-06-02 01:14:09
+Mode = 
+Symbolic Link = 
+
+Path = NTCNFBIN\SYS_NET.ICO
+Folder = -
+Size = 33688
+Packed Size = 33688
+Modified = 2004-12-14 04:11:48
+Mode = 
+Symbolic Link = 
+
+Path = NTCNFBIN\UCS2JIS.BIN
+Folder = -
+Size = 131072
+Packed Size = 131072
+Modified = 2004-12-14 04:11:48
+Mode = 
+Symbolic Link = 
+
+Path = NTCNFBIN\AUDIO.IRX
+Folder = -
+Size = 65728
+Packed Size = 65728
+Modified = 2005-06-02 01:14:08
+Mode = 
+Symbolic Link = 
+
+Path = NTGUI2JP.ELF
+Folder = -
+Size = 4582720
+Packed Size = 4582720
+Modified = 2005-06-02 01:14:08
+Mode = 
+Symbolic Link = 
+
+Path = OVER.AFS
+Folder = -
+Size = 12173312
+Packed Size = 12173312
+Modified = 2005-07-03 09:41:17
+Mode = 
+Symbolic Link = 
+
+Path = ROMLIST.DIR
+Folder = -
+Size = 65
+Packed Size = 65
+Modified = 2005-05-23 02:13:13
+Mode = 
+Symbolic Link = 
+
+Path = SLPM_660.09
+Folder = -
+Size = 2811728
+Packed Size = 2811728
+Modified = 2005-07-03 09:40:16
+Mode = 
+Symbolic Link = 
+
+Path = SYSTEM.CNF
+Folder = -
+Size = 80
+Packed Size = 80
+Modified = 2005-07-01 05:37:03
+Mode = 
+Symbolic Link = 
+
+Path = WE9_OP.PSS
+Folder = -
+Size = 82182148
+Packed Size = 82182148
+Modified = 2005-06-21 05:52:52
+Mode = 
+Symbolic Link = 
+
+Path = FCNF
+Folder = +
+Size = 
+Packed Size = 
+Modified = 2005-05-06 03:56:15
+Mode = 
+Symbolic Link = 
+
+Path = FCNF\USBDRV.CNF
+Folder = -
+Size = 483
+Packed Size = 483
+Modified = 2004-11-22 05:59:14
+Mode = 
+Symbolic Link = 
+
+Path = FMOD
+Folder = +
+Size = 
+Packed Size = 
+Modified = 2005-05-06 03:56:15
+Mode = 
+Symbolic Link = 
+
+Path = FMOD\ATAD.IRX
+Folder = -
+Size = 12085
+Packed Size = 12085
+Modified = 2002-10-24 10:43:16
+Mode = 
+Symbolic Link = 
+
+Path = FMOD\DEV9.IRX
+Folder = -
+Size = 13197
+Packed Size = 13197
+Modified = 2002-10-24 10:43:16
+Mode = 
+Symbolic Link = 
+
+Path = FMOD\HDD.IRX
+Folder = -
+Size = 29941
+Packed Size = 29941
+Modified = 2002-10-24 10:43:16
+Mode = 
+Symbolic Link = 
+
+Path = FMOD\INET.IRX
+Folder = -
+Size = 140613
+Packed Size = 140613
+Modified = 2002-12-16 23:22:15
+Mode = 
+Symbolic Link = 
+
+Path = FMOD\INETCTL.IRX
+Folder = -
+Size = 24781
+Packed Size = 24781
+Modified = 2002-12-16 23:22:37
+Mode = 
+Symbolic Link = 
+
+Path = FMOD\IOPRP270.IMG
+Folder = -
+Size = 249121
+Packed Size = 249121
+Modified = 2003-03-04 02:44:30
+Mode = 
+Symbolic Link = 
+
+Path = FMOD\LIBNET.IRX
+Folder = -
+Size = 6461
+Packed Size = 6461
+Modified = 2002-12-18 04:26:44
+Mode = 
+Symbolic Link = 
+
+Path = FMOD\LIBSD.IRX
+Folder = -
+Size = 28557
+Packed Size = 28557
+Modified = 2002-10-24 10:43:16
+Mode = 
+Symbolic Link = 
+
+Path = FMOD\MCMAN.IRX
+Folder = -
+Size = 95877
+Packed Size = 95877
+Modified = 2002-10-24 10:43:16
+Mode = 
+Symbolic Link = 
+
+Path = FMOD\MCSERV.IRX
+Folder = -
+Size = 7417
+Packed Size = 7417
+Modified = 2002-10-24 10:43:16
+Mode = 
+Symbolic Link = 
+
+Path = FMOD\MODHSYN.IRX
+Folder = -
+Size = 59669
+Packed Size = 59669
+Modified = 2002-12-17 04:35:49
+Mode = 
+Symbolic Link = 
+
+Path = FMOD\MODMIDI.IRX
+Folder = -
+Size = 21965
+Packed Size = 21965
+Modified = 2002-12-17 04:12:15
+Mode = 
+Symbolic Link = 
+
+Path = FMOD\MSIFRPC.IRX
+Folder = -
+Size = 7377
+Packed Size = 7377
+Modified = 2002-10-24 10:43:16
+Mode = 
+Symbolic Link = 
+
+Path = FMOD\NETCNF.IRX
+Folder = -
+Size = 65061
+Packed Size = 65061
+Modified = 2002-11-01 02:47:20
+Mode = 
+Symbolic Link = 
+
+Path = FMOD\NETCNFIF.IRX
+Folder = -
+Size = 19109
+Packed Size = 19109
+Modified = 2002-10-24 10:43:16
+Mode = 
+Symbolic Link = 
+
+Path = FMOD\PADMAN.IRX
+Folder = -
+Size = 43813
+Packed Size = 43813
+Modified = 2002-10-24 10:43:16
+Mode = 
+Symbolic Link = 
+
+Path = FMOD\PFS.IRX
+Folder = -
+Size = 49297
+Packed Size = 49297
+Modified = 2002-10-24 10:43:16
+Mode = 
+Symbolic Link = 
+
+Path = FMOD\PPP.IRX
+Folder = -
+Size = 102285
+Packed Size = 102285
+Modified = 2002-12-16 23:22:30
+Mode = 
+Symbolic Link = 
+
+Path = FMOD\PPPOE.IRX
+Folder = -
+Size = 17121
+Packed Size = 17121
+Modified = 2002-12-16 23:22:39
+Mode = 
+Symbolic Link = 
+
+Path = FMOD\SDRDRV.IRX
+Folder = -
+Size = 8065
+Packed Size = 8065
+Modified = 2002-10-24 10:43:16
+Mode = 
+Symbolic Link = 
+
+Path = FMOD\SIO2MAN.IRX
+Folder = -
+Size = 6641
+Packed Size = 6641
+Modified = 2002-10-24 10:43:16
+Mode = 
+Symbolic Link = 
+
+Path = FMOD\SMAP.IRX
+Folder = -
+Size = 16977
+Packed Size = 16977
+Modified = 2002-12-16 23:22:34
+Mode = 
+Symbolic Link = 
+
+Path = FMOD\USBD.IRX
+Folder = -
+Size = 34969
+Packed Size = 34969
+Modified = 2002-10-24 10:43:16
+Mode = 
+Symbolic Link = 
+
+Path = FMOD\USBKB.IRX
+Folder = -
+Size = 12853
+Packed Size = 12853
+Modified = 2002-10-24 10:43:16
+Mode = 
+Symbolic Link = 
+
+Path = FMOD\USBKEYBD.IRX
+Folder = -
+Size = 12681
+Packed Size = 12681
+Modified = 2004-11-25 04:30:49
+Mode = 
+Symbolic Link = 
+
+Path = FMOD\USBMLOAD.IRX
+Folder = -
+Size = 14809
+Packed Size = 14809
+Modified = 2002-10-24 10:43:16
+Mode = 
+Symbolic Link = 
+
+Path = FMOD2
+Folder = +
+Size = 
+Packed Size = 
+Modified = 2005-05-06 03:56:15
+Mode = 
+Symbolic Link = 
+
+Path = FMOD2\EZMIDI.IRX
+Folder = -
+Size = 11609
+Packed Size = 11609
+Modified = 2004-11-25 04:31:31
+Mode = 
+Symbolic Link = 
+
+Path = FMOD2\USBINIT.IRX
+Folder = -
+Size = 1217
+Packed Size = 1217
+Modified = 2004-11-25 04:26:25
+Mode = 
+Symbolic Link = 
+
+Path = FMOD2\USBKEYBD.IRX
+Folder = -
+Size = 12681
+Packed Size = 12681
+Modified = 2004-11-25 04:30:49
+Mode = 
+Symbolic Link = 
+
+Path = FRES
+Folder = +
+Size = 
+Packed Size = 
+Modified = 2005-05-06 03:56:13
+Mode = 
+Symbolic Link = 
+
+Path = FRES\BG.RGB
+Folder = -
+Size = 860160
+Packed Size = 860160
+Modified = 2005-05-02 22:45:46
+Mode = 
+Symbolic Link = 
+
+Path = FRES\BGM.BD
+Folder = -
+Size = 548672
+Packed Size = 548672
+Modified = 2003-03-31 08:40:21
+Mode = 
+Symbolic Link = 
+
+Path = FRES\BGM.HD
+Folder = -
+Size = 4352
+Packed Size = 4352
+Modified = 2003-03-31 08:40:22
+Mode = 
+Symbolic Link = 
+
+Path = FRES\BGM.SQ
+Folder = -
+Size = 39216
+Packed Size = 39216
+Modified = 2003-03-31 08:40:22
+Mode = 
+Symbolic Link = 
+
+Path = FRES\BGM_SV.BD
+Folder = -
+Size = 716960
+Packed Size = 716960
+Modified = 2004-11-04 05:32:39
+Mode = 
+Symbolic Link = 
+
+Path = FRES\BGM_SV.HD
+Folder = -
+Size = 384
+Packed Size = 384
+Modified = 2004-11-04 05:32:39
+Mode = 
+Symbolic Link = 
+
+Path = FRES\BGM_SV.SQ
+Folder = -
+Size = 160
+Packed Size = 160
+Modified = 2004-11-22 02:54:46
+Mode = 
+Symbolic Link = 
+
+Path = FRES\BG_SV.RGB
+Folder = -
+Size = 860160
+Packed Size = 860160
+Modified = 2005-05-02 22:45:46
+Mode = 
+Symbolic Link = 
+
+Path = FRES\CONNECT.M2V
+Folder = -
+Size = 1789668
+Packed Size = 1789668
+Modified = 2003-03-31 08:40:22
+Mode = 
+Symbolic Link = 
+
+Path = FRES\EFF.BD
+Folder = -
+Size = 146080
+Packed Size = 146080
+Modified = 2003-03-31 08:40:22
+Mode = 
+Symbolic Link = 
+
+Path = FRES\EFF.HD
+Folder = -
+Size = 1856
+Packed Size = 1856
+Modified = 2003-03-31 08:40:22
+Mode = 
+Symbolic Link = 
+
+Path = FRES\EFF_SV.BD
+Folder = -
+Size = 121136
+Packed Size = 121136
+Modified = 2005-05-23 23:05:44
+Mode = 
+Symbolic Link = 
+
+Path = FRES\EFF_SV.HD
+Folder = -
+Size = 1264
+Packed Size = 1264
+Modified = 2005-05-23 23:05:44
+Mode = 
+Symbolic Link = 
+
+Path = FRES\JIS2UCS.BIN
+Folder = -
+Size = 131072
+Packed Size = 131072
+Modified = 2001-06-12 22:42:52
+Mode = 
+Symbolic Link = 
+
+Path = FRES\ROOT_ED.PEM
+Folder = -
+Size = 1624
+Packed Size = 1624
+Modified = 2003-03-31 08:40:21
+Mode = 
+Symbolic Link = 
+
+Path = FRES\SAMPLE.PF
+Folder = -
+Size = 2622592
+Packed Size = 2622592
+Modified = 2002-05-29 10:12:52
+Mode = 
+Symbolic Link = 
+
+Path = FRES\UCS2JIS.BIN
+Folder = -
+Size = 131072
+Packed Size = 131072
+Modified = 2001-06-12 22:42:53
+Mode = 
+Symbolic Link = 
+
+Path = FEEGAGUI.ELF
+Folder = -
+Size = 8033092
+Packed Size = 8033092
+Modified = 2005-06-29 08:34:47
+Mode = 
+Symbolic Link = 
+

@@ -1,0 +1,196 @@
+ARCHIVO: World Soccer Winning Eleven 5 - Final Evolution.iso
+======================================================================
+
+7-Zip 24.09 (x64) : Copyright (c) 1999-2024 Igor Pavlov : 2024-11-29
+
+Scanning the drive for archives:
+1 file, 503445504 bytes (481 MiB)
+
+Listing archive: C:\Users\Yankee\OneDrive\Documentos\Games\PS2ISO\Winning Eleven\World Soccer Winning Eleven 5 - Final Evolution.iso
+
+--
+Path = C:\Users\Yankee\OneDrive\Documentos\Games\PS2ISO\Winning Eleven\World Soccer Winning Eleven 5 - Final Evolution.iso
+Type = Iso
+Physical Size = 503445504
+Comment = 
+{
+System: PLAYSTATION
+Publisher: KONAMI TYO
+Preparer: KONAMI TYO
+Application: PLAYSTATION
+Copyright: KONAMI TYO
+VolumeSpaceSize: 503445504
+VolumeSetSize: 1
+VolumeSequenceNumber: 1
+}
+Created = 2001-11-01 01:21:33.00
+
+----------
+Path = MTAPMAN.IRX
+Folder = -
+Size = 11013
+Packed Size = 11013
+Modified = 2001-05-28 04:51:16
+Mode = 
+Symbolic Link = 
+
+Path = AUDIO_F.IRX
+Folder = -
+Size = 245021
+Packed Size = 245021
+Modified = 2001-09-29 22:15:30
+Mode = 
+Symbolic Link = 
+
+Path = CDLIST_F.DIR
+Folder = -
+Size = 27
+Packed Size = 27
+Modified = 2001-10-11 05:13:12
+Mode = 
+Symbolic Link = 
+
+Path = CRI_ADXI.IRX
+Folder = -
+Size = 334718
+Packed Size = 334718
+Modified = 2001-08-24 04:44:24
+Mode = 
+Symbolic Link = 
+
+Path = DEV9.IRX
+Folder = -
+Size = 9197
+Packed Size = 9197
+Modified = 2001-07-04 03:54:02
+Mode = 
+Symbolic Link = 
+
+Path = FILEDATA.AFS
+Folder = -
+Size = 139212800
+Packed Size = 139212800
+Modified = 2001-11-01 01:15:32
+Mode = 
+Symbolic Link = 
+
+Path = IOPRP23.IMG
+Folder = -
+Size = 230329
+Packed Size = 230329
+Modified = 2001-05-28 09:06:06
+Mode = 
+Symbolic Link = 
+
+Path = LIBSD.IRX
+Folder = -
+Size = 26301
+Packed Size = 26301
+Modified = 2001-06-19 05:08:28
+Mode = 
+Symbolic Link = 
+
+Path = MCMAN.IRX
+Folder = -
+Size = 90533
+Packed Size = 90533
+Modified = 2001-07-04 02:39:42
+Mode = 
+Symbolic Link = 
+
+Path = MCSERV.IRX
+Folder = -
+Size = 7353
+Packed Size = 7353
+Modified = 2001-07-04 02:39:42
+Mode = 
+Symbolic Link = 
+
+Path = ATAD.IRX
+Folder = -
+Size = 11781
+Packed Size = 11781
+Modified = 2001-07-04 03:53:34
+Mode = 
+Symbolic Link = 
+
+Path = PADMAN.IRX
+Folder = -
+Size = 43861
+Packed Size = 43861
+Modified = 2001-05-28 04:51:16
+Mode = 
+Symbolic Link = 
+
+Path = PFS.IRX
+Folder = -
+Size = 49609
+Packed Size = 49609
+Modified = 2001-07-04 03:53:56
+Mode = 
+Symbolic Link = 
+
+Path = SDRDRV.IRX
+Folder = -
+Size = 6345
+Packed Size = 6345
+Modified = 2001-05-28 04:51:16
+Mode = 
+Symbolic Link = 
+
+Path = SIO2MAN.IRX
+Folder = -
+Size = 6161
+Packed Size = 6161
+Modified = 2001-05-28 04:51:16
+Mode = 
+Symbolic Link = 
+
+Path = SLPM_621.13
+Folder = -
+Size = 3883760
+Packed Size = 3883760
+Modified = 2001-11-01 01:14:52
+Mode = 
+Symbolic Link = 
+
+Path = SOUND_F.AFS
+Folder = -
+Size = 275986432
+Packed Size = 275986432
+Modified = 2001-09-28 06:37:58
+Mode = 
+Symbolic Link = 
+
+Path = SOUND_F.CAT
+Folder = -
+Size = 1871872
+Packed Size = 1871872
+Modified = 2001-10-02 07:33:26
+Mode = 
+Symbolic Link = 
+
+Path = SYSTEM.CNF
+Folder = -
+Size = 80
+Packed Size = 80
+Modified = 2001-10-12 07:11:30
+Mode = 
+Symbolic Link = 
+
+Path = WE5_OP.PSS
+Folder = -
+Size = 77561860
+Packed Size = 77561860
+Modified = 2001-10-23 23:25:06
+Mode = 
+Symbolic Link = 
+
+Path = HDD.IRX
+Folder = -
+Size = 30101
+Packed Size = 30101
+Modified = 2001-07-04 02:39:30
+Mode = 
+Symbolic Link = 
+

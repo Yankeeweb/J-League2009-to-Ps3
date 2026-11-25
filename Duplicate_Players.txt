@@ -1,0 +1,120 @@
+# Duplicate Players List
+ 
+# PRO-EVO Editing Studio 2009
+# 1.4.0.0
+# 12/5/2026 12:02:36
+# Version OF : 1.00
+ 
+# *******************************************************
+ID        Player Name          => 	ID        Duplicate Player Name
+# *******************************************************
+ 
+801       SIMON DAVIES         => 	66337     DAYMEES
+804       BELLAMY              => 	66340     BELASIE
+1010      BALLACK              => 	66546     KRUGER
+1255      DEJAN STANKOVIC      => 	66791     D. STANKVIC
+1296      S. PETROV            => 	66832     SLIAN PELOKOV
+1308      M. PETROV            => 	66844     MARCH PELOKOV
+1310      BERBATOV             => 	66846     BENBATOV
+1882      YORKE                => 	67418     YORB
+1941      KANOUTE              => 	67477     KANON
+2082      FEINDOUNO            => 	67618     FEILTURO
+2219      C. METZELDER         => 	67755     MESSENGER
+2704      OUADDOU              => 	68240     OURADO
+2771      DIOUF                => 	68307     DENPO
+2772      HENRI CAMARA         => 	68308     ANNECASILA
+3026      SHATSKIKH            => 	68562     SHALNIV
+3062      BALDE                => 	68598     BALT
+3117      BEASLEY              => 	68653     BEYAGURRY
+3120      BOCANEGRA            => 	68656     BONACELNA
+3738      DULJAJ               => 	69274     DOLAI
+3770      NIANG                => 	69306     NJANGO
+3860      BOUBA DIOP           => 	69396     BOUS
+3862      BEYE                 => 	69398     BEGA
+3938      DRAGUTINOVIC         => 	69474     DRAKLOVIC
+3981      EL KADDOURI          => 	69517     KADEU
+3994      SARR                 => 	69530     SARA
+4286      M. DIARRA            => 	69822     DERROW
+4301      COULIBALY            => 	69837     COUINAMI
+4304      KEITA                => 	69840     KELSA
+4311      DIAGNE FAYE          => 	69847     FLUE
+4463      STALTERI             => 	69999     STALMERRI
+4605      GABBIDON             => 	70141     CATTISON
+4608      KOUMAS               => 	70144     KULMASO
+4771      HOWARD               => 	70307     HALLASO
+4816      DIAWARA              => 	70352     DIRARA
+4821      KAMARA               => 	70357     KARNA
+5029      VIDIC                => 	70565     VIRICCHI
+5449      HIRSCHFELD           => 	70985     HITCHSERNO
+5473      DIAMOUTENE           => 	71009     DELAZTEM
+5521      SISSOKO              => 	71057     SIROTTO
+5617      LAZOVIC              => 	71153     LAGORIC
+5798      KHARJA               => 	71334     KHASVA
+5800      CHAMAKH              => 	71336     CHARACK
+5892      NEKOUNAM             => 	71428     NEGODAZEN
+5980      HILDEBRAND           => 	71516     HULEGRASE
+6224      TARIK                => 	71760     SEBEBRATY
+6413      DE GUZMAN            => 	71949     DE MUILEN
+6736      BOJINOV              => 	72272     BODOJIV
+6963      RNIC                 => 	72499     JOLIC
+7172      SPECTOR              => 	72708     SPARTIO
+7611      SAMMY TRAORÉ         => 	73147     TOBEHONE
+7674      DOS SANTOS           => 	73210     DAGI NEMETOS
+7682      KANTÉ                => 	73218     KASOUTA
+7704      HADJI                => 	73240     J. LIGGI
+7748      MANSARE              => 	73284     MAGIPOLE
+7770      ONYEWU               => 	73306     OLIEVE
+7846      NDAW                 => 	73382     NIESHIMA
+7856      BEN SAADA            => 	73392     BAY SARGO
+8043      ZIGIC                => 	73579     MIRUIC
+8715      DAVID SUAZO          => 	74251     DANI ESRO
+8949      ARANGO               => 	74485     AROMGA
+9044      KENWYNE JONES        => 	74580     JILBOHOU
+9343      MAREK CECH           => 	74879     MALOV CECF
+9457      EDDIE JOHNSON        => 	74993     ED JAMES
+9541      COLLINS              => 	75077     CONAIZO
+9575      CONTOFALSKÝ          => 	75111     SONTOHENASKY
+9589      JOVANOVIC            => 	75125     JOSAROLIC
+10576     DONG                 => 	76112     TONG FAN ZHE
+30181     SAM RICKETTS         => 	95717     SAN RARETTS
+30200     DEMPSEY              => 	95736     DEWLAY
+30350     KLUKOWSKI            => 	95886     KMKOVSKI
+30560     AL HABSI             => 	96096     AN HEPOSI
+31025     CARLOS EDWARDS       => 	96561     C. ELPAWA
+32028     CHRÉTIEN             => 	97564     CHRONTIN
+32037     ZERKA                => 	97573     ZEROI
+32132     BANGOURA             => 	97668     I. BANGUA
+32445     YOULA                => 	97981     YOOCAN
+32805     JASON BROWN          => 	98341     BLOND
+32808     COTTERILL            => 	98344     CORTAILE
+32828     SKRTEL               => 	98364     SIRIKAEL
+32830     HOLOSKO              => 	98366     HOLIKOM
+32831     KRAJCIK              => 	98367     KRNJTEK
+33041     SHOJAEI              => 	98577     SHARGUI
+33051     TEYMOURIAN           => 	98587     TELMBARAK
+33200     C. NDIAYE            => 	98736     CITIEDREY
+33431     MAYNOR FIGUEROA      => 	98967     MAYL FEDELA
+33444     WILSON PALACIOS      => 	98980     WEL PALIONZ
+33799     HAMSIK               => 	99335     HALITAM
+33866     BRADLEY              => 	99402     BLAWNEY
+33962     HUTCHINSON           => 	99498     HALTHERON
+35013     M. B. SALL           => 	100549    SALRAI
+35088     JANKOVIC             => 	100624    JASLEVIC
+35211     SEBO                 => 	100747    SRUN
+35355     SAPARA               => 	100891    SAKET
+35476     KUZMANOVIC           => 	101012    KURTAJIC
+35496     BALE                 => 	101032    BECK
+36213     SVENTO               => 	101749    STREMAN
+36291     PAPA WAIGO           => 	101827    PALWANDA
+36294     EL MOUBARKI          => 	101830    ESMOUROQUI
+36396     IVANOVIC             => 	101932    IKAVIC
+36869     M. SMILJANIC         => 	102405    SRUTOJIC
+36944     RAJKOVIC             => 	102480    RDJOREVIC
+37396     BEN FREJ             => 	102932    FGATHO
+37699     ERBATI               => 	103235    ERBEILL
+37750     M. SIDIBE            => 	103286    MARCOSITON
+37850     HUBOCAN              => 	103386    HUCALON
+37918     GUZAN                => 	103454    GURTON
+37922     ALTIDORE             => 	103458    AZTORE
+ 
+107 duplicate players found !

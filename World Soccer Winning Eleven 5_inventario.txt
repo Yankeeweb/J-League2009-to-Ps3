@@ -1,0 +1,139 @@
+ARCHIVO: World Soccer Winning Eleven 5.iso
+======================================================================
+
+7-Zip 24.09 (x64) : Copyright (c) 1999-2024 Igor Pavlov : 2024-11-29
+
+Scanning the drive for archives:
+1 file, 437757952 bytes (418 MiB)
+
+Listing archive: C:\Users\Yankee\OneDrive\Documentos\Games\PS2ISO\Winning Eleven\World Soccer Winning Eleven 5.iso
+
+--
+Path = C:\Users\Yankee\OneDrive\Documentos\Games\PS2ISO\Winning Eleven\World Soccer Winning Eleven 5.iso
+Type = Iso
+Physical Size = 437757952
+Comment = 
+{
+System: PLAYSTATION
+Publisher: KCETOKYO
+Application: PLAYSTATION
+Copyright: KCETOKYO
+VolumeSpaceSize: 437757952
+VolumeSetSize: 1
+VolumeSequenceNumber: 1
+}
+Created = 2001-02-07 12:00:00.00
+
+----------
+Path = SDSTR.IRX
+Folder = -
+Size = 29433
+Packed Size = 29433
+Modified = 2001-01-10 08:39:58
+Mode = 
+Symbolic Link = 
+
+Path = LIBSD.IRX
+Folder = -
+Size = 25317
+Packed Size = 25317
+Modified = 2000-11-16 10:52:38
+Mode = 
+Symbolic Link = 
+
+Path = MCMAN.IRX
+Folder = -
+Size = 82501
+Packed Size = 82501
+Modified = 2000-11-17 09:13:14
+Mode = 
+Symbolic Link = 
+
+Path = MCSERV.IRX
+Folder = -
+Size = 6649
+Packed Size = 6649
+Modified = 2000-11-17 09:13:14
+Mode = 
+Symbolic Link = 
+
+Path = MTAPMAN.IRX
+Folder = -
+Size = 11533
+Packed Size = 11533
+Modified = 2000-11-17 10:10:50
+Mode = 
+Symbolic Link = 
+
+Path = PADMAN.IRX
+Folder = -
+Size = 44589
+Packed Size = 44589
+Modified = 2000-11-17 10:11:16
+Mode = 
+Symbolic Link = 
+
+Path = SD_CD.IRX
+Folder = -
+Size = 15577
+Packed Size = 15577
+Modified = 2000-12-22 03:44:38
+Mode = 
+Symbolic Link = 
+
+Path = SDRDRV.IRX
+Folder = -
+Size = 9081
+Packed Size = 9081
+Modified = 2000-11-16 10:52:38
+Mode = 
+Symbolic Link = 
+
+Path = IOPRP21.IMG
+Folder = -
+Size = 126857
+Packed Size = 126857
+Modified = 2000-11-20 08:04:46
+Mode = 
+Symbolic Link = 
+
+Path = SIO2MAN.IRX
+Folder = -
+Size = 6161
+Packed Size = 6161
+Modified = 2000-11-17 10:11:32
+Mode = 
+Symbolic Link = 
+
+Path = SOUNDCD.IRX
+Folder = -
+Size = 249656
+Packed Size = 249656
+Modified = 2001-02-02 04:06:58
+Mode = 
+Symbolic Link = 
+
+Path = SYSTEM.CNF
+Folder = -
+Size = 57
+Packed Size = 57
+Modified = 2001-02-06 23:44:28
+Mode = 
+Symbolic Link = 
+
+Path = WE5.DAT
+Folder = -
+Size = 416970752
+Packed Size = 416970752
+Modified = 2001-02-07 23:38:40
+Mode = 
+Symbolic Link = 
+
+Path = SLPM_620.53
+Folder = -
+Size = 2482928
+Packed Size = 2482928
+Modified = 2001-02-07 23:33:02
+Mode = 
+Symbolic Link = 
+

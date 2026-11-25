@@ -1,0 +1,731 @@
+ARCHIVO: J. League Winning Eleven 2009 - Club Championship.iso
+======================================================================
+
+7-Zip 24.09 (x64) : Copyright (c) 1999-2024 Igor Pavlov : 2024-11-29
+
+Scanning the drive for archives:
+1 file, 2679898112 bytes (2556 MiB)
+
+Listing archive: C:\Users\Yankee\OneDrive\Documentos\Games\PS2ISO\Winning Eleven\J. League Winning Eleven 2009 - Club Championship.iso
+
+--
+Path = C:\Users\Yankee\OneDrive\Documentos\Games\PS2ISO\Winning Eleven\J. League Winning Eleven 2009 - Club Championship.iso
+Type = Iso
+Physical Size = 2679898112
+Comment = 
+{
+System: PLAYSTATION
+Publisher: KONAMI
+Application: PLAYSTATION
+Copyright: KONAMI
+VolumeSpaceSize: 2679898112
+VolumeSetSize: 1
+VolumeSequenceNumber: 1
+}
+Created = 2009-07-02 11:22:00.00
+
+----------
+Path = IOP
+Folder = +
+Size = 
+Packed Size = 
+Modified = 2009-05-28 02:07:48
+Mode = 
+Symbolic Link = 
+
+Path = IOP\AUDIO.IRX
+Folder = -
+Size = 66864
+Packed Size = 66864
+Modified = 2008-03-07 02:53:00
+Mode = 
+Symbolic Link = 
+
+Path = IOP\CDVDSTM.IRX
+Folder = -
+Size = 33521
+Packed Size = 33521
+Modified = 2008-03-07 02:53:00
+Mode = 
+Symbolic Link = 
+
+Path = IOP\CRI_ADXI.IRX
+Folder = -
+Size = 75173
+Packed Size = 75173
+Modified = 2008-03-07 02:53:00
+Mode = 
+Symbolic Link = 
+
+Path = IOP\IOPRP300.IMG
+Folder = -
+Size = 275345
+Packed Size = 275345
+Modified = 2008-03-07 02:54:00
+Mode = 
+Symbolic Link = 
+
+Path = IOP\LIBSD.IRX
+Folder = -
+Size = 30085
+Packed Size = 30085
+Modified = 2008-03-07 02:54:00
+Mode = 
+Symbolic Link = 
+
+Path = IOP\MCMAN.IRX
+Folder = -
+Size = 96181
+Packed Size = 96181
+Modified = 2008-03-07 02:54:00
+Mode = 
+Symbolic Link = 
+
+Path = IOP\MCSERV.IRX
+Folder = -
+Size = 7385
+Packed Size = 7385
+Modified = 2008-03-07 02:54:00
+Mode = 
+Symbolic Link = 
+
+Path = IOP\MTAPMAN.IRX
+Folder = -
+Size = 10853
+Packed Size = 10853
+Modified = 2008-03-07 02:54:00
+Mode = 
+Symbolic Link = 
+
+Path = IOP\PADMAN.IRX
+Folder = -
+Size = 45925
+Packed Size = 45925
+Modified = 2008-03-07 02:54:00
+Mode = 
+Symbolic Link = 
+
+Path = IOP\SDRDRV.IRX
+Folder = -
+Size = 9161
+Packed Size = 9161
+Modified = 2008-03-07 02:54:00
+Mode = 
+Symbolic Link = 
+
+Path = IOP\SIO2MAN.IRX
+Folder = -
+Size = 6641
+Packed Size = 6641
+Modified = 2008-03-07 02:54:00
+Mode = 
+Symbolic Link = 
+
+Path = IOP\USBD.IRX
+Folder = -
+Size = 34993
+Packed Size = 34993
+Modified = 2008-03-07 02:54:00
+Mode = 
+Symbolic Link = 
+
+Path = IOP\USBKEYBD.IRX
+Folder = -
+Size = 13701
+Packed Size = 13701
+Modified = 2008-03-07 02:54:00
+Mode = 
+Symbolic Link = 
+
+Path = PSS
+Folder = +
+Size = 
+Packed Size = 
+Modified = 2009-05-28 02:07:38
+Mode = 
+Symbolic Link = 
+
+Path = PSS\OP
+Folder = +
+Size = 
+Packed Size = 
+Modified = 2009-06-05 08:02:33
+Mode = 
+Symbolic Link = 
+
+Path = PSS\OP\OP_J1.PSS
+Folder = -
+Size = 120078340
+Packed Size = 120078340
+Modified = 2009-06-15 07:34:07
+Mode = 
+Symbolic Link = 
+
+Path = PSS\OP\OP_J2.PSS
+Folder = -
+Size = 120078340
+Packed Size = 120078340
+Modified = 2009-06-15 07:34:17
+Mode = 
+Symbolic Link = 
+
+Path = PSS\JP1
+Folder = +
+Size = 
+Packed Size = 
+Modified = 2009-05-28 02:07:37
+Mode = 
+Symbolic Link = 
+
+Path = PSS\JP1\JP_00.PSS
+Folder = -
+Size = 8732676
+Packed Size = 8732676
+Modified = 2009-06-15 07:34:17
+Mode = 
+Symbolic Link = 
+
+Path = PSS\JP1\JP_01.PSS
+Folder = -
+Size = 8732676
+Packed Size = 8732676
+Modified = 2009-06-15 07:34:18
+Mode = 
+Symbolic Link = 
+
+Path = PSS\JP1\JP_02.PSS
+Folder = -
+Size = 8732676
+Packed Size = 8732676
+Modified = 2009-06-15 07:34:19
+Mode = 
+Symbolic Link = 
+
+Path = PSS\JP1\JP_03.PSS
+Folder = -
+Size = 8732676
+Packed Size = 8732676
+Modified = 2009-06-15 07:34:19
+Mode = 
+Symbolic Link = 
+
+Path = PSS\JP1\JP_04.PSS
+Folder = -
+Size = 8732676
+Packed Size = 8732676
+Modified = 2009-06-15 07:34:19
+Mode = 
+Symbolic Link = 
+
+Path = PSS\JP1\JP_05.PSS
+Folder = -
+Size = 8732676
+Packed Size = 8732676
+Modified = 2009-06-15 07:34:19
+Mode = 
+Symbolic Link = 
+
+Path = PSS\JP1\JP_06.PSS
+Folder = -
+Size = 8732676
+Packed Size = 8732676
+Modified = 2009-06-15 07:34:20
+Mode = 
+Symbolic Link = 
+
+Path = PSS\JP1\JP_07.PSS
+Folder = -
+Size = 8732676
+Packed Size = 8732676
+Modified = 2009-06-15 07:34:20
+Mode = 
+Symbolic Link = 
+
+Path = PSS\JP1\JP_08.PSS
+Folder = -
+Size = 8732676
+Packed Size = 8732676
+Modified = 2009-06-15 07:34:21
+Mode = 
+Symbolic Link = 
+
+Path = PSS\JP1\JP_09.PSS
+Folder = -
+Size = 8732676
+Packed Size = 8732676
+Modified = 2009-06-15 07:34:21
+Mode = 
+Symbolic Link = 
+
+Path = PSS\JP1\JP_10.PSS
+Folder = -
+Size = 8732676
+Packed Size = 8732676
+Modified = 2009-06-15 07:34:22
+Mode = 
+Symbolic Link = 
+
+Path = PSS\JP1\JP_11.PSS
+Folder = -
+Size = 8732676
+Packed Size = 8732676
+Modified = 2009-06-15 07:34:22
+Mode = 
+Symbolic Link = 
+
+Path = PSS\JP1\JP_12.PSS
+Folder = -
+Size = 8732676
+Packed Size = 8732676
+Modified = 2009-06-15 07:34:22
+Mode = 
+Symbolic Link = 
+
+Path = PSS\JP1\JP_13.PSS
+Folder = -
+Size = 8732676
+Packed Size = 8732676
+Modified = 2009-06-15 07:34:23
+Mode = 
+Symbolic Link = 
+
+Path = PSS\JP1\JP_14.PSS
+Folder = -
+Size = 8732676
+Packed Size = 8732676
+Modified = 2009-06-15 07:34:23
+Mode = 
+Symbolic Link = 
+
+Path = PSS\JP1\JP_15.PSS
+Folder = -
+Size = 8732676
+Packed Size = 8732676
+Modified = 2009-06-15 07:34:24
+Mode = 
+Symbolic Link = 
+
+Path = PSS\JP1\JP_16.PSS
+Folder = -
+Size = 8732676
+Packed Size = 8732676
+Modified = 2009-06-15 07:34:24
+Mode = 
+Symbolic Link = 
+
+Path = PSS\JP1\JP_17.PSS
+Folder = -
+Size = 8732676
+Packed Size = 8732676
+Modified = 2009-06-15 07:34:25
+Mode = 
+Symbolic Link = 
+
+Path = PSS\JP2
+Folder = +
+Size = 
+Packed Size = 
+Modified = 2009-05-28 02:07:25
+Mode = 
+Symbolic Link = 
+
+Path = PSS\JP2\JP_18.PSS
+Folder = -
+Size = 8732676
+Packed Size = 8732676
+Modified = 2009-06-15 07:34:25
+Mode = 
+Symbolic Link = 
+
+Path = PSS\JP2\JP_19.PSS
+Folder = -
+Size = 8732676
+Packed Size = 8732676
+Modified = 2009-06-15 07:34:26
+Mode = 
+Symbolic Link = 
+
+Path = PSS\JP2\JP_20.PSS
+Folder = -
+Size = 8732676
+Packed Size = 8732676
+Modified = 2009-06-15 07:34:26
+Mode = 
+Symbolic Link = 
+
+Path = PSS\JP2\JP_21.PSS
+Folder = -
+Size = 8732676
+Packed Size = 8732676
+Modified = 2009-06-15 07:34:27
+Mode = 
+Symbolic Link = 
+
+Path = PSS\JP2\JP_22.PSS
+Folder = -
+Size = 8732676
+Packed Size = 8732676
+Modified = 2009-06-15 07:34:27
+Mode = 
+Symbolic Link = 
+
+Path = PSS\JP2\JP_23.PSS
+Folder = -
+Size = 8732676
+Packed Size = 8732676
+Modified = 2009-06-15 07:34:28
+Mode = 
+Symbolic Link = 
+
+Path = PSS\JP2\JP_24.PSS
+Folder = -
+Size = 8732676
+Packed Size = 8732676
+Modified = 2009-06-15 07:34:28
+Mode = 
+Symbolic Link = 
+
+Path = PSS\JP2\JP_25.PSS
+Folder = -
+Size = 8732676
+Packed Size = 8732676
+Modified = 2009-06-15 07:34:28
+Mode = 
+Symbolic Link = 
+
+Path = PSS\JP2\JP_26.PSS
+Folder = -
+Size = 8732676
+Packed Size = 8732676
+Modified = 2009-06-15 07:34:30
+Mode = 
+Symbolic Link = 
+
+Path = PSS\JP2\JP_27.PSS
+Folder = -
+Size = 8732676
+Packed Size = 8732676
+Modified = 2009-06-15 07:34:30
+Mode = 
+Symbolic Link = 
+
+Path = PSS\JP2\JP_28.PSS
+Folder = -
+Size = 8732676
+Packed Size = 8732676
+Modified = 2009-06-15 07:34:30
+Mode = 
+Symbolic Link = 
+
+Path = PSS\JP2\JP_29.PSS
+Folder = -
+Size = 8732676
+Packed Size = 8732676
+Modified = 2009-06-15 07:34:32
+Mode = 
+Symbolic Link = 
+
+Path = PSS\JP2\JP_30.PSS
+Folder = -
+Size = 8732676
+Packed Size = 8732676
+Modified = 2009-06-15 07:34:33
+Mode = 
+Symbolic Link = 
+
+Path = PSS\JP2\JP_31.PSS
+Folder = -
+Size = 8732676
+Packed Size = 8732676
+Modified = 2009-06-15 07:34:33
+Mode = 
+Symbolic Link = 
+
+Path = PSS\JP2\JP_32.PSS
+Folder = -
+Size = 8732676
+Packed Size = 8732676
+Modified = 2009-06-15 07:34:34
+Mode = 
+Symbolic Link = 
+
+Path = PSS\JP2\JP_33.PSS
+Folder = -
+Size = 8732676
+Packed Size = 8732676
+Modified = 2009-06-15 07:34:34
+Mode = 
+Symbolic Link = 
+
+Path = PSS\JP2\JP_34.PSS
+Folder = -
+Size = 8732676
+Packed Size = 8732676
+Modified = 2009-06-15 07:34:35
+Mode = 
+Symbolic Link = 
+
+Path = PSS\JP2\JP_35.PSS
+Folder = -
+Size = 8732676
+Packed Size = 8732676
+Modified = 2009-06-15 07:34:36
+Mode = 
+Symbolic Link = 
+
+Path = PSS\ETC
+Folder = +
+Size = 
+Packed Size = 
+Modified = 2009-06-08 21:20:13
+Mode = 
+Symbolic Link = 
+
+Path = PSS\ETC\CP_EN.PSS
+Folder = -
+Size = 5439492
+Packed Size = 5439492
+Modified = 2009-06-15 07:34:42
+Mode = 
+Symbolic Link = 
+
+Path = PSS\ETC\CP_EP.PSS
+Folder = -
+Size = 6258692
+Packed Size = 6258692
+Modified = 2009-06-15 07:34:42
+Mode = 
+Symbolic Link = 
+
+Path = PSS\ETC\CP_FR.PSS
+Folder = -
+Size = 5439492
+Packed Size = 5439492
+Modified = 2009-06-15 07:34:42
+Mode = 
+Symbolic Link = 
+
+Path = PSS\ETC\CP_IT.PSS
+Folder = -
+Size = 5439492
+Packed Size = 5439492
+Modified = 2009-06-15 07:34:42
+Mode = 
+Symbolic Link = 
+
+Path = PSS\ETC\CP_KO.PSS
+Folder = -
+Size = 5439492
+Packed Size = 5439492
+Modified = 2009-06-15 07:34:43
+Mode = 
+Symbolic Link = 
+
+Path = PSS\ETC\CP_NT.PSS
+Folder = -
+Size = 5439492
+Packed Size = 5439492
+Modified = 2009-06-15 07:34:43
+Mode = 
+Symbolic Link = 
+
+Path = PSS\ETC\CP_SP.PSS
+Folder = -
+Size = 5439492
+Packed Size = 5439492
+Modified = 2009-06-15 07:34:42
+Mode = 
+Symbolic Link = 
+
+Path = PSS\ETC\FN_AC.PSS
+Folder = -
+Size = 5439492
+Packed Size = 5439492
+Modified = 2009-06-15 07:34:44
+Mode = 
+Symbolic Link = 
+
+Path = PSS\ETC\FN_EC.PSS
+Folder = -
+Size = 5439492
+Packed Size = 5439492
+Modified = 2009-06-15 07:34:44
+Mode = 
+Symbolic Link = 
+
+Path = PSS\ETC\FN_EM.PSS
+Folder = -
+Size = 5439492
+Packed Size = 5439492
+Modified = 2009-06-15 07:34:44
+Mode = 
+Symbolic Link = 
+
+Path = PSS\ETC\FN_WC.PSS
+Folder = -
+Size = 5439492
+Packed Size = 5439492
+Modified = 2009-06-15 07:34:45
+Mode = 
+Symbolic Link = 
+
+Path = PSS\ETC\FS_OP.PSS
+Folder = -
+Size = 5439492
+Packed Size = 5439492
+Modified = 2009-06-15 07:34:43
+Mode = 
+Symbolic Link = 
+
+Path = PSS\ETC\LG_EN.PSS
+Folder = -
+Size = 6258692
+Packed Size = 6258692
+Modified = 2009-06-15 07:34:38
+Mode = 
+Symbolic Link = 
+
+Path = PSS\ETC\LG_FR.PSS
+Folder = -
+Size = 6258692
+Packed Size = 6258692
+Modified = 2009-06-15 07:34:38
+Mode = 
+Symbolic Link = 
+
+Path = PSS\ETC\LG_IT.PSS
+Folder = -
+Size = 6258692
+Packed Size = 6258692
+Modified = 2009-06-15 07:34:37
+Mode = 
+Symbolic Link = 
+
+Path = PSS\ETC\LG_JP.PSS
+Folder = -
+Size = 5636100
+Packed Size = 5636100
+Modified = 2009-06-15 07:34:36
+Mode = 
+Symbolic Link = 
+
+Path = PSS\ETC\LG_KO.PSS
+Folder = -
+Size = 6258692
+Packed Size = 6258692
+Modified = 2009-06-15 07:34:38
+Mode = 
+Symbolic Link = 
+
+Path = PSS\ETC\LG_NT.PSS
+Folder = -
+Size = 6258692
+Packed Size = 6258692
+Modified = 2009-06-15 07:34:37
+Mode = 
+Symbolic Link = 
+
+Path = PSS\ETC\LG_SP.PSS
+Folder = -
+Size = 6258692
+Packed Size = 6258692
+Modified = 2009-06-15 07:34:37
+Mode = 
+Symbolic Link = 
+
+Path = PSS\ETC\ML_OP.PSS
+Folder = -
+Size = 7094276
+Packed Size = 7094276
+Modified = 2009-06-15 07:34:43
+Mode = 
+Symbolic Link = 
+
+Path = PSS\ETC\WT_OP.PSS
+Folder = -
+Size = 4620292
+Packed Size = 4620292
+Modified = 2009-06-15 07:34:44
+Mode = 
+Symbolic Link = 
+
+Path = PSS\ETC\CP_YN02.PSS
+Folder = -
+Size = 16859140
+Packed Size = 16859140
+Modified = 2009-06-15 07:34:41
+Mode = 
+Symbolic Link = 
+
+Path = PSS\ETC\CP_YN01.PSS
+Folder = -
+Size = 16859140
+Packed Size = 16859140
+Modified = 2009-06-15 07:34:40
+Mode = 
+Symbolic Link = 
+
+Path = 0_SOUND.AFS
+Folder = -
+Size = 793837568
+Packed Size = 793837568
+Modified = 2009-06-01 23:14:43
+Mode = 
+Symbolic Link = 
+
+Path = 0_TEXT.AFS
+Folder = -
+Size = 497891328
+Packed Size = 497891328
+Modified = 2009-07-02 10:49:30
+Mode = 
+Symbolic Link = 
+
+Path = J_SOUND.AFS
+Folder = -
+Size = 574912512
+Packed Size = 574912512
+Modified = 2009-06-01 23:21:11
+Mode = 
+Symbolic Link = 
+
+Path = J_TEXT.AFS
+Folder = -
+Size = 64425984
+Packed Size = 64425984
+Modified = 2009-06-19 05:26:36
+Mode = 
+Symbolic Link = 
+
+Path = OVER.AFS
+Folder = -
+Size = 13742080
+Packed Size = 13742080
+Modified = 2009-06-22 10:57:54
+Mode = 
+Symbolic Link = 
+
+Path = ROMLIST.DIR
+Folder = -
+Size = 65
+Packed Size = 65
+Modified = 2009-06-02 08:46:28
+Mode = 
+Symbolic Link = 
+
+Path = SYSTEM.CNF
+Folder = -
+Size = 57
+Packed Size = 57
+Modified = 2009-07-02 11:10:44
+Mode = 
+Symbolic Link = 
+
+Path = SLPM_551.82
+Folder = -
+Size = 3242128
+Packed Size = 3242128
+Modified = 2009-06-22 10:53:40
+Mode = 
+Symbolic Link = 
+

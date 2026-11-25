@@ -1,0 +1,201 @@
+ARCHIVO: J. League Winning Eleven 5.iso
+======================================================================
+
+7-Zip 24.09 (x64) : Copyright (c) 1999-2024 Igor Pavlov : 2024-11-29
+
+Scanning the drive for archives:
+1 file, 557154304 bytes (532 MiB)
+
+Listing archive: C:\Users\Yankee\OneDrive\Documentos\Games\PS2ISO\Winning Eleven\J. League Winning Eleven 5.iso
+
+--
+Path = C:\Users\Yankee\OneDrive\Documentos\Games\PS2ISO\Winning Eleven\J. League Winning Eleven 5.iso
+Type = Iso
+WARNINGS:
+There are data after the end of archive
+Physical Size = 557125632
+Tail Size = 28672
+Comment = 
+{
+System: PLAYSTATION
+Publisher: KONAMI TYO
+Preparer: KONAMI TYO
+Application: PLAYSTATION
+Copyright: KONAMI TYO
+VolumeSpaceSize: 557125632
+VolumeSetSize: 1
+VolumeSequenceNumber: 1
+}
+Created = 2001-09-24 02:13:06.00
+
+----------
+Path = SYSTEM.CNF
+Folder = -
+Size = 80
+Packed Size = 80
+Modified = 2001-09-21 03:17:34
+Mode = 
+Symbolic Link = 
+
+Path = SLPM_620.88
+Folder = -
+Size = 3818224
+Packed Size = 3818224
+Modified = 2001-09-24 01:55:38
+Mode = 
+Symbolic Link = 
+
+Path = SIO2MAN.IRX
+Folder = -
+Size = 6161
+Packed Size = 6161
+Modified = 2001-05-28 04:51:16
+Mode = 
+Symbolic Link = 
+
+Path = MTAPMAN.IRX
+Folder = -
+Size = 11013
+Packed Size = 11013
+Modified = 2001-05-28 04:51:16
+Mode = 
+Symbolic Link = 
+
+Path = MCMAN.IRX
+Folder = -
+Size = 90533
+Packed Size = 90533
+Modified = 2001-07-04 02:39:42
+Mode = 
+Symbolic Link = 
+
+Path = MCSERV.IRX
+Folder = -
+Size = 7353
+Packed Size = 7353
+Modified = 2001-07-04 02:39:42
+Mode = 
+Symbolic Link = 
+
+Path = PADMAN.IRX
+Folder = -
+Size = 43861
+Packed Size = 43861
+Modified = 2001-05-28 04:51:16
+Mode = 
+Symbolic Link = 
+
+Path = LIBSD.IRX
+Folder = -
+Size = 26301
+Packed Size = 26301
+Modified = 2001-06-19 05:08:28
+Mode = 
+Symbolic Link = 
+
+Path = SDRDRV.IRX
+Folder = -
+Size = 6345
+Packed Size = 6345
+Modified = 2001-05-28 04:51:16
+Mode = 
+Symbolic Link = 
+
+Path = CRI_ADXI.IRX
+Folder = -
+Size = 334718
+Packed Size = 334718
+Modified = 2001-08-10 07:52:02
+Mode = 
+Symbolic Link = 
+
+Path = AUDIO_J.IRX
+Folder = -
+Size = 239669
+Packed Size = 239669
+Modified = 2001-08-04 08:10:26
+Mode = 
+Symbolic Link = 
+
+Path = IOPRP23.IMG
+Folder = -
+Size = 230329
+Packed Size = 230329
+Modified = 2001-05-28 09:06:06
+Mode = 
+Symbolic Link = 
+
+Path = ATAD.IRX
+Folder = -
+Size = 11781
+Packed Size = 11781
+Modified = 2001-07-04 03:53:34
+Mode = 
+Symbolic Link = 
+
+Path = DEV9.IRX
+Folder = -
+Size = 9197
+Packed Size = 9197
+Modified = 2001-07-04 03:54:02
+Mode = 
+Symbolic Link = 
+
+Path = HDD.IRX
+Folder = -
+Size = 30101
+Packed Size = 30101
+Modified = 2001-07-04 02:39:30
+Mode = 
+Symbolic Link = 
+
+Path = PFS.IRX
+Folder = -
+Size = 49609
+Packed Size = 49609
+Modified = 2001-07-04 03:53:56
+Mode = 
+Symbolic Link = 
+
+Path = CDLIST_J.DIR
+Folder = -
+Size = 27
+Packed Size = 27
+Modified = 2001-07-17 23:14:10
+Mode = 
+Symbolic Link = 
+
+Path = FILEDATA.AFS
+Folder = -
+Size = 127225856
+Packed Size = 127225856
+Modified = 2001-09-24 01:56:42
+Mode = 
+Symbolic Link = 
+
+Path = WE5_OP.PSS
+Folder = -
+Size = 84115460
+Packed Size = 84115460
+Modified = 2001-08-23 02:13:56
+Mode = 
+Symbolic Link = 
+
+Path = SOUND_J.CAT
+Folder = -
+Size = 1468416
+Packed Size = 1468416
+Modified = 2001-07-03 05:07:24
+Mode = 
+Symbolic Link = 
+
+Path = SOUND_J.AFS
+Folder = -
+Size = 309590016
+Packed Size = 309590016
+Modified = 2001-08-06 07:11:16
+Mode = 
+Symbolic Link = 
+
+
+Warnings: 1

@@ -1,0 +1,241 @@
+ARCHIVO: World Soccer Winning Eleven 10.iso
+======================================================================
+
+7-Zip 24.09 (x64) : Copyright (c) 1999-2024 Igor Pavlov : 2024-11-29
+
+Scanning the drive for archives:
+1 file, 4442406912 bytes (4237 MiB)
+
+Listing archive: C:\Users\Yankee\OneDrive\Documentos\Games\PS2ISO\Winning Eleven\World Soccer Winning Eleven 10.iso
+
+--
+Path = C:\Users\Yankee\OneDrive\Documentos\Games\PS2ISO\Winning Eleven\World Soccer Winning Eleven 10.iso
+Type = Iso
+WARNINGS:
+There are data after the end of archive
+Physical Size = 4442357760
+Tail Size = 49152
+Comment = 
+{
+System: PLAYSTATION
+Publisher: KONAMI
+Preparer: KONAMI
+Application: PLAYSTATION
+Copyright: KONAMI
+VolumeSpaceSize: 4442357760
+VolumeSetSize: 1
+VolumeSequenceNumber: 1
+}
+Created = 2006-03-21 07:06:26.00
+
+----------
+Path = IOP
+Folder = +
+Size = 
+Packed Size = 
+Modified = 2006-02-28 06:42:31
+Mode = 
+Symbolic Link = 
+
+Path = IOP\AUDIO.IRX
+Folder = -
+Size = 66864
+Packed Size = 66864
+Modified = 2006-02-17 01:35:22
+Mode = 
+Symbolic Link = 
+
+Path = IOP\CDVDSTM.IRX
+Folder = -
+Size = 33521
+Packed Size = 33521
+Modified = 2003-10-09 03:44:44
+Mode = 
+Symbolic Link = 
+
+Path = IOP\CRI_ADXI.IRX
+Folder = -
+Size = 75173
+Packed Size = 75173
+Modified = 2005-02-28 08:36:06
+Mode = 
+Symbolic Link = 
+
+Path = IOP\LIBSD.IRX
+Folder = -
+Size = 30085
+Packed Size = 30085
+Modified = 2004-07-01 05:46:12
+Mode = 
+Symbolic Link = 
+
+Path = IOP\MCMAN.IRX
+Folder = -
+Size = 103677
+Packed Size = 103677
+Modified = 2005-05-19 02:04:41
+Mode = 
+Symbolic Link = 
+
+Path = IOP\MCSERV.IRX
+Folder = -
+Size = 7713
+Packed Size = 7713
+Modified = 2005-05-19 02:04:42
+Mode = 
+Symbolic Link = 
+
+Path = IOP\MTAPMAN.IRX
+Folder = -
+Size = 10853
+Packed Size = 10853
+Modified = 2003-10-30 01:39:06
+Mode = 
+Symbolic Link = 
+
+Path = IOP\PADMAN.IRX
+Folder = -
+Size = 45925
+Packed Size = 45925
+Modified = 2004-07-01 04:46:44
+Mode = 
+Symbolic Link = 
+
+Path = IOP\SDRDRV.IRX
+Folder = -
+Size = 9161
+Packed Size = 9161
+Modified = 2003-10-09 04:29:57
+Mode = 
+Symbolic Link = 
+
+Path = IOP\SIO2MAN.IRX
+Folder = -
+Size = 5217
+Packed Size = 5217
+Modified = 2005-05-19 02:13:28
+Mode = 
+Symbolic Link = 
+
+Path = IOP\USBD.IRX
+Folder = -
+Size = 35009
+Packed Size = 35009
+Modified = 2005-07-15 02:27:26
+Mode = 
+Symbolic Link = 
+
+Path = IOP\USBKEYBD.IRX
+Folder = -
+Size = 13701
+Packed Size = 13701
+Modified = 2006-02-25 07:02:32
+Mode = 
+Symbolic Link = 
+
+Path = IOP\USBPSPCM.IRX
+Folder = -
+Size = 54401
+Packed Size = 54401
+Modified = 2005-06-14 07:05:44
+Mode = 
+Symbolic Link = 
+
+Path = IOP\IOPRP300.IMG
+Folder = -
+Size = 278305
+Packed Size = 278305
+Modified = 2004-08-20 01:53:28
+Mode = 
+Symbolic Link = 
+
+Path = ROMLIST.DIR
+Folder = -
+Size = 78
+Packed Size = 78
+Modified = 2006-02-28 08:33:45
+Mode = 
+Symbolic Link = 
+
+Path = SYSTEM.CNF
+Folder = -
+Size = 57
+Packed Size = 57
+Modified = 2006-03-17 00:48:09
+Mode = 
+Symbolic Link = 
+
+Path = BOOT.AFS
+Folder = -
+Size = 508384
+Packed Size = 508384
+Modified = 2006-03-21 07:05:56
+Mode = 
+Symbolic Link = 
+
+Path = J_SOUND.AFS
+Folder = -
+Size = 640436224
+Packed Size = 640436224
+Modified = 2006-02-24 01:48:24
+Mode = 
+Symbolic Link = 
+
+Path = J_TEXT.AFS
+Folder = -
+Size = 25432064
+Packed Size = 25432064
+Modified = 2006-03-20 07:11:08
+Mode = 
+Symbolic Link = 
+
+Path = MODULE.AFS
+Folder = -
+Size = 437120
+Packed Size = 437120
+Modified = 2006-03-21 07:05:56
+Mode = 
+Symbolic Link = 
+
+Path = OVER.AFS
+Folder = -
+Size = 10477568
+Packed Size = 10477568
+Modified = 2006-03-21 07:05:55
+Mode = 
+Symbolic Link = 
+
+Path = SLPM_663.74
+Folder = -
+Size = 2926456
+Packed Size = 2926456
+Modified = 2006-03-21 07:05:03
+Mode = 
+Symbolic Link = 
+
+Path = 0_SOUND.AFS
+Folder = -
+Size = 578983936
+Packed Size = 578983936
+Modified = 2006-02-24 01:44:33
+Mode = 
+Symbolic Link = 
+
+Path = 0_TEXT.AFS
+Folder = -
+Size = 424609792
+Packed Size = 424609792
+Modified = 2006-03-20 07:10:43
+Mode = 
+Symbolic Link = 
+
+Path = WE10_OP.PSS
+Folder = -
+Size = 74366980
+Packed Size = 74366980
+Modified = 2006-03-13 02:12:40
+Mode = 
+Symbolic Link = 
+
+
+Warnings: 1
