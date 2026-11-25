@@ -1,0 +1,730 @@
+[cv0a.img]
+----------
+1 Competitions logos 256x256
+2 Competitions logos 128x128
+3 Flags 128x128 (maybe nationality)
+4 Flags 64x64 (maybe nationality)
+5 Teams Flags 128x128
+6 Teams Flags 64x64
+
+[cv01.img]
+----------
+Balls
+1 Ball cursor
+2 Classic ball Black and White
+3 Classic ball White
+4 Unknown ball
+5 Unknown ball
+6 Purple ball
+7 WE-PES 2008 Ball blue
+8 New PES Ball
+9 Adidas Teamgheist 2 white
+10 Adidas Finale CL Moscou 2008
+11 Adidas Finale CL 2009
+12 Nike Total 90 Omni White Yellow
+13 Classic ball Black and White
+14 Puma King
+15 Classic ball Black and White
+16 Classic ball Black and White
+17 Classic ball Black and White
+18 Classic ball Black and White
+19 Classic ball Black and White
+20 Ball cursor
+
+[cv02.img] - param.dat
+----------------------
+1 Nationality Name Database
+2 Font database
+3 Player Name (Option File)
+6 Team roster
+8 Formation team's
+9 Team Names
+11 Kit link
+
+
+[cv03.img]
+----------
+2-39 spectator faces
+52 Microphones
+55 Microphones
+57 Microphones
+101-111 Winners boards
+173 "This is my game" logo
+273-280 Referees kits
+300-307 Microphones
+
+[cv05.img]
+---------
+2 Menus
+11 Menus
+13 Menus
+15 Menus
+16 Common window
+21 Menu
+78 Xbox controller
+99 Boots previews
+101 Stadiums previews
+136 Balls preview
+143-145 Menus
+171 scoreboard Champions League
+433 Stadiums previews
+
+[cv06.img]
+----------
+
+727-1915 Faces & Hairs view them here -> Click Me
+2247-2258 Kits numbers
+2259-3294 Kits Fonts
+3295-4318 Kits numbers 
+4319-5507 Hairs
+5820 gloves
+7832-8343 Kits
+7801 boot konami Style Black
+7802 boot konami Style White
+7803 boot konami Style Red
+7804 boot konami Style Blue
+7805 boot Adidas Predator
+7806 boot Adidas Adipure
+7807 boot Adidas F50 Green
+7808 boot Adidas F50 white
+7809 boot konami Style Green
+7810 boot konami Style Yellow
+7811 boot konami Style Violette
+7812 boot konami Style Orange
+7813 boot Puma White
+7814 boot Puma Gold
+7815 boot Puma Yellow
+7816 boot Puma Black
+8345 Kit Texture
+
+Kits List
+Code:
+
+Team 	        Kit	Numbers	Fonts
+Czech Republic	7834-7835	3299	2275
+England	        7836-7837	3303    2279
+France	        7838-7839	3307	2283
+Italy	        7840-7841	3311	2287
+Netherlands	7842-7843	3315	2291
+Portugal	7844-7845	3319	2295
+Spain	        7846-7847	3323	2299
+Sweden	        7848-7849	3327	2303
+Argentina	7850-7851	3331	2307
+Brazil	        7852-7853	3335	2311
+Japan	        7854-7855	3339	2315
+South Korea	7856-7857	3343	2319
+Australia	7858-7859	3347	2323
+De Graafschap	7860-7861	3351	2327
+training_w-o	7862-7863	3355	2331
+Monaco	        7864-7865	3359	2335
+Le Mans	        7866-7867	3363	2339
+Lille	        7868-7869	3367	2343
+Rennais	        7870-7871	3371	2347
+Nice	        7872-7873	3375	2351
+Sochaux	        7874-7875	3379	2355
+PSG	        7876-7877	3383	2359
+Lyon	        7878-7879	3387	2363
+Nancy	        7880-7881	3391	2367
+Saint Etienne	7882-7883	3395	2371
+Nantes	        7884-7885	3399	2375
+Marseille	7886-7887	3403	2379
+---------	7888-7889	3407	2383
+---------	7890-7891	3411    2387
+Lorient	        7892-7893	3415	2391
+---------	7894-7895	3419	2395
+Bordeaux	7896-7897	3423	2399
+Valenciennes	7898-7899	3427	2403
+---------	7900-7901	3431	2407
+Atalanta	7902-7903	3435	2411
+---------	7904-7905	3439	2415
+Cagliari	7906-7907	3443	2419
+Catania	        7908-7909	3447	2423
+---------	7910-7911	3451	2427
+Chievo Verona	7912-7913	3455	2431
+Fiorentina	7914-7915	3459	2435
+Inter	        7916-7917	3463	2439
+Juventus	7918-7919	3467	2443
+---------	7920-7921	3471	2447
+Milan	        7922-7923	3475	2451
+---------	7924-7925	3479	2455
+Palermo	        7926-7927	3483	2459
+---------	7928-7929	3487	2463
+Reggina	        7930-7931	3491	2467
+Roma	        7932-7933	3495	2471
+Sampdoria	7934-7935	3499	2475
+Siena	        7936-7937	3503	2479
+Torino	        7938-7939	3507	2483
+Udinese	        7940-7941	3511	2487
+Deportivo	7942-7943	3515	2491
+ADO Den Haag	7944-7945	3519	2495
+Ajax	        7946-7947	3523	2499
+AZ	        7948-7949	3527	2503
+---------	7950-7951	3531	2507
+Feyenoord	7952-7953	3535	2511
+Groningen	7954-7955	3539	2515
+Heerenveen	7956-7957	3543	2519
+Heracles	7958-7959	3547	2523
+NAC	        7960-7961	3551	2527
+NEC	        7962-7963	3555	2531
+PSV	        7964-7965	3559	2535
+---------	7966-7967	3563	2539
+Roda	        7968-7969	3567	2543
+Sparta Rotte	7970-7971	3571	2547
+Twente	        7972-7973	3575	2551
+Utrecht	        7974-7975	3579	2555
+Vitesse 	7976-7977	3583	2559
+Willem II	7978-7979	3587	2563
+Liverpool	7980-7981	3591	2567
+Barcelona	7982-7983	3595	2571
+MU      	7984-7985	3599	2575
+---------	7986-7987	3603	2579
+Espanyol	7988-7989	3607	2583
+---------	7990-7991	3611	2587
+---------	7992-7993	3615	2591
+---------	7994-7995	3619	2595
+---------	7996-7997	3623	2599
+Mallorca	7998-7999	3627	2603
+---------	8000-8001	3631	2607
+Real	        8002-8003	3635	2611
+---------	8004-8005	3639	2615
+---------	8006-8007	3643	2619
+---------	8008-8009	3647	2623
+---------	8010-8011	3651	2627
+---------	8012-8013	3655	2631
+---------	8014-8015	3659	2635
+---------	8016-8017	3663	2639
+HJK Helsinki	8018-8019	3667	2643
+Copenhagen	8020-8021	3671	2647
+---------	8022-8023	3675	2651
+AEK	        8024-8025	3679	2655
+Lazio    	8026-8027	3683	2659
+Rosenborg	8028-8029	3687	2663
+---------	8030-8031	3691	2667
+Porto	        8032-8033	3695	2671
+Sporting	8034-8035	3699	2675
+Celtic	        8036-8037	3703	2679
+Rangers	        8038-8039	3707	2683
+---------	8040-8041	3711	2687
+Galatasaray	8042-8043	3715	2691
+Dynamo Kyiv	8044-8045	3719	2695
+Croatia  	8046-8047	3723	2699
+Greece          8048-8049	3727	2703
+train_black-red	8050-8051	3731	2707
+train_red-green	8052-8053	3735	2711
+Caen    	8054-8055	3739	2715
+---------	8056-8057	3743	2719
+---------	8058-8059	3747	2723
+River Plate	8060-8061	3751	2727
+Internacional	8062-8063	3755	2731
+Ireland 	8064-8065	3759	2735
+Scotland	8066-8067	3763	2739
+Turkey  	8068-8069	3767	2743
+Cote d'Ivoire	8070-8071	3771	2747
+Ghana   	8072-8073	3775	2751
+Athletic	8074-8075	3779	2755
+---------	8076-8077	3783	2759
+Toulouse	8078-8079	3787	2763
+Genoa   	8080-8081	3791	2767
+Napoli   	8082-8083	3795	2771
+---------	8084-8085	3799	2775
+---------	8086-8087	3803	2779
+Anderlecht	8088-8089	3807	2783
+Brugge  	8090-8091	3811	2787
+Dinamo Zagreb	8092-8093	3815	2791
+---------	8094-8095	3819	2795
+---------	8096-8097	3823	2799
+Spartak Moscow	8098-8099	3827	2803
+---------	8100-8101	3831	2807
+Red Star	8102-8103	3835	2811
+AIK     	8104-8105	3839	2815
+Hammarby	8106-8107	3843	2819
+---------	8108-8109	3847	2823
+Goteborg	8110-8111	3851	2827
+Besiktas	8112-8113	3855	2831
+Fenerbahce	8114-8115	3859	2835
+Boca Juniors	8116-8117	3863	2839
+---------	8118-8119	3867	2843
+Olympiacos	8120-8121	3871	2847
+Panathinaikos	8122-8123	3875	2851
+Villarreal	8124-8125	3879	2855
+Basel   	8126-8127	3883	2859
+Benfica  	8128-8129	3887	2863
+Auxerre 	8130-8131	3891	2867
+train_blue-yell	8132-8133	3895	2871
+train_green-ora	8134-8135	3899	2875
+train_yellow-bl	8136-8137	3903	2879
+train_violet-gr	8138-8139	3907	2883
+train_orange-bl	8140-8141	3911	2887
+train_navy-yell	8142-8143	3915	2891
+train_sky-red	8144-8145	3919	2895
+train_darkred-g	8146-8147	3923	2899
+train_pink-viol	8148-8149	3927	2903
+PES     	8150-8151	3931	2907
+Bologna  	8152-8153	3935	2911
+Lecce   	8154-8155	3939	2915
+---------	8156-8157	3943	2919
+---------	8158-8159	3947	2923
+Northern Irela	8160-8161	3951	2927
+---------	8162-8163	3955	2931
+---------	8164-8165	3959	2935
+Grenoble	8166-8167	3963	2939
+Le Havre	8168-8169	3967	2943
+Volendam	8170-8171	3971	2947
+---------	8172-8173	3975	2951
+Standard	8174-8175	3979	2955
+Slavia  	8176-8177	3983	2959
+Brondby  	8178-8179	3987	2963
+Steaua  	8180-8181	3991	2967
+Cluj    	8182-8183	3995	2971
+Zenit   	8184-8185	3999	2975
+Shakhtar	8186-8187	4003	2979
+MU CL   	8188-8189	4007	2983
+---------	8190-8191	4011	2987
+Lyon CL  	8192-8193	4015	2991
+Bordeaux CL	8194-8195	4019	2995
+Inter CL	8196-8197	4023	2999
+Roma CL  	8198-8199	4027	3003
+PSV CL  	8200-8201	4031	3007
+Villarreal CL	8202-8203	4035	3011
+Porto CL	8204-8205	4039	3015
+Sporting CL	8206-8207	4043	3019
+Zenit CL	8208-8209	4047	3023
+Celtic CL	8210-8211	4051	3027
+Real CL  	8212-8213	4055	3031
+Cluj CL 	8214-8215	4059	3035
+
+
+[cv09.img]
+----------
+2-19 supporters
+21 supporters flags
+23-24 adboards
+25-29 are adboards but need hex editing to be viewed in GGS
+30 adboards
+914 Corner Flag
+918-925 Starting circle flags (CL, Euro...)
+
+CLUB HOUSE
+38
+45
+
+SAN SIRO
+80 day_summer
+87 day_winter
+94 evening_summer
+101 evening_winter
+108 night_summer
+115 night_winter
+
+CAMP NOU
+122 day_summer
+129 day_winter
+136 evening_summer
+143 evening_winter
+150 night_summer
+157 night_winter
+
+ORANGE ARENA
+164 day_summer
+171 day_winter
+178 evening_summer
+185 evening_winter
+192 night_summer
+199 night_winter
+
+Allian Arena (Regenbogen Platz)
+206 day_summer
+213 day_winter
+220 evening_summer
+227 evening_winter
+234 night_summer
+241 night_winter
+
+STADE LOUIS II
+248 day_summer
+255 day_winter
+262 evening_summer
+269 evening_winter
+276 night_summer
+283 night_winter
+
+VILLE MARIE STADIUM
+290 day_summer
+297 day_winter
+304 evening_summer
+311 evening_winter
+318 night_summer
+325 night_winter
+
+BRISTOL MARY STADIUM
+332 day_summer
+339 day_winter
+346 evening_summer
+353 evening_winter
+360 night_summer
+367 night_winter
+
+MOHAMED LEWIS STADIUM
+374 day_summer
+381 day_winter
+388 evening_summer
+395 evening_winter
+402 night_summer
+409 night_winter
+
+KONAMI STADIUM
+416 day_summer
+423 day_winter
+430 evening_summer
+437 evening_winter
+444 night_summer
+451 night_winter
+
+STADIO OLIMPICO
+458 day_summer
+465 day_winter
+472 evening_summer
+479 evening_winter
+486 night_summer
+493 night_winter
+
+ESTADIO DO DRAGAO(lock stadium)
+500 day_summer
+507 day_winter
+514 evening_summer
+521 evening_winter
+528 night_summer
+535 night_winter
+
+SANTIAGO BERNABEU
+542 day_summer
+549 day_winter
+556 evening_summer
+563 evening_winter
+570 night_summer
+577 night_winter
+
+STOCKHOLM ARENA
+584 day_summer
+591 day_winter
+598 evening_summer
+605 evening_winter
+612 night_summer
+619 night_winter
+
+ANTLION COLOSSEUM
+626 day_summer
+633 day_winter
+640 evening_summer
+647 evening_winter
+654 night_summer
+661 night_winter
+
+ESTADIO DA LUZ
+668 day_summer
+675 day_winter
+682 evening_summer
+689 evening_winter
+696 night_summer
+703 night_winter
+
+ESTADIO DO DRAGAO
+710 day_summer
+717 day_winter
+724 evening_summer
+731 evening_winter
+738 night_summer
+745 night_winter
+
+ESTADIO JOSE ALVALADE
+752 day_summer
+759 day_winter
+766 evening_summer
+773 evening_winter
+780 night_summer
+787 night_winter
+
+STADE DE FRANCE
+794 day_summer
+801 day_winter
+808 evening_summer
+815 evening_winter
+822 night_summer
+829 night_winter
+
+WEMBLEY STADIUM
+836 day_summer
+843 day_winter
+850 evening_summer
+857 evening_winter
+864 night_summer
+871 night_winter
+
+STADIO OLIMPICO DI TORINO
+878 day_summer
+885 day_winter
+892 evening_summer
+899 evening_winter
+906 night_summer
+913 night_winter 
+
+
+[cs0d.img]
+----------
+Chants and musics
+
+Music can be found in cs0d.img, in slots 90-150
+
+Default Top Menu & Exhibition Match Squad Select Music:
+unnamed_96.adx
+unnamed_104.adx
+unnamed_106.adx
+unnamed_109.adx
+unnamed_122.adx
+
+Default Highlights Music:
+unnamed_91.adx
+unnamed_92.adx
+unnamed_93.adx
+unnamed_94.adx
+unnamed_95.adx
+
+Default Edit Menu music:
+unnamed_97.adx
+unnamed_118.adx
+
+Default League & Master League tracks:
+unnamed_98.adx
+unnamed_121.adx
+unnamed_101.adx
+unnamed_100.adx
+unnamed_115.adx
+
+Default Cup tracks:
+unnamed_137.adx
+unnamed_140.adx
+unnamed_138.adx
+
+Default Become a Legend Mode music:
+114,119 and 123
+
+Default Champions League Music
+32, 33, 34, 35 
+
+Chantlist: (org. Konami, no relinked)
+is only for "chants pattern preview"
+
+164-168 Dutch
+169-173 Eastern European
+174-178 African
+179-183 North American
+184-188 South American
+189-193 British
+194-198 Spanish
+199-203 German
+204-208 Italian
+209-213 Asian
+214-218 "Default"
+219-223
+224-228
+229-233
+234-238
+239-243
+244-248 Anderlecht,Standard,Brondby,Kopenhagen,Helsinki,Ro senborg,Benfica,Zenit,Celtic,A.I.K.,Geborg
+Hammarby,Basel,PES United,WE United,GENERIC_Ligue1,GENERIC_Eredivisie,GENERIC_M iddle_Europe,
+GENERIC_Asia/Ozeanien
+249-253 Spain
+254-258 Dinamo Zagreb,Slavia Praha,Olympiacos,Steaua,CFR_CLUJ,
+Svezda,Besiktas,Galatasaray,Donetsk,Kyiv,GENERIC_S outh/East_Europe
+259-263 Fenerbahce, Turkey
+264-268 GENERIC_African
+269-273 GENERIC_America
+274-278 Boca Juniors, River Plate,GENERIC_South America
+279-283 GENERIC_Premier League
+284-288 GENERIC_Liga BBVA
+289-293 GENERIC (german)_OTHER B
+294-298 GENERIC_Serie A
+299-303
+304-308
+309-313 Thailand,UAE
+314-318
+319-323 Default
+324-328 Original (Applause Based)
+329-333 Original (Drumming Based)
+334-338 Original (Cheering Based)
+339-343 Original (Normal Tempo)
+344-348 Original (High Tempo)
+349-353 ********************little fan slot (used in Master League)************
+354-358 ********************little fan slotII (used in Master League)************
+359-363 Scotland
+364-368 Wales
+369-373 England
+374-378 Portugal
+379-383 France
+384-388 Netherlands
+389-393 Switzerland
+394-398 Italia
+399-403 Czech
+404-408 Germany
+409-413 Denmark
+414-418 Croatia
+419-423 Bulgaria
+424-428 Russia
+429-433 Mexico
+434-438 Brazil
+439-443 Argentina
+444-448 Japan
+449-453 South Korea
+454-458 China
+459-463 Iran
+464-468 Saudi Arabia
+469-473 Manchester United
+474-478
+479-483
+484-488 Liverpool
+489-493 Barcelona
+494-498 Real Madrid
+499-503 Monaco
+504-508 Olympique De Marseille
+509-513 Paris
+514-518 Bordeaux
+519-523 Ajax
+524-528 PSV
+529-533 Inter
+534-538 Juventus
+539-543 Milan
+544-548 Lazio
+549-553 AS Roma
+554-558
+559-563 Rangers
+564-568 Spartak Moscow
+569-573 Atletico Madrid
+574-578 Olympique Lyonnais
+579-583 Udinese
+584-588 Porto
+589-593 Sporting
+594-598
+599-603 Panathinaikos
+604-608 LOSC Lille
+609-613 OGC Nice Daﾁzur
+614-618 Stade Rennais
+619-623 Sochaux Montbeliard
+624-628 Toulouse
+629-633 Palermo
+634-638 Sampdoria
+639-643 Siena
+644-648 AZ Alkmaar
+649-653 Groningen
+654-658 Vitesse
+659-663 Athletic Club
+664-668 Mallorca
+669-673
+674-678 Racing Santander
+679-683 Sevilla
+684-688 Brugge
+689-693 A.E.K. Athens
+694-698 Catania
+699-703 Genoa
+704-708 Napoli
+709-713 Torino
+714-718 De Graafschap
+719-723
+724-728 Stade Malherbe Caen
+729-733 Lorient Bretagne Sud
+734-738 Nancy Lorraine
+739-743 Saint-Etienne
+744-748 Internacional
+749-753
+754-758
+759-763
+764-768
+769-773 Valenciennes 
+
+
+-----------------------------------------------------------------------------------------------------------------
+
+##########################
+AFTER KONAMI 1.2 PATCH!
+##########################
+
+[cv0f.img]
+----------
+unnamed_1.bin - unnamed_5.bin ---> Balls
+unnamed_134.bin - unnamed_645.bin ---> Kit fonts
+unnamed_646.bin - unnamed_1157.bin ---> Kit numbers
+unnamed_1158.bin ---> National team names
+unnamed_1160.bin ---> Player names
+unnamed_1165.bin ---> Team names
+unnamed_1167.bin ---> Param
+unnamed_1169.bin ---> Large logos 128
+unnamed_1170.bin ---> Small logos 64
+unnamed_1172.bin - unnamed_1427.bin ---> Kits
+
+cv0f.img kits map
+
+134-277   fonts
+182-277   CL fonts
+646-789   numbers
+694-789   CL numbers
+1172-1243 kits
+1196-1243 CL kits
+
+********************************************
+std
+Name               Font    Numbers Kit
+France             134-137 646-649 1172-1173
+Juventus[CL]       138-141 650-653 1174-1175
+Athletic           142-145 654-657 1176-1177
+Espanyol           146-149 658-661 1178-1179
+Atletico           150-153 662-665 1180-1181
+Mallorca           154-157 666-669 1182-1183
+Racing             158-161 670-673 1184-1185
+Sevilla            162-165 674-677 1186-1187
+Valladolid         166-169 678-681 1188-1189
+Slavia             170-173 682-685 1190-1191
+Sporting           174-177 686-689 1192-1193
+Shahtar            178-181 690-693 1194-1195 
+********************************************
+cl
+Name               Font    Numbers Kit
+Liverpool          182-185 694-697 1196-1197
+Manchester United  186-189 698-701 1198-1199
+Bordeaux           190-193 702-705 1200-1201
+Lyon               194-197 706-709 1202-1203
+Marseille          198-201 710-713 1204-1205
+Fiorentina         202-205 714-717 1206-1207
+Inter              206-209 718-721 1208-1209
+Roma               210-213 722-725 1210-1211
+PSV                214-217 726-729 1212-1213
+Real Madrid        218-221 730-733 1214-1215
+Villareal          222-225 734-737 1216-1217
+Porto              226-229 738-741 1218-1219
+Sporting           230-233 742-745 1220-1221
+CFR                234-237 746-749 1222-1223
+Steaua             238-241 750-753 1224-1225
+Zenit              242-245 754-757 1226-1227
+Celtic             246-249 758-761 1228-1229
+Fenerbahce         250-253 762-765 1230-1231
+Shahtar            254-257 766-769 1232-1233
+Dynamo             258-261 770-773 1234-1235
+Barcelona          262-265 774-777 1236-1237
+Atletico           266-269 778-781 1238-1239
+Panatinaikos       270-273 782-785 1240-1241
+Basel              274-277 786-789 1242-1243
+********************************************
+
+
+
+
+pdata.img
+---------
+unnamed_2.bin ---> Boot previews
+unnamed_3.bin - unnamed_5.bin ---> Menus
+unnamed_12.bin ---> adidas F50.9 (black)
+unnamed_13.bin ---> adidas F50.9 (white)
+unnamed_20.bin ---> CL scoreboard
+unnamed_27.bin ---> CL scoreboard
+unnamed_34.bin ---> CL scoreboard
+unnamed_41.bin ---> CL scoreboard
+unnamed_48.bin ---> CL scoreboard
+unnamed_55.bin ---> CL scoreboard 
