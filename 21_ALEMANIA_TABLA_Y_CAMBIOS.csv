@@ -1,0 +1,24 @@
+﻿ID;Nombre original;Nombre real;Camiseta;FaceID;HairID;Confianza;Fuentes;Operaciones;Estado
+66563;SCHWARZ;LEHMANN;LEHMANN;915;4507;media;"Cyberly/CheatCC/SuperCheats; csv VirtuaRED";nombre,cara(Default->Special);aplicar
+71944;MERILRECKER;MERTESACKER;MERTESACKER;928;4520;media;"Cyberly/CheatCC/SuperCheats; csv";nombre,cara(Default->Special);aplicar
+67755;MESSENGER;C. METZELDER;METZELDER;911;4503;alta;"ID 2219->67755 (editor); Cyberly; registro real 2219 Special 911";nombre,cara(Default->Special);aplicar
+69955;FULLDRISHE;FRIEDRICH;FRIEDRICH;905;4497;media;"Cyberly/CheatCC/SuperCheats; csv";nombre,cara(Default->Special);aplicar
+71873;ROME;LAHM;LAHM;929;4521;media;"CheatCC; csv";nombre,cara(Default->Special);aplicar
+69346;FRUTES;FRINGS;FRINGS;937;4529;media;"CheatCC; csv";nombre,cara(Default->Special);aplicar
+66546;KRUGER;BALLACK;BALLACK;922;4514;alta;"ID 1010->66546 (editor); CheatCC; registro real 1010 Special 922";nombre,cara(Default->Special);aplicar
+70470;SLINSLIZEL;SCHWEINSTEIGER;SCHWEINSTEIGER;907;4499;media;"CheatCC; csv";nombre,cara(Default->Special);aplicar
+72062;POMATSKI;PODOLSKI;PODOLSKI;920;4512;media;"CheatCC; csv";nombre,cara(Default->Special);aplicar
+68210;KLOSE;KLOSE;KLOSE;925;4517;alta;"CheatCC; csv; prueba previa; Klose ya editado";nombre,cara(ya Special: copias);aplicar
+74877;GOLTZ;M. GOMEZ;GOMEZ;;;baja;"CheatCC; sin cara en csv";nombre;aplicar
+71516;HULEGRASE;HILDEBRAND;HILDEBRAND;936;4528;alta;"Cyberly/CheatCC/SuperCheats; registro real 5980 Special 936";nombre,cara(Default->Special);aplicar
+69333;ELKA;ENKE;ENKE;;;media;"Cyberly/CheatCC; sin cara en csv";nombre;aplicar
+95771;CASTROL;G. CASTRO;CASTRO;;;media;"Cyberly/CheatCC; sin cara en csv";nombre;aplicar
+95755;JARGAN;JANSEN;JANSEN;;;media;"Cyberly/CheatCC; sin cara en csv";nombre;aplicar
+71174;FNICH;FRITZ;FRITZ;;;baja;"Cyberly; sin cara en csv";nombre;aplicar
+68523;HITMACHER;HITZLSPERGER;HITZLSPERGER;;;media;"Cyberly/SuperCheats; sin cara en csv";nombre;aplicar
+70002;BOTANASKI;BOROWSKI;BOROWSKI;935;4527;media;"Cyberly/SuperCheats; csv";nombre,cara(Default->Special);aplicar
+67782;SLOEGER;SCHNEIDER;SCHNEIDER;908;4500;media;"Cyberly/SuperCheats; csv";nombre,cara(Default->Special);aplicar
+101413;HISNEIT;HILBERT;HILBERT;;;baja;"Cyberly; sin cara en csv";nombre;aplicar
+71170;TMORAUTKI;TROCHOWSKI;TROCHOWSKI;;;baja;"Cyberly; sin cara en csv";nombre;aplicar
+66562;NOGLAU;NEUVILLE;NEUVILLE;926;4518;baja;"Cyberly; csv (O. Neuville)";nombre,cara(Default->Special);aplicar
+70563;KMOLO;KURANYI;KURANYI;918;4510;baja;"Cyberly (3 paginas); csv; cara asignada a mano en PC";nombre,cara(Default->Special);aplicar
