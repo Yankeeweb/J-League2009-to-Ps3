@@ -1,0 +1,49 @@
+﻿ANALISIS PES 2009 - SOLO LECTURA
+Carpeta: C:\Program Files (x86)\KONAMI\Pro Evolution Soccer 2009\img
+Fecha: 11/25/2026 14:25:39
+
+ARCHIVOS ENCONTRADOS
+
+cs0d.img | 1516216320 bytes | AFS | AFS=True | Entradas=783 | Tabla valida=True
+cv00.img | 69449728 bytes | AFS | AFS=True | Entradas=233 | Tabla valida=True
+cv01.img | 4687872 bytes | AFS | AFS=True | Entradas=21 | Tabla valida=True
+cv02.img | 591872 bytes | AFS | AFS=True | Entradas=13 | Tabla valida=True
+cv03.img | 271046656 bytes | AFS | AFS=True | Entradas=408 | Tabla valida=True
+cv04.img | 1501184 bytes | AFS | AFS=True | Entradas=485 | Tabla valida=True
+cv05.img | 39458816 bytes | AFS | AFS=True | Entradas=502 | Tabla valida=True
+cv06.img | 1788258304 bytes | AFS | AFS=True | Entradas=8347 | Tabla valida=True
+cv07.img | 5949440 bytes | AFS | AFS=True | Entradas=5 | Tabla valida=True
+cv08.img | 50663424 bytes | AFS | AFS=True | Entradas=33 | Tabla valida=True
+cv09.img | 1339144192 bytes | AFS | AFS=True | Entradas=929 | Tabla valida=True
+cv0a.img | 2666496 bytes | AFS | AFS=True | Entradas=7 | Tabla valida=True
+cv0b.img | 528384 bytes | AFS | AFS=True | Entradas=2 | Tabla valida=True
+pdata.img | 9365504 bytes | AFS | AFS=True | Entradas=56 | Tabla valida=True
+pinfo.img | 696 bytes | Desconocida | AFS=False | Entradas=0 | Tabla valida=False
+  No presenta firma AFS estandar.
+rs0e_e.img | 575899648 bytes | AFS | AFS=True | Entradas=10454 | Tabla valida=True
+rs0e_f.img | 453480448 bytes | AFS | AFS=True | Entradas=9521 | Tabla valida=True
+rs0e_g.img | 572393472 bytes | AFS | AFS=True | Entradas=9606 | Tabla valida=True
+rs0e_i.img | 432582656 bytes | AFS | AFS=True | Entradas=7185 | Tabla valida=True
+rs0e_j.img | 1029638144 bytes | AFS | AFS=True | Entradas=39226 | Tabla valida=True
+rs0e_s.img | 509198336 bytes | AFS | AFS=True | Entradas=9566 | Tabla valida=True
+rv0c_e.img | 8833024 bytes | AFS | AFS=True | Entradas=109 | Tabla valida=True
+rv0c_f.img | 8855552 bytes | AFS | AFS=True | Entradas=109 | Tabla valida=True
+rv0c_g.img | 8853504 bytes | AFS | AFS=True | Entradas=109 | Tabla valida=True
+rv0c_i.img | 8845312 bytes | AFS | AFS=True | Entradas=109 | Tabla valida=True
+rv0c_j.img | 8810496 bytes | AFS | AFS=True | Entradas=109 | Tabla valida=True
+rv0c_q.img | 8847360 bytes | AFS | AFS=True | Entradas=109 | Tabla valida=True
+rv0c_s.img | 8845312 bytes | AFS | AFS=True | Entradas=109 | Tabla valida=True
+
+Total de archivos: 28
+Total de entradas examinadas: 98145
+Entradas duplicadas: 546
+
+PISTAS PARA EL ANALISIS
+rs0e_*.img: archivos asociados historicamente a relatos.
+rv0c_*.img: recursos regionales/graficos.
+cs0d.img: archivo relacionado con sonido central.
+
+ADVERTENCIA:
+Mismo indice no significa mismo contenido.
+Las firmas son indicios, no identificaciones definitivas.
+No se modifico ningun archivo original.
