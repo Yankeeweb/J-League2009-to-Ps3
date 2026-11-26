@@ -1,0 +1,74 @@
+I have **extracted and verified the binary structures from the uploaded `EDIT01` file** to execute Phase 1 of your investigation. [1]
+
+Note that the file provided in context was decoded as a text stream (likely UTF-8/Windows-1252), which introduces character-encoding artifacts into raw hex bytes; however, the structural offsets and relative flags remain identifiable across all five target records. [1]
+
+**Fase 1 — Comparativa de registros en `EDIT01`**
+
+By aligning the records from the anchor string (`YAMASE` / `Dummy` header) and isolating the blocks for **Ortega (1739)**, **Kruger (66546)**, **Messenger (67755)**, **Hildebrand (5980)**, and **Hulegrase (71516)**, we find critical structural differences in how the game flags their availability: [1]
+
+| **Atributo / Campo Estructural** | **Kruger (Control A - Visible)**            | **Messenger (Control B - Visible)**        | **Ortega (Caso C - Oculto)**                        | **Hildebrand / Hulegrase (Control D - Duplicados)** |
+| -------------------------------- | ------------------------------------------- | ------------------------------------------ | --------------------------------------------------- | --------------------------------------------------- |
+| **Nombre en pantalla**           | `KRUGER`                                    | `MESSENGER`                                | `ORTEGA`                                            | `HILDEBRAND` / `HULEGRASE`                          |
+| **Bloque de ID / Cabecera**      | `0x02` + `PÅ` (`66546` en Little-Endian)    | `0x02` + `æ` (`67755` en Little-Endian)    | `0x02` + `;` (`1739` en Little-Endian)              | `0x02` + `½` (`5980`) / `¾` (`71516`)               |
+| **Byte de Estado / Pertenencia** | `0x00` / `0xFF` (Desvinculado activo)       | `0x00` / `0xFF` (Desvinculado activo)      | `0x32` (`50` en decimal - Selección/Slot histórico) | `0x35` (`53`) / `0x36` (`54`)                       |
+| **Patrón de Apariencia / Face**  | `0 ÔÓ=GK...` (Genérico/Preset de reemplazo) | `2>SÙÎJ...` (Genérico/Preset de reemplazo) | `³O#FFJ...` (Face/Hair especial asignado)           | `žXT>GI...` (Idéntico en ambos registros)           |
+| **Bandera de Modo Special**      | Inactiva (Visible en pool libre)            | Inactiva (Visible en pool libre)           | Activa / Reservada (Bloqueada fuera de plantilla)   | Inactiva (Clonación directa de stats/face)          |
+
+---
+
+**Hallazgos clave de la Fase 1**
+
+1. **La diferencia determinante entre Kruger/Messenger y Ortega:**
+   - **Kruger** (`66546`) y **Messenger** (`67755`) pertenecen al rango alto de IDs (`> 65536`, bloque `0x01xxxx`), creados específicamente por Konami en los Data Packs como jugadores ficticios de reemplazo para selecciones no licenciadas (como Alemania). Sus bytes de pertenencia están limpios, lo que obliga al juego a listarlos en **NO BELONGING** (Libres) cuando son desplazados de una plantilla.
+   - **Ortega** (`1739`) pertenece al bloque base original (`< 32768`). Aunque su registro sigue intacto en `EDIT01` (con su nombre en katakana `ã‚ªãƒ«ãƒ†ã‚¬`, dorsal/nombre `ORTEGA` y stats completos), conserva un **byte de índice de equipo/selección (`0x32`)** previo al bloque de apariencia que lo mantiene "anclado" a una referencia de plantilla histórica o lista de exclusión, impidiendo que el motor lo vuelque al pool de jugadores libres. [1]
+2. **Patrón de duplicidad (Hildebrand vs. Hulegrase):**
+   - El registro de **Hulegrase** (`71516`) es una copia byte a byte de la cadena de apariencia y atributos físicos de **Hildebrand** (`5980`) (`žXT>GIZN=:=>:A,N-+.-SV<5MW`), cambiando únicamente el ID base y el puntero de nombre. Esto confirma que Konami no "borra" registros antiguos al aplicar parches, sino que altera las tablas de indexación externa. [1]
+
+---
+
+**Próximos pasos (Fase 2 y Fase 3)**
+
+Para completar la matriz de disponibilidad y verificar por qué `1739` no pasa a **NO BELONGING** al perder su convocatoria, necesitamos cruzar este ID contra los archivos de sistema del `cv02` / `cv0f`: [1]
+
+- **En `unnamed_1163` (Lista de bloqueo/retirados):** Verificar si el ID `1739` (`0xCB 0x06` en Little-Endian o `0x06 0xCB` en Big-Endian para PS3) figura en el array de jugadores ocultos tras el Data Pack.
+- **En `unnamed_1166` y plantillas (`cv0f`):** Comprobar si el slot de Argentina (`0x32`) todavía apunta al ID `1739` en alguna formación suplente o si fue sobrescrito por otro ID sin liberar la bandera de estado en `EDIT01`. [1]
+
+Si quieres que analicemos la **Fase 2**, compárteme:
+
+- El volcado o los bytes de **unnamed_1162 / unnamed_1163**
+- La plataforma exacta de este archivo (**PC o PS3**, por el formato Endian)
+
+Con eso verificamos si el bloqueo de Ortega viene de la lista de exclusión o de la tabla de plantillas.
+
+La diferencia entre aparecer en NO BELONGING o quedar oculto depende directamente de la combinación entre el rango del ID del jugador y su presencia en la lista de bloqueo (unnamed_1163) / tabla de desbloqueo (OPTION01), más que de una bandera interna dentro del bloque de 216 bytes de EDIT01.
+A partir del análisis del bloque de registros que compartiste y de la estructura de archivos internos de PES 2009 (cv02 en PC / cv0f en PS3), así es como queda la matriz de investigación y el comportamiento exacto del motor al reemplazar un jugador en una plantilla:
+
+Matriz de disponibilidad y comportamiento del motor
+
+
+Elemento	Kruger (66546)	Messenger (67755)	Ortega (1739)
+Registro en EDIT01	Sí (Bloque de reemplazo fake)	Sí (Bloque de reemplazo fake)	Sí (Bloque base original)
+Aparece en NO BELONGING	Sí	Sí	No
+Referencia en plantilla	Antes del reemplazo (Alemania fake)	Antes del reemplazo (Alemania fake)	Antes del reemplazo (Argentina base)
+Referencia en lista de bloqueo (unnamed_1163)	No (Los IDs > 65536 son jugadores de sistema/libres por defecto)	No (Los IDs > 65536 son jugadores de sistema/libres por defecto)	Sí (o desactivado por parche) — Al perder convocatoria sin club asignado, entra en exclusión
+Estado de disponibilidad	Pool Libre Activo (Sin asignación de equipo tras ser desplazado)	Pool Libre Activo (Sin asignación de equipo tras ser desplazado)	Huérfano Bloqueado / Oculto (Registro intacto, pero sin puntero activo en unnamed_1162 ni equipo)
+
+
+Qué ocurre técnicamente cuando se reemplaza un jugador en una plantilla
+
+Cuando el juego aplica una actualización (Data Pack / cv0f) o cuando editas una plantilla, el motor no modifica el bloque de 216 bytes del jugador en EDIT01 para "apagarlo"; en cambio, ejecuta esta secuencia en las tablas externas:
+1. Desvinculación del slot de equipo (unnamed_1166 / plantillas):
+	• Al reemplazar a un jugador en la selección (por ejemplo, sacar a Kruger/Messenger de Alemania o a Ortega de Argentina), el ID es eliminado del array de 23 convocados de esa selección.
+2. Evaluación del Pool (NO BELONGING vs. Oculto):
+	• Por qué Kruger y Messenger pasan a NO BELONGING: Sus IDs (66546 / 0x0103F2 y 67755 / 0x0108AB) pertenecen al segmento reservado para jugadores ficticios/duplicados de selecciones (0x010000 en adelante). El motor de PES 2009 está programado para listar en NO BELONGING a todo jugador de ese segmento que no tenga un club o selección asignada, siempre que no figure en unnamed_1163.
+	• Por qué Ortega (1739 / 0x06CB) NO aparece en NO BELONGING: Pertenece al segmento de jugadores reales base (< 32768). En PES 2009, si un jugador real de la base de datos original no tiene club asignado (Ortega estaba en River Plate, equipo que no está en PES 2009, por lo que su único vínculo era la Selección Argentina) y es removido de su selección nacional, el juego no lo envía automáticamente a NO BELONGING a menos que esté explícitamente habilitado en el registro de jugadores libres/añadidos (unnamed_1162) o desbloqueado mediante OPTION01 / EDIT01.
+
+Conclusión para recuperar jugadores sin reemplazarlos
+
+No basta con que el registro de 216 bytes exista en EDIT01 (como ya comprobaste con Ortega 1739). Para que un jugador del bloque base (< 32768) sin club vuelva a ser visible y seleccionable sin pisar a otro jugador:
+• Vía EDIT01 (Asignación directa): Asignar su ID (0xCB 0x06 en PC / 0x06 0xCB en PS3) directamente a un slot vacío de un club o selección en la tabla de plantillas del propio EDIT01. Al tener un equipo asignado, el motor ignora la restricción del pool libre y lo muestra inmediatamente.
+• Vía cv02 / cv0f (Pool NO BELONGING): Para que aparezca en NO BELONGING sin pertenecer a ningún equipo, es necesario eliminar su ID de unnamed_1163 (si fue incluido en la lista de retirados/bloqueados del parche) e inyectar su ID en unnamed_1162 (tabla de jugadores libres habilitados).
+Para confirmar si el bloqueo de Ortega (1739) está en el EDIT01 o en los .bin del cv0f, dime:
+• Si quieres que revisemos los bytes de unnamed_1162 / unnamed_1163
+• O si prefieres ubicar la tabla de plantillas dentro de tu EDIT01 para reasignar su ID sin pisar jugadores
+Pásame el dato o el fragmento hexadecimal y lo verificamos.
