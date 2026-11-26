@@ -1,0 +1,39 @@
+AUDITORIA unnamed_1163.bin
+============================================================
+
+Archivo: C:\Users\Yankee\OneDrive\Documentos\PES2009 Editor 1.4 Files\unnamed PS3\unnamed_1163.bin
+Tamano original: 5120
+Tamano descomprimido: 8672
+Cantidad de bloques: 13
+
+DIRECTORIO COMPLETO
+------------------------------------------------------------
+Bloque 00: offset=0xB0, longitud=0x74, marker=0xFFFFFFF0
+Bloque 01: offset=0x130, longitud=0x2C, marker=0xFFFFFFF0
+Bloque 02: offset=0x160, longitud=0x288, marker=0xFFFFFFF0
+Bloque 03: offset=0x3F0, longitud=0x284, marker=0xFFFFFFF0
+Bloque 04: offset=0x680, longitud=0x234, marker=0xFFFFFFF0
+Bloque 05: offset=0x8C0, longitud=0x128, marker=0xFFFFFFF0
+Bloque 06: offset=0x9F0, longitud=0x128, marker=0xFFFFFFF0
+Bloque 07: offset=0xB20, longitud=0x128, marker=0xFFFFFFF0
+Bloque 08: offset=0xC50, longitud=0x680, marker=0xFFFFFFF0
+Bloque 09: offset=0x12D0, longitud=0x90, marker=0xFFFFFFF0
+Bloque 10: offset=0x1360, longitud=0x498, marker=0xFFFFFFF0
+Bloque 11: offset=0x1800, longitud=0x84, marker=0xFFFFFFF0
+Bloque 12: offset=0x1890, longitud=0x944, marker=0xFFFFFFF0
+
+BLOQUE ANALIZADO
+------------------------------------------------------------
+Numero: 12
+Offset: 0x1890
+Longitud: 2372 bytes
+Marker: 0xfffffff0
+
+COINCIDENCIAS
+------------------------------------------------------------
+HILDEBRAND: ID=5980, Endian=BE, Offset bloque=0x2D0, Offset absoluto=0x1B60
+ORTEGA: ID=1739, Endian=BE, Offset bloque=0x508, Offset absoluto=0x1D98
+
+INTERPRETACION
+------------------------------------------------------------
+Las coincidencias son indicios binarios. No demuestran por si solas que el bloque sea una lista de jugadores bloqueados, disponibles o pertenecientes a NO BELONGING.
