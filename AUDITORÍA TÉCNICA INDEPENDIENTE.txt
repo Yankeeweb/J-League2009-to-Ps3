@@ -1,0 +1,184 @@
+# AUDITORÍA TÉCNICA INDEPENDIENTE — WINNING ELEVEN 2009 PS3
+
+Repositorio: https://github.com/Yankeeweb/J-League2009-to-Ps3
+
+## Objetivo
+
+Investigar técnicamente el archivo `unnamed_1163.bin` de Winning Eleven 2009 para PS3, identificar la función de sus 13 bloques y determinar si contiene información relacionada con jugadores bloqueados, desbloqueables, disponibles o pertenecientes a NO BELONGING.
+
+Esta investigación debe ser independiente. No des por correctas las interpretaciones anteriores: verifica cada conclusión a partir de los archivos y datos del repositorio.
+
+## REGLAS
+
+1. Modo exclusivamente de lectura.
+2. No modificar, reemplazar ni eliminar archivos.
+3. No inventar estructuras ni significados.
+4. Separar hechos comprobados, hipótesis e incógnitas.
+5. No asumir que PC y PS3 utilizan exactamente el mismo formato.
+6. Cuando una conclusión no pueda demostrarse, indicarlo expresamente.
+7. Proporcionar offsets, bytes y ejemplos concretos para respaldar cada conclusión.
+
+## INVESTIGACIÓN 1 — FORMATO WESYS
+
+Analizar `unnamed_1163.bin`.
+
+Datos conocidos que deben verificarse:
+
+- Tamaño: 5120 bytes.
+- Firma WESYS en offset 0x03.
+- Cabecera de 16 bytes.
+- Datos descomprimidos mediante zlib.
+- Tamaño descomprimido: 8672 bytes.
+- Directorio de 13 bloques.
+- Entradas de directorio de 12 bytes.
+- Marcador observado: 0xFFFFFFF0.
+
+Offsets y longitudes:
+
+Bloque 0: 0xB0 / 0x74
+Bloque 1: 0x130 / 0x2C
+Bloque 2: 0x160 / 0x288
+Bloque 3: 0x3F0 / 0x284
+Bloque 4: 0x680 / 0x234
+Bloque 5: 0x8C0 / 0x128
+Bloque 6: 0x9F0 / 0x128
+Bloque 7: 0xB20 / 0x128
+Bloque 8: 0xC50 / 0x680
+Bloque 9: 0x12D0 / 0x90
+Bloque 10: 0x1360 / 0x498
+Bloque 11: 0x1800 / 0x84
+Bloque 12: 0x1890 / 0x944
+
+Verificar todos los límites y determinar si los bloques contienen tablas, listas, registros u otras estructuras.
+
+## INVESTIGACIÓN 2 — BLOQUE 12
+
+Archivo disponible:
+
+`unnamed_1163_bloque12.bin`
+
+Tamaño: 2372 bytes.
+
+La auditoría previa encontró 593 palabras de 32 bits, de las cuales 592 son valores no nulos y una es cero al final.
+
+Dos coincidencias conocidas:
+
+- Hildebrand: ID 5980, offset interno 0x2D0.
+- Ortega: ID 1739, offset interno 0x508.
+
+Ambas están codificadas Big Endian.
+
+Verificar independientemente:
+
+- Si los 592 valores son IDs de jugadores.
+- Si son únicos.
+- Si existe un patrón de ordenación.
+- Si hay agrupaciones o sublistas.
+- Si todos corresponden a jugadores reales.
+- Si el cero final es un terminador.
+- Si existen campos adicionales o si el bloque es simplemente una tabla de IDs.
+
+No asumir que el bloque representa NO BELONGING o jugadores desbloqueables sin demostrarlo.
+
+## INVESTIGACIÓN 3 — OTROS BLOQUES
+
+Examinar especialmente los bloques 5 y 12.
+
+Referencias conocidas:
+
+- Kruger: ID 66546, offset descomprimido 0x8D0, bloque 5.
+- Messenger: ID 67755, offset descomprimido 0x994, bloque 5.
+- Hildebrand: ID 5980, bloque 12.
+- Ortega: ID 1739, bloque 12.
+- Hulegrase: ID 71516, sin coincidencia confirmada en el archivo 1163.
+
+Determinar si los bloques 5 y 12 tienen estructuras similares o funciones diferentes.
+
+Examinar también los bloques restantes para descubrir otras tablas relacionadas.
+
+## INVESTIGACIÓN 4 — CRUCE DE INVENTARIOS
+
+Utilizar los archivos del repositorio:
+
+- `unnamed_1160.bin`
+- `unnamed_1162.bin`
+- `unnamed_1163.bin`
+- `unnamed_1164.bin`
+- `unnamed_1165.bin`
+- `unnamed_1163_bloque12.bin`
+- Informes y CSV de auditorías anteriores.
+- Datos de jugadores de EDIT01, si están disponibles.
+
+Cruzar los identificadores con los nombres y registros de jugadores.
+
+Generar una clasificación de los jugadores encontrados:
+
+- Jugadores de clubes.
+- Jugadores de selecciones.
+- Jugadores Special.
+- Jugadores de NO BELONGING.
+- Jugadores duplicados.
+- Jugadores sin registro identificable.
+
+No clasificar un jugador por su ID solamente: utilizar evidencias de las tablas y registros.
+
+## INVESTIGACIÓN 5 — COMPORTAMIENTO DEL EDITOR
+
+Investigar el código o los archivos disponibles de PRO-EVO Editing Studio 2009 v1.4.
+
+En particular:
+
+`ButtonUnlockSelBlock_Click`
+
+Se conoce una operación del editor de PC que pone la longitud de un bloque en cero y reconstruye el contenedor.
+
+Determinar:
+
+- Qué bloque modifica realmente.
+- Cómo reconstruye la tabla de directorios.
+- Si conserva los demás bloques.
+- Si la estructura es idéntica a la de PS3.
+- Qué diferencias existen entre los contenedores PC y PS3.
+- Si es posible inferir el comportamiento de desbloqueo en PS3.
+
+No recomendar modificaciones hasta demostrar la estructura.
+
+## INVESTIGACIÓN 6 — HIPÓTESIS DE DISPONIBILIDAD
+
+Considerar estos resultados de pruebas en PC:
+
+- Ortega fue asignado a PES United y posteriormente expulsado; pasó a NO BELONGING.
+- No se pudo convocar a Ortega a una selección ni comprarlo en Master League.
+- Hildebrand desapareció de NO BELONGING después de reiniciar.
+- Hulegrase, un jugador duplicado, permaneció.
+- Kruger y Messenger permanecieron en NO BELONGING después de reiniciar.
+- Kruger y Messenger aparecían en esa lista, pero no se podían seleccionar en Registrar jugador ni comprar en Master League durante la sesión.
+
+Investigar si pueden existir estados independientes para:
+
+1. Existencia del registro del jugador.
+2. Asignación a un club o selección.
+3. Inclusión en una lista de jugadores.
+4. Disponibilidad para fichajes.
+5. Disponibilidad para convocatorias.
+6. Visibilidad en NO BELONGING.
+7. Estado de desbloqueo.
+
+Estas son hipótesis de investigación, no conclusiones.
+
+## RESULTADOS ESPERADOS
+
+Entregar:
+
+1. Informe técnico de la estructura WESYS.
+2. Descripción de los 13 bloques.
+3. Lista completa de IDs del bloque 12, si puede reconstruirse.
+4. Cruce de IDs con nombres.
+5. Comparación de los bloques 5 y 12.
+6. Explicación de las posibles funciones de cada bloque.
+7. Comparación PC/PS3.
+8. Hipótesis ordenadas por nivel de evidencia.
+9. Pruebas adicionales necesarias para confirmar cada hipótesis.
+10. Recomendaciones para continuar la investigación sin modificar los originales.
+
+IMPORTANTE: No busco una explicación genérica de WESYS. Busco ingeniería inversa concreta de los archivos de este repositorio, con evidencia binaria y offsets verificables.
