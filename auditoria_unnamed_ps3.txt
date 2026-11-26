@@ -1,0 +1,491 @@
+AUDITORÍA DE RECURSOS UNNAMED - PES 2009 PS3
+========================================================================
+Carpeta: C:\Users\Yankee\OneDrive\Documentos\PES2009 Editor 1.4 Files\unnamed PS3
+Fecha: 2026-11-26T12:51:16
+Modo: SOLO LECTURA
+
+IDs buscados:
+  ORTEGA: 1739 (0x000006CB)
+  KRUGER: 66546 (0x000103F2)
+  MESSENGER: 67755 (0x000108AB)
+  HILDEBRAND: 5980 (0x0000175C)
+  HULEGRASE: 71516 (0x0001175C)
+
+Archivos encontrados: 11
+
+------------------------------------------------------------------------
+ARCHIVO: unnamed_11.bin
+Tamaño: 12,992 bytes
+SHA256: 1934d417ba77f52d3374a924504848ed706a73755c358e39e68da7ac04617f9e
+Primeros 32 bytes: 00 01 01 57 45 53 59 53 00 00 32 AB 00 01 92 C0 78 DA ED 7D 0D 74 55 C5 BD EF CC 0E 31 C4 34 C2
+Firma inicial: no coincide literalmente con WESYS
+  ORTEGA ID 1739 [BE16] en ORIGINAL: offset 0x51 (decimal 81); contexto: 58 B8 1A 29 D7 52 F1 F5 06 CB B3 78 ED F3 55 F1 F6 03
+Posible flujo zlib: inicio 0x10, tamaño descomprimido 103,104 bytes, SHA256 ca035f2ba6493c1d138eac4ceb79543def5354e329dc567da811f75e7a4e7712
+Flujos zlib distintos reconocidos: 1
+------------------------------------------------------------------------
+ARCHIVO: unnamed_1160.bin
+Tamaño: 591,248 bytes
+SHA256: 7c0d92850d0808cbc7daadc9a1c0edbad612bc6c863a20a1bfe8da66a3419bb6
+Primeros 32 bytes: 00 01 01 57 45 53 59 53 00 09 05 72 00 16 A2 E0 78 DA 9C BD 0F 60 13 65 9A 3F FE 26 2D 24 08 34
+Firma inicial: no coincide literalmente con WESYS
+  ORTEGA ID 1739 [LE16] en ORIGINAL: offset 0x3165 (decimal 12645); contexto: 34 B1 29 0A FD F9 2B 7D CB 06 6B 62 EE 46 AF 31 5E 3E
+  ORTEGA ID 1739 [LE16] en ORIGINAL: offset 0x15F44 (decimal 89924); contexto: 71 70 01 26 28 7F C1 7C CB 06 60 47 15 9C 87 46 33 4B
+  ORTEGA ID 1739 [LE16] en ORIGINAL: offset 0x1F04E (decimal 127054); contexto: A3 74 44 3A 9B 9B FC 1C CB 06 59 ED BC 1E C4 7A B5 F0
+  ORTEGA ID 1739 [LE16] en ORIGINAL: offset 0x21932 (decimal 137522); contexto: 5E 51 10 64 56 F0 B3 2A CB 06 38 46 E1 45 C5 D7 83 3A
+  ORTEGA ID 1739 [LE16] en ORIGINAL: offset 0x2A6B9 (decimal 173753); contexto: 89 97 75 60 DA F9 44 66 CB 06 70 7F 65 F8 7A F1 87 FB
+  ORTEGA ID 1739 [LE16] en ORIGINAL: offset 0x3EC52 (decimal 257106); contexto: 67 B7 64 CF 80 E9 20 D6 CB 06 03 20 DB 3B 57 27 CA BD
+  ORTEGA ID 1739 [LE16] en ORIGINAL: offset 0x46D45 (decimal 290117); contexto: 1F A2 28 37 17 BF D7 DA CB 06 2F 43 9F F8 B1 7F 7E ED
+  ORTEGA ID 1739 [LE16] en ORIGINAL: offset 0x723FD (decimal 467965); contexto: 09 80 E7 2B E5 CB 7C D0 CB 06 7C 6D BE 2E 5E 3C 18 DE
+  ORTEGA ID 1739 [LE16] en ORIGINAL: offset 0x767C8 (decimal 485320); contexto: C4 F3 44 45 AB CA 17 D8 CB 06 5C 28 AE 5A E6 C1 F1 E1
+  ORTEGA ID 1739 [LE16] en ORIGINAL: offset 0x8F8DC (decimal 587996); contexto: F3 D4 62 F1 9F 35 54 F4 CB 06 8B 3E 39 A8 FF 5E 31 50
+  ORTEGA ID 1739 [BE16] en ORIGINAL: offset 0x408F2 (decimal 264434); contexto: DF B2 34 94 31 76 8F 08 06 CB A7 84 BF C6 7C 0E A2 20
+  ORTEGA ID 1739 [BE16] en ORIGINAL: offset 0x453DE (decimal 283614); contexto: E0 57 3C 47 94 5A 8E FC 06 CB 2B A3 C3 C7 0F 25 55 59
+  ORTEGA ID 1739 [BE16] en ORIGINAL: offset 0x52F80 (decimal 339840); contexto: 4D EF 88 95 0C 6E 53 E3 06 CB 0F 73 BE B5 EB 5E 5A 5F
+  ORTEGA ID 1739 [BE16] en ORIGINAL: offset 0x71F94 (decimal 466836); contexto: 8B 18 0B 5B 00 5E 98 9A 06 CB F6 2A 90 FE 29 8E 0F F7
+  HILDEBRAND ID 5980 [LE16] en ORIGINAL: offset 0xC944 (decimal 51524); contexto: 9F BA 74 71 72 D9 A5 2C 5C 17 C5 7E 9E 4B F9 79 97 A6
+  HILDEBRAND ID 5980 [LE16] en ORIGINAL: offset 0x107EE (decimal 67566); contexto: 10 17 AB 9D 05 EC 0F AF 5C 17 4C BC DE CE E0 6D 88 0E
+  HILDEBRAND ID 5980 [LE16] en ORIGINAL: offset 0x116A8 (decimal 71336); contexto: 4F BE 2C 69 3D 05 E3 0D 5C 17 3D 88 2B D8 A7 91 64 80
+  HILDEBRAND ID 5980 [LE16] en ORIGINAL: offset 0x11CAF (decimal 72879); contexto: 10 73 AD 0D FF 8D F0 D8 5C 17 33 2C 47 FA 8F 46 42 02
+  HILDEBRAND ID 5980 [LE16] en ORIGINAL: offset 0x14BC0 (decimal 84928); contexto: 65 F0 BA F6 E0 4E CA 49 5C 17 25 85 44 B2 77 D7 48 9F
+  HILDEBRAND ID 5980 [LE16] en ORIGINAL: offset 0x18929 (decimal 100649); contexto: F7 99 B5 78 7E E8 C1 34 5C 17 C2 63 CF AF D3 86 CD 83
+  HILDEBRAND ID 5980 [LE16] en ORIGINAL: offset 0x1E118 (decimal 123160); contexto: 1F 86 21 EE 4D 02 6F 35 5C 17 F1 74 63 27 C0 DF 80 BF
+  HILDEBRAND ID 5980 [LE16] en ORIGINAL: offset 0x28B03 (decimal 166659); contexto: FB B9 EB A2 EB 90 E5 70 5C 17 B5 49 D3 0C 8A E7 5B D4
+  HILDEBRAND ID 5980 [LE16] en ORIGINAL: offset 0x299A8 (decimal 170408); contexto: 04 D8 9B 6B 5D D5 15 5B 5C 17 C2 56 A1 E6 C8 BA 6A 9A
+  HILDEBRAND ID 5980 [LE16] en ORIGINAL: offset 0x2A17D (decimal 172413); contexto: 30 19 1C 5F 0F DD C5 0E 5C 17 1D B3 AD CD F9 6C 64 23
+  HILDEBRAND ID 5980 [LE16] en ORIGINAL: offset 0x2D544 (decimal 185668); contexto: 3B 65 AE A9 AA DE E2 B2 5C 17 35 5B 53 BF C3 F3 B0 1B
+  HILDEBRAND ID 5980 [LE16] en ORIGINAL: offset 0x2E5F1 (decimal 189937); contexto: 3A 13 6F 4C 8B E7 13 29 5C 17 1D C1 96 10 CF 7F A1 90
+  HILDEBRAND ID 5980 [LE16] en ORIGINAL: offset 0x34672 (decimal 214642); contexto: DD 7A 4E 76 79 F4 D2 28 5C 17 BE 5F 19 A3 AD 3C AC 67
+  HILDEBRAND ID 5980 [LE16] en ORIGINAL: offset 0x376BA (decimal 227002); contexto: 67 AF 11 C9 06 D7 3C DC 5C 17 08 5A 4A 2D CD D6 9E 87
+  HILDEBRAND ID 5980 [LE16] en ORIGINAL: offset 0x3BB1F (decimal 244511); contexto: 9E 5C 82 DE 78 F3 E2 6F 5C 17 66 FB 53 08 C3 7C E0 1A
+  HILDEBRAND ID 5980 [LE16] en ORIGINAL: offset 0x3E99F (decimal 256415); contexto: B7 9D B6 67 EB 7F E9 2B 5C 17 DE AF 57 30 EF 81 63 DE
+  HILDEBRAND ID 5980 [LE16] en ORIGINAL: offset 0x409F6 (decimal 264694); contexto: 8A 28 3E 69 FA 8D 29 0F 5C 17 D6 E5 CC 2F AC 9B 5B 7A
+  HILDEBRAND ID 5980 [LE16] en ORIGINAL: offset 0x450AA (decimal 282794); contexto: D9 D6 10 62 BE 28 F5 71 5C 17 15 8F E9 03 A2 C8 C2 60
+  HILDEBRAND ID 5980 [LE16] en ORIGINAL: offset 0x6598A (decimal 416138); contexto: EC FF AA 66 FA 5F BE 21 5C 17 C5 BC 30 9F 70 FE 75 67
+  HILDEBRAND ID 5980 [LE16] en ORIGINAL: offset 0x75773 (decimal 481139); contexto: F9 61 70 CB 85 D2 E4 3A 5C 17 0D 46 0C 4D BA 10 19 95
+  HILDEBRAND ID 5980 [LE16] en ORIGINAL: offset 0x769F7 (decimal 485879); contexto: EE FD 46 71 A6 3E FF 0B 5C 17 15 B1 5E C7 F1 AD 32 F7
+  HILDEBRAND ID 5980 [LE16] en ORIGINAL: offset 0x79E4E (decimal 499278); contexto: 22 FA 5F 6E 33 AF FC 35 5C 17 ED 98 46 7D 87 7B 7E 63
+  HILDEBRAND ID 5980 [LE16] en ORIGINAL: offset 0x7CA2A (decimal 510506); contexto: 6D DA 17 81 15 91 97 AD 5C 17 0D 3D 44 F9 45 63 A1 8A
+  HILDEBRAND ID 5980 [BE16] en ORIGINAL: offset 0xA642 (decimal 42562); contexto: 68 E6 EF 2D CF 30 A6 FE 17 5C D7 F9 7A F5 B8 C4 78 95
+  HILDEBRAND ID 5980 [BE16] en ORIGINAL: offset 0xC0FE (decimal 49406); contexto: 8C 6F 45 FC 6C C6 E9 EF 17 5C 57 7A EE E6 6F 57 FB 7A
+  HILDEBRAND ID 5980 [BE16] en ORIGINAL: offset 0xF5C1 (decimal 62913); contexto: 1E 0C 89 8A C8 B3 3E 81 17 5C B1 2E C6 23 C6 44 BE 83
+  HILDEBRAND ID 5980 [BE16] en ORIGINAL: offset 0x22A65 (decimal 141925); contexto: BA 74 D9 D8 C3 19 6B D9 17 5C E4 34 AF 2D 58 0A 43 2A
+  HILDEBRAND ID 5980 [BE16] en ORIGINAL: offset 0x2FFF5 (decimal 196597); contexto: CC 29 73 6D 97 F9 82 FF 17 5C 73 DE 1A 19 BF DB 87 78
+  HILDEBRAND ID 5980 [BE16] en ORIGINAL: offset 0x41DB1 (decimal 269745); contexto: 71 3A 80 39 7C 39 C4 57 17 5C 57 07 83 7B 67 21 B3 DD
+  HILDEBRAND ID 5980 [BE16] en ORIGINAL: offset 0x4FFFB (decimal 327675); contexto: F2 0F DE 4B 18 2A 30 DF 17 5C 4D C2 87 F1 D9 18 7A CE
+  HILDEBRAND ID 5980 [BE16] en ORIGINAL: offset 0x5EC7C (decimal 388220); contexto: 81 F0 86 32 2B CF 06 45 17 5C FD 5B 3C 27 AB EC 15 D7
+  HILDEBRAND ID 5980 [BE16] en ORIGINAL: offset 0x61FB2 (decimal 401330); contexto: 8B 52 7D A2 FB 98 4E 71 17 5C 89 79 89 31 1F 2C F0 94
+  HILDEBRAND ID 5980 [BE16] en ORIGINAL: offset 0x8073E (decimal 526142); contexto: CD C6 D5 E0 F7 0A 81 08 17 5C A9 D0 43 64 50 FF 8B EC
+  HILDEBRAND ID 5980 [BE16] en ORIGINAL: offset 0x8C2B5 (decimal 574133); contexto: 3C 78 F0 2F 4A 5D 4A EC 17 5C 2D 6D 21 B8 56 69 C3 57
+Posible flujo zlib: inicio 0x10, tamaño descomprimido 1,483,488 bytes, SHA256 7bbc8567b028d658b2c17009c309921b89a187f08a5cfe18bfcc7b706935f5d5
+  ORTEGA ID 1739 [BE] en ZLIB_desde_0x10_tam_1483488: offset 0xC9E8 (decimal 51688); contexto: 00 02 00 00 01 90 A0 00 00 00 06 CB E3 82 AA E3 83 AB E3 83
+  ORTEGA ID 1739 [BE] en ZLIB_desde_0x10_tam_1483488: offset 0x4BC4E (decimal 310350); contexto: 4F 4C 49 00 00 00 00 00 00 00 06 CB 02 00 08 C9 9C 58 90 94
+  ORTEGA ID 1739 [BE] en ZLIB_desde_0x10_tam_1483488: offset 0x158654 (decimal 1410644); contexto: 1D 03 00 00 00 00 00 00 00 00 06 CB 18 00 00 00 00 00 00 00
+  ORTEGA ID 1739 [BE16] en ZLIB_desde_0x10_tam_1483488: offset 0xC9EA (decimal 51690); contexto: 00 00 01 90 A0 00 00 00 06 CB E3 82 AA E3 83 AB E3 83
+  ORTEGA ID 1739 [BE16] en ZLIB_desde_0x10_tam_1483488: offset 0x2DAC6 (decimal 187078); contexto: F8 0B 01 00 00 07 F8 04 06 CB 00 07 00 04 07 80 00 00
+  ORTEGA ID 1739 [BE16] en ZLIB_desde_0x10_tam_1483488: offset 0x4BC50 (decimal 310352); contexto: 49 00 00 00 00 00 00 00 06 CB 02 00 08 C9 9C 58 90 94
+  ORTEGA ID 1739 [BE16] en ZLIB_desde_0x10_tam_1483488: offset 0x7F186 (decimal 520582); contexto: D8 13 04 E8 00 0E 08 09 06 CB 08 07 00 04 0F 00 00 00
+  ORTEGA ID 1739 [BE16] en ZLIB_desde_0x10_tam_1483488: offset 0x80FE6 (decimal 528358); contexto: E8 0B 00 F0 00 07 F0 04 06 CB F8 07 00 04 08 00 00 00
+  ORTEGA ID 1739 [BE16] en ZLIB_desde_0x10_tam_1483488: offset 0x83BC6 (decimal 539590); contexto: E8 0B 04 20 00 07 18 04 06 CB 00 07 00 04 01 00 00 00
+  ORTEGA ID 1739 [BE16] en ZLIB_desde_0x10_tam_1483488: offset 0x866CE (decimal 550606); contexto: 08 CB 02 F0 07 87 01 84 06 CB FF 87 08 04 07 9F E0 1F
+  ORTEGA ID 1739 [BE16] en ZLIB_desde_0x10_tam_1483488: offset 0x880F6 (decimal 557302); contexto: D8 0B 00 D8 00 07 08 04 06 CB 00 07 00 04 08 80 00 00
+  ORTEGA ID 1739 [BE16] en ZLIB_desde_0x10_tam_1483488: offset 0x8ACD6 (decimal 568534); contexto: F0 0B 02 C8 00 07 08 04 06 CB FF C7 F8 04 F8 9F 07 DF
+  ORTEGA ID 1739 [BE16] en ZLIB_desde_0x10_tam_1483488: offset 0x9071E (decimal 591646); contexto: D8 0B 03 18 00 07 00 04 06 CB 00 07 00 04 07 00 00 00
+  ORTEGA ID 1739 [BE16] en ZLIB_desde_0x10_tam_1483488: offset 0x9FCA6 (decimal 654502); contexto: 08 0B 01 20 00 07 08 04 06 CB 00 07 00 04 D8 00 00 00
+  ORTEGA ID 1739 [BE16] en ZLIB_desde_0x10_tam_1483488: offset 0xA83A2 (decimal 689058); contexto: 00 3B 00 EF 1E CF 1B 00 06 CB FF 46 10 00 EE 40 E8 00
+  ORTEGA ID 1739 [BE16] en ZLIB_desde_0x10_tam_1483488: offset 0xC3048 (decimal 798792); contexto: 1B 00 00 03 08 02 FF 82 06 CB E8 04 07 40 E0 80 07 80
+  ORTEGA ID 1739 [BE16] en ZLIB_desde_0x10_tam_1483488: offset 0xD5D7C (decimal 875900); contexto: 00 D7 D8 12 1C 00 38 8D 06 CB EF 80 F0 00 00 00 1F 5F
+  ORTEGA ID 1739 [BE16] en ZLIB_desde_0x10_tam_1483488: offset 0x158656 (decimal 1410646); contexto: 00 00 00 00 00 00 00 00 06 CB 18 00 00 00 00 00 00 00
+  KRUGER ID 66546 [BE] en ZLIB_desde_0x10_tam_1483488: offset 0x11BAC8 (decimal 1161928); contexto: 10 02 07 C4 00 70 60 00 00 01 03 F2 E3 82 AF E3 83 AB E3 83
+  KRUGER ID 66546 [BE] en ZLIB_desde_0x10_tam_1483488: offset 0x14D018 (decimal 1363992); contexto: 00 01 18 C1 00 01 0E E2 00 01 03 F2 00 01 13 46 00 01 19 7E
+  KRUGER ID 66546 [BE] en ZLIB_desde_0x10_tam_1483488: offset 0x167744 (decimal 1472324); contexto: 1E 02 00 00 00 00 00 00 00 01 03 F2 26 02 00 00 00 00 00 00
+  MESSENGER ID 67755 [BE] en ZLIB_desde_0x10_tam_1483488: offset 0x122440 (decimal 1188928); contexto: 03 04 07 86 01 68 78 00 00 01 08 AB E3 83 A1 E3 83 83 E3 82
+  MESSENGER ID 67755 [BE] en ZLIB_desde_0x10_tam_1483488: offset 0x14D008 (decimal 1363976); contexto: 00 01 04 03 00 01 19 08 00 01 08 AB 00 01 11 43 00 01 18 C1
+  MESSENGER ID 67755 [BE] en ZLIB_desde_0x10_tam_1483488: offset 0x167D20 (decimal 1473824); contexto: 1A 01 00 00 00 00 00 00 00 01 08 AB 1B 01 00 00 00 00 00 00
+  HILDEBRAND ID 5980 [BE] en ZLIB_desde_0x10_tam_1483488: offset 0x3EC50 (decimal 257104); contexto: 01 02 00 00 01 A8 78 00 00 00 17 5C E3 83 92 E3 83 AB E3 83
+  HILDEBRAND ID 5980 [BE] en ZLIB_desde_0x10_tam_1483488: offset 0x15B2E8 (decimal 1422056); contexto: 16 02 00 00 00 00 00 00 00 00 17 5C 1D 02 00 00 00 00 00 00
+  HILDEBRAND ID 5980 [LE16] en ZLIB_desde_0x10_tam_1483488: offset 0x15A733 (decimal 1419059); contexto: 00 00 00 00 00 00 00 13 5C 17 01 00 00 00 00 00 00 00
+  HILDEBRAND ID 5980 [LE16] en ZLIB_desde_0x10_tam_1483488: offset 0x1628B7 (decimal 1452215); contexto: 00 00 00 00 00 00 00 92 5C 17 02 00 00 00 00 00 00 00
+  HILDEBRAND ID 5980 [BE16] en ZLIB_desde_0x10_tam_1483488: offset 0x3EC52 (decimal 257106); contexto: 00 00 01 A8 78 00 00 00 17 5C E3 83 92 E3 83 AB E3 83
+  HILDEBRAND ID 5980 [BE16] en ZLIB_desde_0x10_tam_1483488: offset 0x12D3C2 (decimal 1233858); contexto: 07 84 01 B0 80 00 00 01 17 5C E3 83 92 E3 83 A5 E3 83
+  HILDEBRAND ID 5980 [BE16] en ZLIB_desde_0x10_tam_1483488: offset 0x14D02E (decimal 1364014); contexto: 0A 72 00 01 24 7D 00 01 17 5C 00 01 0E D5 00 01 76 1B
+  HILDEBRAND ID 5980 [BE16] en ZLIB_desde_0x10_tam_1483488: offset 0x15B2EA (decimal 1422058); contexto: 00 00 00 00 00 00 00 00 17 5C 1D 02 00 00 00 00 00 00
+  HILDEBRAND ID 5980 [BE16] en ZLIB_desde_0x10_tam_1483488: offset 0x1686E2 (decimal 1476322); contexto: 00 00 00 00 00 00 00 01 17 5C 1D 02 00 00 00 00 00 00
+  HULEGRASE ID 71516 [LE] en ZLIB_desde_0x10_tam_1483488: offset 0x15A733 (decimal 1419059); contexto: 00 00 00 00 00 00 00 13 5C 17 01 00 00 00 00 00 00 00 00 13
+  HULEGRASE ID 71516 [BE] en ZLIB_desde_0x10_tam_1483488: offset 0x12D3C0 (decimal 1233856); contexto: 01 02 07 84 01 B0 80 00 00 01 17 5C E3 83 92 E3 83 A5 E3 83
+  HULEGRASE ID 71516 [BE] en ZLIB_desde_0x10_tam_1483488: offset 0x14D02C (decimal 1364012); contexto: 00 01 0A 72 00 01 24 7D 00 01 17 5C 00 01 0E D5 00 01 76 1B
+  HULEGRASE ID 71516 [BE] en ZLIB_desde_0x10_tam_1483488: offset 0x1686E0 (decimal 1476320); contexto: 12 02 00 00 00 00 00 00 00 01 17 5C 1D 02 00 00 00 00 00 00
+Flujos zlib distintos reconocidos: 1
+------------------------------------------------------------------------
+ARCHIVO: unnamed_1162.bin
+Tamaño: 112 bytes
+SHA256: 87b53b1c32ffd1a68a2c749d5451097880cca827f03c51744b36f14075739fd6
+Primeros 32 bytes: 02 01 00 57 45 53 59 53 00 00 00 60 00 00 00 00 00 00 00 03 00 00 00 08 00 00 00 30 00 00 00 04
+Firma inicial: no coincide literalmente con WESYS
+Coincidencias directas: ninguna
+Flujos zlib reconocidos: ninguno
+------------------------------------------------------------------------
+ARCHIVO: unnamed_1163.bin
+Tamaño: 5,120 bytes
+SHA256: 24018dd5108e93cf1e7f0091a3050c447ec9d86cdbf700bb4337f25053ab1637
+Primeros 32 bytes: 00 01 01 57 45 53 59 53 00 00 13 E6 00 00 21 E0 78 DA ED D8 F7 77 5D 59 75 07 F0 73 2D EB 49 4F
+Firma inicial: no coincide literalmente con WESYS
+Posible flujo zlib: inicio 0x10, tamaño descomprimido 8,672 bytes, SHA256 07a1efdcb115f5ac06b5dd9828562b0192c90b0e0374b1e60bc9db93b4ffed74
+  ORTEGA ID 1739 [BE] en ZLIB_desde_0x10_tam_8672: offset 0x1D98 (decimal 7576); contexto: 00 00 96 71 00 00 0A B8 00 00 06 CB 00 00 1B 9A 00 00 8D D4
+  ORTEGA ID 1739 [BE16] en ZLIB_desde_0x10_tam_8672: offset 0x1D9A (decimal 7578); contexto: 96 71 00 00 0A B8 00 00 06 CB 00 00 1B 9A 00 00 8D D4
+  KRUGER ID 66546 [BE] en ZLIB_desde_0x10_tam_8672: offset 0x8D0 (decimal 2256); contexto: 00 01 80 25 00 01 0A D3 00 01 03 F2 00 01 8E 2C 00 01 12 A3
+  MESSENGER ID 67755 [BE] en ZLIB_desde_0x10_tam_8672: offset 0x994 (decimal 2452); contexto: 00 01 90 05 00 01 86 83 00 01 08 AB 00 01 17 04 00 01 81 11
+  HILDEBRAND ID 5980 [BE] en ZLIB_desde_0x10_tam_8672: offset 0x1B60 (decimal 7008); contexto: 00 00 81 BD 00 00 18 75 00 00 17 5C 00 00 03 63 00 00 20 57
+  HILDEBRAND ID 5980 [BE16] en ZLIB_desde_0x10_tam_8672: offset 0x1B62 (decimal 7010); contexto: 81 BD 00 00 18 75 00 00 17 5C 00 00 03 63 00 00 20 57
+Flujos zlib distintos reconocidos: 1
+------------------------------------------------------------------------
+ARCHIVO: unnamed_1164.bin
+Tamaño: 13,776 bytes
+SHA256: ec70683008ea58b8fc3c70269b40621bdebfeee07006e1f16058094c3440da9e
+Primeros 32 bytes: 00 01 01 57 45 53 59 53 00 00 35 B2 00 00 89 90 78 DA ED 7D 7B 90 64 E7 55 DF 77 5F FD B8 7D FB
+Firma inicial: no coincide literalmente con WESYS
+  HILDEBRAND ID 5980 [LE16] en ORIGINAL: offset 0x122 (decimal 290); contexto: 44 3C 2E E2 F1 9B F1 78 5C 17 56 F2 A6 95 4C 26 E5 7B
+Posible flujo zlib: inicio 0x10, tamaño descomprimido 35,216 bytes, SHA256 092db2c0f11e8d3a4d8be940f9e67259ffb2695e0e14c527c1e719cfb24e7cb3
+  KRUGER ID 66546 [BE] en ZLIB_desde_0x10_tam_35216: offset 0x46AC (decimal 18092); contexto: 37 2D 01 07 03 07 00 00 00 01 03 F2 00 01 13 46 00 01 0A 72
+Flujos zlib distintos reconocidos: 1
+------------------------------------------------------------------------
+ARCHIVO: unnamed_1165.bin
+Tamaño: 17,152 bytes
+SHA256: a84d4fcc549a4bbd157774631c203ddfae14134e03033fb1f2841ff9e0a46a8b
+Primeros 32 bytes: 00 01 01 57 45 53 59 53 00 00 42 E4 00 01 A9 90 78 DA ED 7D 0B 9C 1C 55 95 F7 A9 E9 D7 4C 3A 33
+Firma inicial: no coincide literalmente con WESYS
+  ORTEGA ID 1739 [BE16] en ORIGINAL: offset 0x182A (decimal 6186); contexto: 78 DA 88 6D 21 C0 9F 5E 06 CB D6 97 7F F7 F4 FA 72 1A
+Posible flujo zlib: inicio 0x10, tamaño descomprimido 108,944 bytes, SHA256 01f9ec80f828a9ced80e983cc6110f690c40adeec1958c7ee5220fe66e14ddfc
+Flujos zlib distintos reconocidos: 1
+------------------------------------------------------------------------
+ARCHIVO: unnamed_1166.bin
+Tamaño: 992 bytes
+SHA256: c0cc623db65f12d48ee01498ceb9442d2a935dfc54b7c2a5a892f8bb26bdb25a
+Primeros 32 bytes: 00 01 01 57 45 53 59 53 00 00 03 CD 00 00 15 60 78 DA ED 97 5D 6C 54 45 14 C7 FF E7 CE 9C 99 DD
+Firma inicial: no coincide literalmente con WESYS
+Posible flujo zlib: inicio 0x10, tamaño descomprimido 5,472 bytes, SHA256 3461253b95bfee9983fa92acd57b461f115472d06f34d69171cbc604b20e064f
+  ORTEGA ID 1739 [LE16] en ZLIB_desde_0x10_tam_5472: offset 0x49F (decimal 1183); contexto: 83 00 84 04 C7 06 2F 04 CB 06 2E 06 AA 01 11 00 C5 00
+  ORTEGA ID 1739 [LE16] en ZLIB_desde_0x10_tam_5472: offset 0x4F7 (decimal 1271); contexto: 00 00 84 04 C7 06 2F 04 CB 06 2E 06 AA 01 11 00 C5 00
+  ORTEGA ID 1739 [LE16] en ZLIB_desde_0x10_tam_5472: offset 0x633 (decimal 1587); contexto: 83 00 84 04 C7 06 2F 04 CB 06 2E 06 AA 01 11 00 C5 00
+  ORTEGA ID 1739 [LE16] en ZLIB_desde_0x10_tam_5472: offset 0x8A9 (decimal 2217); contexto: 83 00 84 04 C7 06 2F 04 CB 06 2E 06 AA 01 11 00 C5 00
+  ORTEGA ID 1739 [LE16] en ZLIB_desde_0x10_tam_5472: offset 0xB29 (decimal 2857); contexto: 83 00 84 04 C7 06 2F 04 CB 06 2E 06 AA 01 11 00 C5 00
+  ORTEGA ID 1739 [LE16] en ZLIB_desde_0x10_tam_5472: offset 0xD39 (decimal 3385); contexto: 83 00 84 04 C7 06 2F 04 CB 06 2E 06 AA 01 11 00 C5 00
+  ORTEGA ID 1739 [LE16] en ZLIB_desde_0x10_tam_5472: offset 0xF89 (decimal 3977); contexto: 83 00 84 04 C7 06 2F 04 CB 06 2E 06 AA 01 11 00 C5 00
+  ORTEGA ID 1739 [LE16] en ZLIB_desde_0x10_tam_5472: offset 0x11C9 (decimal 4553); contexto: 83 00 84 04 C7 06 2F 04 CB 06 2E 06 AA 01 11 00 C5 00
+  ORTEGA ID 1739 [LE16] en ZLIB_desde_0x10_tam_5472: offset 0x1449 (decimal 5193); contexto: 83 00 84 04 C7 06 2F 04 CB 06 2E 06 AA 01 11 00 C5 00
+Flujos zlib distintos reconocidos: 1
+------------------------------------------------------------------------
+ARCHIVO: unnamed_1167.bin
+Tamaño: 13,488 bytes
+SHA256: d9188062bd54f4f1c3a9645f1946927eb41e9539b8373af14dbb93dbd55408c9
+Primeros 32 bytes: 00 01 01 57 45 53 59 53 00 00 34 9D 00 01 92 C0 78 DA ED 7D 0F 74 55 C5 B9 EF CC 0E 31 C4 88 70
+Firma inicial: no coincide literalmente con WESYS
+Posible flujo zlib: inicio 0x10, tamaño descomprimido 103,104 bytes, SHA256 eebd3b958f405a351bf7511ff6a1f7d0941730feac7d4aab45867c9af9e5bef8
+Coincidencias directas: ninguna
+Flujos zlib distintos reconocidos: 1
+------------------------------------------------------------------------
+ARCHIVO: unnamed_3.bin
+Tamaño: 527,424 bytes
+SHA256: 2b8aff00567b1e67cce3af984d9c8bf1b4eef6e98bbafc6383a09c709ca176c2
+Primeros 32 bytes: 00 01 01 57 45 53 59 53 00 08 0C 23 00 14 56 20 78 DA 9C 7D 0D 60 13 55 BA F6 49 5A 48 10 68 52
+Firma inicial: no coincide literalmente con WESYS
+  ORTEGA ID 1739 [LE16] en ORIGINAL: offset 0x19561 (decimal 103777); contexto: 3F DB 9B C4 6F F0 4F 53 CB 06 50 7F 79 CC 5C 50 0C 0A
+  ORTEGA ID 1739 [LE16] en ORIGINAL: offset 0x3949E (decimal 234654); contexto: C6 8C B0 97 51 DD DC 9A CB 06 6E 9F 0F 54 61 3F 7F BF
+  ORTEGA ID 1739 [LE16] en ORIGINAL: offset 0x406A3 (decimal 263843); contexto: 6F A4 C7 EE 61 CA 5E 43 CB 06 B3 E8 3A 3B E1 94 AB 74
+  ORTEGA ID 1739 [LE16] en ORIGINAL: offset 0x71C7C (decimal 466044); contexto: F4 0F 22 2E E5 78 D2 DE CB 06 BD B6 AF DF 4D DD B1 AA
+  ORTEGA ID 1739 [BE16] en ORIGINAL: offset 0x265F (decimal 9823); contexto: F3 9F E2 43 DB DE 39 16 06 CB 22 FB 36 A3 FC A1 99 A9
+  ORTEGA ID 1739 [BE16] en ORIGINAL: offset 0xBF2D (decimal 48941); contexto: 11 3F C0 98 D9 3A 36 E5 06 CB 52 30 9E CF F4 F5 D6 4F
+  ORTEGA ID 1739 [BE16] en ORIGINAL: offset 0xC38A (decimal 50058); contexto: F3 48 5F FF 53 EE CE 07 06 CB 4F 27 FE 96 07 66 74 C0
+  ORTEGA ID 1739 [BE16] en ORIGINAL: offset 0x32F7B (decimal 208763); contexto: B8 AF 17 D9 87 E3 0D 32 06 CB 5A 8A 20 AA AB 1A 1A AC
+  ORTEGA ID 1739 [BE16] en ORIGINAL: offset 0x401B4 (decimal 262580); contexto: BB F4 2E B4 76 BD 45 F0 06 CB 11 BE 94 7D 7B E2 62 EC
+  ORTEGA ID 1739 [BE16] en ORIGINAL: offset 0x43E8B (decimal 278155); contexto: 8D CE 54 B3 4B FB BE EE 06 CB 36 A9 EB 93 C6 E9 73 C6
+  ORTEGA ID 1739 [BE16] en ORIGINAL: offset 0x74207 (decimal 475655); contexto: 39 53 12 53 1D 54 CF FF 06 CB CF 9B 04 E3 65 C4 09 4C
+  ORTEGA ID 1739 [BE16] en ORIGINAL: offset 0x75A6A (decimal 481898); contexto: AB E4 15 E2 1C BE FE 96 06 CB 4F 53 C8 14 0F 75 87 D6
+  HILDEBRAND ID 5980 [LE16] en ORIGINAL: offset 0xD9D0 (decimal 55760); contexto: AB 1A 6F 6A 42 C3 8B 4E 5C 17 F7 1E 28 BC B6 7E 58 D4
+  HILDEBRAND ID 5980 [LE16] en ORIGINAL: offset 0x14A4E (decimal 84558); contexto: 88 9C 94 FB DD BF 44 4C 5C 17 08 EE 6B 4B A8 A8 EB F1
+  HILDEBRAND ID 5980 [LE16] en ORIGINAL: offset 0x14D2C (decimal 85292); contexto: 7A 52 D8 6F AC 23 ED 20 5C 17 0D E6 D6 15 BE 92 27 70
+  HILDEBRAND ID 5980 [LE16] en ORIGINAL: offset 0x15180 (decimal 86400); contexto: 7D 22 34 6F 8E D6 E5 8D 5C 17 62 7F C0 FE 10 4C 14 8D
+  HILDEBRAND ID 5980 [LE16] en ORIGINAL: offset 0x1608A (decimal 90250); contexto: 8C F7 EB 66 3C F9 F5 2A 5C 17 E1 AB 9C 03 AE 57 BB B5
+  HILDEBRAND ID 5980 [LE16] en ORIGINAL: offset 0x1E06C (decimal 122988); contexto: 9D 75 19 CB 04 FC CD 25 5C 17 45 94 6C 1E D4 87 BD 07
+  HILDEBRAND ID 5980 [LE16] en ORIGINAL: offset 0x24641 (decimal 149057); contexto: C7 CA 61 DE 08 09 41 DE 5C 17 A9 03 F4 E9 8E DD 8B 63
+  HILDEBRAND ID 5980 [LE16] en ORIGINAL: offset 0x2A9E5 (decimal 174565); contexto: 6E 0E EB B0 62 D1 50 E1 5C 17 C6 6E 4D 0D E2 FA 06 BF
+  HILDEBRAND ID 5980 [LE16] en ORIGINAL: offset 0x2AC57 (decimal 175191); contexto: 90 F7 6B 62 4E 6A D1 2C 5C 17 7D C9 29 BF E8 6A 7F BD
+  HILDEBRAND ID 5980 [LE16] en ORIGINAL: offset 0x2AFDC (decimal 176092); contexto: C6 D6 51 34 E9 9B 05 51 5C 17 CD 07 EE 25 56 DD 06 64
+  HILDEBRAND ID 5980 [LE16] en ORIGINAL: offset 0x2B0F3 (decimal 176371); contexto: 39 65 AE A9 AA DE E0 77 5C 17 B5 5B 53 BF C7 F3 7A 6B
+  HILDEBRAND ID 5980 [LE16] en ORIGINAL: offset 0x2BFDB (decimal 180187); contexto: B4 15 6F 4C 89 E7 D3 59 5C 17 1D C6 9E 10 CF A7 A0 90
+  HILDEBRAND ID 5980 [LE16] en ORIGINAL: offset 0x2CDB8 (decimal 183736); contexto: CD 73 08 CE 58 FD CA 11 5C 17 6D C5 EB 7A 1C C7 51 3D
+  HILDEBRAND ID 5980 [LE16] en ORIGINAL: offset 0x30544 (decimal 197956); contexto: E2 9D BB 15 DE AF FC 42 5C 17 CD 9A F8 0F 8D 3F 34 7A
+  HILDEBRAND ID 5980 [LE16] en ORIGINAL: offset 0x316C3 (decimal 202435); contexto: 78 8D EF 61 96 D1 EF CD 5C 17 AD 43 B4 B5 2B 4E 88 D6
+  HILDEBRAND ID 5980 [LE16] en ORIGINAL: offset 0x3750B (decimal 226571); contexto: 13 FA E6 4D 8D 94 57 E4 5C 17 EB BA 0B 05 50 E5 8F 97
+  HILDEBRAND ID 5980 [LE16] en ORIGINAL: offset 0x3C896 (decimal 247958); contexto: D9 FD BC FB 45 6B DE DC 5C 17 BE 5F BF C1 2F D7 71 5C
+  HILDEBRAND ID 5980 [LE16] en ORIGINAL: offset 0x4394A (decimal 276810); contexto: 6F C1 A7 74 DA A9 9D DF 5C 17 09 3B 36 F3 33 A4 7D 87
+  HILDEBRAND ID 5980 [LE16] en ORIGINAL: offset 0x45A6E (decimal 285294); contexto: ED 27 D0 BE 03 98 07 46 5C 17 73 C5 5E FD 77 CA E8 4F
+  HILDEBRAND ID 5980 [LE16] en ORIGINAL: offset 0x49B1B (decimal 301851); contexto: 9C FA 86 3E 01 F3 94 24 5C 17 FC 98 79 FE 85 93 97 E9
+  HILDEBRAND ID 5980 [LE16] en ORIGINAL: offset 0x656D2 (decimal 415442); contexto: DC 00 27 B1 22 C3 0F F0 5C 17 AB 32 51 E9 94 9B 43 95
+  HILDEBRAND ID 5980 [LE16] en ORIGINAL: offset 0x7A061 (decimal 499809); contexto: 19 D7 1F 0A A5 2E F0 B9 5C 17 F9 49 AC F6 96 B8 0E C0
+  HILDEBRAND ID 5980 [LE16] en ORIGINAL: offset 0x7D3A4 (decimal 512932); contexto: 94 0D 5D E7 41 0E F2 E5 5C 17 A0 5E 17 6B 4D EA BA 14
+  HILDEBRAND ID 5980 [BE16] en ORIGINAL: offset 0x752F (decimal 29999); contexto: 15 56 F4 CB BE 80 9F 6D 17 5C ED 2E 65 84 F1 78 FC 70
+  HILDEBRAND ID 5980 [BE16] en ORIGINAL: offset 0xA70A (decimal 42762); contexto: 21 A5 AF B7 57 16 25 96 17 5C AA 0F BE CE 3C 02 67 3B
+  HILDEBRAND ID 5980 [BE16] en ORIGINAL: offset 0xA770 (decimal 42864); contexto: 33 12 CB B1 FE 00 CB EF 17 5C AD FB E5 10 CF 79 C4 59
+  HILDEBRAND ID 5980 [BE16] en ORIGINAL: offset 0xD96F (decimal 55663); contexto: AB 63 93 B6 38 98 2C 88 17 5C 1E 40 5A 88 48 E3 CC F4
+  HILDEBRAND ID 5980 [BE16] en ORIGINAL: offset 0x441F3 (decimal 279027); contexto: 92 E0 CE 99 71 94 EE A3 17 5C 40 F1 E1 88 89 73 EB C2
+  HILDEBRAND ID 5980 [BE16] en ORIGINAL: offset 0x60620 (decimal 394784); contexto: 95 9B 89 F5 F5 D5 C9 D6 17 5C 30 74 25 2A 76 6B EE 47
+Posible flujo zlib: inicio 0x10, tamaño descomprimido 1,332,768 bytes, SHA256 74bc59dc4a19e16e65af8fd331bb37847e3559cdb83af4a472901d6114086d45
+  ORTEGA ID 1739 [BE] en ZLIB_desde_0x10_tam_1332768: offset 0xC5B0 (decimal 50608); contexto: 00 02 00 00 01 90 A0 00 00 00 06 CB E3 82 AA E3 83 AB E3 83
+  ORTEGA ID 1739 [BE] en ZLIB_desde_0x10_tam_1332768: offset 0x48216 (decimal 295446); contexto: 4F 4C 49 00 00 00 00 00 00 00 06 CB 02 00 08 C9 9C 58 90 94
+  ORTEGA ID 1739 [BE] en ZLIB_desde_0x10_tam_1332768: offset 0x130064 (decimal 1245284); contexto: 00 00 84 8A 00 00 90 F5 00 00 06 CB 00 00 79 44 00 00 91 76
+  ORTEGA ID 1739 [BE] en ZLIB_desde_0x10_tam_1332768: offset 0x135858 (decimal 1267800); contexto: 1D 03 00 00 00 00 00 00 00 00 06 CB 18 00 00 00 00 00 00 00
+  ORTEGA ID 1739 [BE16] en ZLIB_desde_0x10_tam_1332768: offset 0xC5B2 (decimal 50610); contexto: 00 00 01 90 A0 00 00 00 06 CB E3 82 AA E3 83 AB E3 83
+  ORTEGA ID 1739 [BE16] en ZLIB_desde_0x10_tam_1332768: offset 0x2B756 (decimal 178006); contexto: F8 0B 01 00 00 07 F8 04 06 CB 00 07 00 04 07 80 00 00
+  ORTEGA ID 1739 [BE16] en ZLIB_desde_0x10_tam_1332768: offset 0x48218 (decimal 295448); contexto: 49 00 00 00 00 00 00 00 06 CB 02 00 08 C9 9C 58 90 94
+  ORTEGA ID 1739 [BE16] en ZLIB_desde_0x10_tam_1332768: offset 0x78226 (decimal 492070); contexto: D8 13 04 E8 00 0E 08 09 06 CB 08 07 00 04 0F 00 00 00
+  ORTEGA ID 1739 [BE16] en ZLIB_desde_0x10_tam_1332768: offset 0x79ED6 (decimal 499414); contexto: E8 0B 00 F0 00 07 F0 04 06 CB F8 07 00 04 08 00 00 00
+  ORTEGA ID 1739 [BE16] en ZLIB_desde_0x10_tam_1332768: offset 0x7CAB6 (decimal 510646); contexto: E8 0B 04 20 00 07 18 04 06 CB 00 07 00 04 01 00 00 00
+  ORTEGA ID 1739 [BE16] en ZLIB_desde_0x10_tam_1332768: offset 0x7F336 (decimal 521014); contexto: 08 CB 02 F0 07 87 01 84 06 CB FF 87 08 04 07 9F E0 1F
+  ORTEGA ID 1739 [BE16] en ZLIB_desde_0x10_tam_1332768: offset 0x80C86 (decimal 527494); contexto: D8 0B 00 D8 00 07 08 04 06 CB 00 07 00 04 08 80 00 00
+  ORTEGA ID 1739 [BE16] en ZLIB_desde_0x10_tam_1332768: offset 0x831A6 (decimal 536998); contexto: F0 0B 02 C8 00 07 08 04 06 CB FF C7 F8 04 F8 9F 07 DF
+  ORTEGA ID 1739 [BE16] en ZLIB_desde_0x10_tam_1332768: offset 0x8837E (decimal 557950); contexto: D8 0B 03 18 00 07 00 04 06 CB 00 07 00 04 07 00 00 00
+  ORTEGA ID 1739 [BE16] en ZLIB_desde_0x10_tam_1332768: offset 0x964C6 (decimal 615622); contexto: 08 0B 01 20 00 07 08 04 06 CB 00 07 00 04 D8 00 00 00
+  ORTEGA ID 1739 [BE16] en ZLIB_desde_0x10_tam_1332768: offset 0x9E862 (decimal 649314); contexto: 00 3B 00 EF 1E CF 1B 00 06 CB FF 46 10 00 EE 40 E8 00
+  ORTEGA ID 1739 [BE16] en ZLIB_desde_0x10_tam_1332768: offset 0xB65C8 (decimal 746952); contexto: 1B 00 00 03 08 02 FF 82 06 CB E8 04 07 40 E0 80 07 80
+  ORTEGA ID 1739 [BE16] en ZLIB_desde_0x10_tam_1332768: offset 0xC88DC (decimal 821468); contexto: 00 D7 D8 12 1C 00 38 8D 06 CB EF 80 F0 00 00 00 1F 5F
+  ORTEGA ID 1739 [BE16] en ZLIB_desde_0x10_tam_1332768: offset 0x130066 (decimal 1245286); contexto: 84 8A 00 00 90 F5 00 00 06 CB 00 00 79 44 00 00 91 76
+  ORTEGA ID 1739 [BE16] en ZLIB_desde_0x10_tam_1332768: offset 0x13585A (decimal 1267802); contexto: 00 00 00 00 00 00 00 00 06 CB 18 00 00 00 00 00 00 00
+  KRUGER ID 66546 [BE] en ZLIB_desde_0x10_tam_1332768: offset 0xF9EC8 (decimal 1023688); contexto: 10 02 00 00 00 70 98 00 00 01 03 F2 E3 82 AF E3 83 AB E3 83
+  KRUGER ID 66546 [BE] en ZLIB_desde_0x10_tam_1332768: offset 0x12A258 (decimal 1221208); contexto: 00 01 18 C1 00 01 0E E2 00 01 03 F2 00 01 13 46 00 01 19 7E
+  KRUGER ID 66546 [BE] en ZLIB_desde_0x10_tam_1332768: offset 0x142B84 (decimal 1321860); contexto: 1E 02 00 00 00 00 00 00 00 01 03 F2 26 02 00 00 00 00 00 00
+  MESSENGER ID 67755 [BE] en ZLIB_desde_0x10_tam_1332768: offset 0x100330 (decimal 1049392); contexto: 03 04 07 86 01 68 78 00 00 01 08 AB E3 83 A1 E3 83 83 E3 82
+  MESSENGER ID 67755 [BE] en ZLIB_desde_0x10_tam_1332768: offset 0x12A248 (decimal 1221192); contexto: 00 01 04 03 00 01 19 08 00 01 08 AB 00 01 11 43 00 01 18 C1
+  MESSENGER ID 67755 [BE] en ZLIB_desde_0x10_tam_1332768: offset 0x143118 (decimal 1323288); contexto: 1A 01 00 00 00 00 00 00 00 01 08 AB 1B 01 00 00 00 00 00 00
+  HILDEBRAND ID 5980 [BE] en ZLIB_desde_0x10_tam_1332768: offset 0x3C070 (decimal 245872); contexto: 01 02 00 00 01 A8 78 00 00 00 17 5C E3 83 92 E3 83 AB E3 83
+  HILDEBRAND ID 5980 [BE] en ZLIB_desde_0x10_tam_1332768: offset 0x12EEC0 (decimal 1240768); contexto: 00 00 00 00 00 00 00 00 00 00 17 5C 00 00 15 8E 00 00 0A 05
+  HILDEBRAND ID 5980 [BE] en ZLIB_desde_0x10_tam_1332768: offset 0x1382B8 (decimal 1278648); contexto: 16 02 00 00 00 00 00 00 00 00 17 5C 1D 02 00 00 00 00 00 00
+  HILDEBRAND ID 5980 [LE16] en ZLIB_desde_0x10_tam_1332768: offset 0x137763 (decimal 1275747); contexto: 00 00 00 00 00 00 00 13 5C 17 01 00 00 00 00 00 00 00
+  HILDEBRAND ID 5980 [LE16] en ZLIB_desde_0x10_tam_1332768: offset 0x13EFB7 (decimal 1306551); contexto: 00 00 00 00 00 00 00 92 5C 17 02 00 00 00 00 00 00 00
+  HILDEBRAND ID 5980 [BE16] en ZLIB_desde_0x10_tam_1332768: offset 0x3C072 (decimal 245874); contexto: 00 00 01 A8 78 00 00 00 17 5C E3 83 92 E3 83 AB E3 83
+  HILDEBRAND ID 5980 [BE16] en ZLIB_desde_0x10_tam_1332768: offset 0x10ADA2 (decimal 1093026); contexto: 07 84 01 B0 80 00 00 01 17 5C E3 83 92 E3 83 A5 E3 83
+  HILDEBRAND ID 5980 [BE16] en ZLIB_desde_0x10_tam_1332768: offset 0x12A26E (decimal 1221230); contexto: 0A 72 00 01 24 7D 00 01 17 5C 00 01 0E D5 00 01 76 1B
+  HILDEBRAND ID 5980 [BE16] en ZLIB_desde_0x10_tam_1332768: offset 0x12EEC2 (decimal 1240770); contexto: 00 00 00 00 00 00 00 00 17 5C 00 00 15 8E 00 00 0A 05
+  HILDEBRAND ID 5980 [BE16] en ZLIB_desde_0x10_tam_1332768: offset 0x1382BA (decimal 1278650); contexto: 00 00 00 00 00 00 00 00 17 5C 1D 02 00 00 00 00 00 00
+  HILDEBRAND ID 5980 [BE16] en ZLIB_desde_0x10_tam_1332768: offset 0x143A92 (decimal 1325714); contexto: 00 00 00 00 00 00 00 01 17 5C 1D 02 00 00 00 00 00 00
+  HULEGRASE ID 71516 [LE] en ZLIB_desde_0x10_tam_1332768: offset 0x137763 (decimal 1275747); contexto: 00 00 00 00 00 00 00 13 5C 17 01 00 00 00 00 00 00 00 00 13
+  HULEGRASE ID 71516 [BE] en ZLIB_desde_0x10_tam_1332768: offset 0x10ADA0 (decimal 1093024); contexto: 01 02 07 84 01 B0 80 00 00 01 17 5C E3 83 92 E3 83 A5 E3 83
+  HULEGRASE ID 71516 [BE] en ZLIB_desde_0x10_tam_1332768: offset 0x12A26C (decimal 1221228); contexto: 00 01 0A 72 00 01 24 7D 00 01 17 5C 00 01 0E D5 00 01 76 1B
+  HULEGRASE ID 71516 [BE] en ZLIB_desde_0x10_tam_1332768: offset 0x143A90 (decimal 1325712); contexto: 12 02 00 00 00 00 00 00 00 01 17 5C 1D 02 00 00 00 00 00 00
+Flujos zlib distintos reconocidos: 1
+------------------------------------------------------------------------
+ARCHIVO: unnamed_8.bin
+Tamaño: 13,440 bytes
+SHA256: 9888f19f4c4b9ee5f9aad1435ed748c927f3a65472b55572f094f7d70ec53e34
+Primeros 32 bytes: 00 01 01 57 45 53 59 53 00 00 34 6C 00 00 89 90 78 DA ED 7D 7B 90 63 D9 59 DF B9 0F BD AE AE 5E
+Firma inicial: no coincide literalmente con WESYS
+Posible flujo zlib: inicio 0x10, tamaño descomprimido 35,216 bytes, SHA256 ee8f9c8abc15ccfbd75bb1bbdd8a72cf3e6cc9a64a13e0eb0286a429049b0b3f
+  ORTEGA ID 1739 [BE] en ZLIB_desde_0x10_tam_35216: offset 0x66FC (decimal 26364); contexto: 41 23 02 04 02 05 01 03 00 00 06 CB 00 00 90 F5 00 00 79 44
+  ORTEGA ID 1739 [BE16] en ZLIB_desde_0x10_tam_35216: offset 0x66FE (decimal 26366); contexto: 02 04 02 05 01 03 00 00 06 CB 00 00 90 F5 00 00 79 44
+  KRUGER ID 66546 [BE] en ZLIB_desde_0x10_tam_35216: offset 0x46AC (decimal 18092); contexto: 37 2D 01 07 03 07 00 00 00 01 03 F2 00 01 13 46 00 01 0A 72
+Flujos zlib distintos reconocidos: 1
+------------------------------------------------------------------------
+ARCHIVO: unnamed_9.bin
+Tamaño: 17,232 bytes
+SHA256: 64785edbcbda8a1ba0446fe555e237f3f3d90aa1b42e83f1a0d0ecac3f243f67
+Primeros 32 bytes: 00 01 01 57 45 53 59 53 00 00 43 36 00 01 A9 90 78 DA ED BD 0B 9C 1D 55 95 2E BE AA CF AB 3B 9D
+Firma inicial: no coincide literalmente con WESYS
+Posible flujo zlib: inicio 0x10, tamaño descomprimido 108,944 bytes, SHA256 c97aa8f5a530d87b0b0a75ace5d5750fd9c8f6af4e7329fd8468c65109506749
+Coincidencias directas: ninguna
+Flujos zlib distintos reconocidos: 1
+
+========================================================================
+RESUMEN DE COINCIDENCIAS
+ORTEGA (1739): 79 coincidencia(s) en total, contando ambas endianidades y capas.
+  unnamed_11.bin | ORIGINAL | BE16 | 0x51
+  unnamed_1160.bin | ORIGINAL | LE16 | 0x3165
+  unnamed_1160.bin | ORIGINAL | LE16 | 0x15F44
+  unnamed_1160.bin | ORIGINAL | LE16 | 0x1F04E
+  unnamed_1160.bin | ORIGINAL | LE16 | 0x21932
+  unnamed_1160.bin | ORIGINAL | LE16 | 0x2A6B9
+  unnamed_1160.bin | ORIGINAL | LE16 | 0x3EC52
+  unnamed_1160.bin | ORIGINAL | LE16 | 0x46D45
+  unnamed_1160.bin | ORIGINAL | LE16 | 0x723FD
+  unnamed_1160.bin | ORIGINAL | LE16 | 0x767C8
+  unnamed_1160.bin | ORIGINAL | LE16 | 0x8F8DC
+  unnamed_1160.bin | ORIGINAL | BE16 | 0x408F2
+  unnamed_1160.bin | ORIGINAL | BE16 | 0x453DE
+  unnamed_1160.bin | ORIGINAL | BE16 | 0x52F80
+  unnamed_1160.bin | ORIGINAL | BE16 | 0x71F94
+  unnamed_1160.bin | ZLIB_desde_0x10_tam_1483488 | BE | 0xC9E8
+  unnamed_1160.bin | ZLIB_desde_0x10_tam_1483488 | BE | 0x4BC4E
+  unnamed_1160.bin | ZLIB_desde_0x10_tam_1483488 | BE | 0x158654
+  unnamed_1160.bin | ZLIB_desde_0x10_tam_1483488 | BE16 | 0xC9EA
+  unnamed_1160.bin | ZLIB_desde_0x10_tam_1483488 | BE16 | 0x2DAC6
+  unnamed_1160.bin | ZLIB_desde_0x10_tam_1483488 | BE16 | 0x4BC50
+  unnamed_1160.bin | ZLIB_desde_0x10_tam_1483488 | BE16 | 0x7F186
+  unnamed_1160.bin | ZLIB_desde_0x10_tam_1483488 | BE16 | 0x80FE6
+  unnamed_1160.bin | ZLIB_desde_0x10_tam_1483488 | BE16 | 0x83BC6
+  unnamed_1160.bin | ZLIB_desde_0x10_tam_1483488 | BE16 | 0x866CE
+  unnamed_1160.bin | ZLIB_desde_0x10_tam_1483488 | BE16 | 0x880F6
+  unnamed_1160.bin | ZLIB_desde_0x10_tam_1483488 | BE16 | 0x8ACD6
+  unnamed_1160.bin | ZLIB_desde_0x10_tam_1483488 | BE16 | 0x9071E
+  unnamed_1160.bin | ZLIB_desde_0x10_tam_1483488 | BE16 | 0x9FCA6
+  unnamed_1160.bin | ZLIB_desde_0x10_tam_1483488 | BE16 | 0xA83A2
+  unnamed_1160.bin | ZLIB_desde_0x10_tam_1483488 | BE16 | 0xC3048
+  unnamed_1160.bin | ZLIB_desde_0x10_tam_1483488 | BE16 | 0xD5D7C
+  unnamed_1160.bin | ZLIB_desde_0x10_tam_1483488 | BE16 | 0x158656
+  unnamed_1163.bin | ZLIB_desde_0x10_tam_8672 | BE | 0x1D98
+  unnamed_1163.bin | ZLIB_desde_0x10_tam_8672 | BE16 | 0x1D9A
+  unnamed_1165.bin | ORIGINAL | BE16 | 0x182A
+  unnamed_1166.bin | ZLIB_desde_0x10_tam_5472 | LE16 | 0x49F
+  unnamed_1166.bin | ZLIB_desde_0x10_tam_5472 | LE16 | 0x4F7
+  unnamed_1166.bin | ZLIB_desde_0x10_tam_5472 | LE16 | 0x633
+  unnamed_1166.bin | ZLIB_desde_0x10_tam_5472 | LE16 | 0x8A9
+  unnamed_1166.bin | ZLIB_desde_0x10_tam_5472 | LE16 | 0xB29
+  unnamed_1166.bin | ZLIB_desde_0x10_tam_5472 | LE16 | 0xD39
+  unnamed_1166.bin | ZLIB_desde_0x10_tam_5472 | LE16 | 0xF89
+  unnamed_1166.bin | ZLIB_desde_0x10_tam_5472 | LE16 | 0x11C9
+  unnamed_1166.bin | ZLIB_desde_0x10_tam_5472 | LE16 | 0x1449
+  unnamed_3.bin | ORIGINAL | LE16 | 0x19561
+  unnamed_3.bin | ORIGINAL | LE16 | 0x3949E
+  unnamed_3.bin | ORIGINAL | LE16 | 0x406A3
+  unnamed_3.bin | ORIGINAL | LE16 | 0x71C7C
+  unnamed_3.bin | ORIGINAL | BE16 | 0x265F
+  unnamed_3.bin | ORIGINAL | BE16 | 0xBF2D
+  unnamed_3.bin | ORIGINAL | BE16 | 0xC38A
+  unnamed_3.bin | ORIGINAL | BE16 | 0x32F7B
+  unnamed_3.bin | ORIGINAL | BE16 | 0x401B4
+  unnamed_3.bin | ORIGINAL | BE16 | 0x43E8B
+  unnamed_3.bin | ORIGINAL | BE16 | 0x74207
+  unnamed_3.bin | ORIGINAL | BE16 | 0x75A6A
+  unnamed_3.bin | ZLIB_desde_0x10_tam_1332768 | BE | 0xC5B0
+  unnamed_3.bin | ZLIB_desde_0x10_tam_1332768 | BE | 0x48216
+  unnamed_3.bin | ZLIB_desde_0x10_tam_1332768 | BE | 0x130064
+  unnamed_3.bin | ZLIB_desde_0x10_tam_1332768 | BE | 0x135858
+  unnamed_3.bin | ZLIB_desde_0x10_tam_1332768 | BE16 | 0xC5B2
+  unnamed_3.bin | ZLIB_desde_0x10_tam_1332768 | BE16 | 0x2B756
+  unnamed_3.bin | ZLIB_desde_0x10_tam_1332768 | BE16 | 0x48218
+  unnamed_3.bin | ZLIB_desde_0x10_tam_1332768 | BE16 | 0x78226
+  unnamed_3.bin | ZLIB_desde_0x10_tam_1332768 | BE16 | 0x79ED6
+  unnamed_3.bin | ZLIB_desde_0x10_tam_1332768 | BE16 | 0x7CAB6
+  unnamed_3.bin | ZLIB_desde_0x10_tam_1332768 | BE16 | 0x7F336
+  unnamed_3.bin | ZLIB_desde_0x10_tam_1332768 | BE16 | 0x80C86
+  unnamed_3.bin | ZLIB_desde_0x10_tam_1332768 | BE16 | 0x831A6
+  unnamed_3.bin | ZLIB_desde_0x10_tam_1332768 | BE16 | 0x8837E
+  unnamed_3.bin | ZLIB_desde_0x10_tam_1332768 | BE16 | 0x964C6
+  unnamed_3.bin | ZLIB_desde_0x10_tam_1332768 | BE16 | 0x9E862
+  unnamed_3.bin | ZLIB_desde_0x10_tam_1332768 | BE16 | 0xB65C8
+  unnamed_3.bin | ZLIB_desde_0x10_tam_1332768 | BE16 | 0xC88DC
+  unnamed_3.bin | ZLIB_desde_0x10_tam_1332768 | BE16 | 0x130066
+  unnamed_3.bin | ZLIB_desde_0x10_tam_1332768 | BE16 | 0x13585A
+  unnamed_8.bin | ZLIB_desde_0x10_tam_35216 | BE | 0x66FC
+  unnamed_8.bin | ZLIB_desde_0x10_tam_35216 | BE16 | 0x66FE
+KRUGER (66546): 9 coincidencia(s) en total, contando ambas endianidades y capas.
+  unnamed_1160.bin | ZLIB_desde_0x10_tam_1483488 | BE | 0x11BAC8
+  unnamed_1160.bin | ZLIB_desde_0x10_tam_1483488 | BE | 0x14D018
+  unnamed_1160.bin | ZLIB_desde_0x10_tam_1483488 | BE | 0x167744
+  unnamed_1163.bin | ZLIB_desde_0x10_tam_8672 | BE | 0x8D0
+  unnamed_1164.bin | ZLIB_desde_0x10_tam_35216 | BE | 0x46AC
+  unnamed_3.bin | ZLIB_desde_0x10_tam_1332768 | BE | 0xF9EC8
+  unnamed_3.bin | ZLIB_desde_0x10_tam_1332768 | BE | 0x12A258
+  unnamed_3.bin | ZLIB_desde_0x10_tam_1332768 | BE | 0x142B84
+  unnamed_8.bin | ZLIB_desde_0x10_tam_35216 | BE | 0x46AC
+MESSENGER (67755): 7 coincidencia(s) en total, contando ambas endianidades y capas.
+  unnamed_1160.bin | ZLIB_desde_0x10_tam_1483488 | BE | 0x122440
+  unnamed_1160.bin | ZLIB_desde_0x10_tam_1483488 | BE | 0x14D008
+  unnamed_1160.bin | ZLIB_desde_0x10_tam_1483488 | BE | 0x167D20
+  unnamed_1163.bin | ZLIB_desde_0x10_tam_8672 | BE | 0x994
+  unnamed_3.bin | ZLIB_desde_0x10_tam_1332768 | BE | 0x100330
+  unnamed_3.bin | ZLIB_desde_0x10_tam_1332768 | BE | 0x12A248
+  unnamed_3.bin | ZLIB_desde_0x10_tam_1332768 | BE | 0x143118
+HILDEBRAND (5980): 86 coincidencia(s) en total, contando ambas endianidades y capas.
+  unnamed_1160.bin | ORIGINAL | LE16 | 0xC944
+  unnamed_1160.bin | ORIGINAL | LE16 | 0x107EE
+  unnamed_1160.bin | ORIGINAL | LE16 | 0x116A8
+  unnamed_1160.bin | ORIGINAL | LE16 | 0x11CAF
+  unnamed_1160.bin | ORIGINAL | LE16 | 0x14BC0
+  unnamed_1160.bin | ORIGINAL | LE16 | 0x18929
+  unnamed_1160.bin | ORIGINAL | LE16 | 0x1E118
+  unnamed_1160.bin | ORIGINAL | LE16 | 0x28B03
+  unnamed_1160.bin | ORIGINAL | LE16 | 0x299A8
+  unnamed_1160.bin | ORIGINAL | LE16 | 0x2A17D
+  unnamed_1160.bin | ORIGINAL | LE16 | 0x2D544
+  unnamed_1160.bin | ORIGINAL | LE16 | 0x2E5F1
+  unnamed_1160.bin | ORIGINAL | LE16 | 0x34672
+  unnamed_1160.bin | ORIGINAL | LE16 | 0x376BA
+  unnamed_1160.bin | ORIGINAL | LE16 | 0x3BB1F
+  unnamed_1160.bin | ORIGINAL | LE16 | 0x3E99F
+  unnamed_1160.bin | ORIGINAL | LE16 | 0x409F6
+  unnamed_1160.bin | ORIGINAL | LE16 | 0x450AA
+  unnamed_1160.bin | ORIGINAL | LE16 | 0x6598A
+  unnamed_1160.bin | ORIGINAL | LE16 | 0x75773
+  unnamed_1160.bin | ORIGINAL | LE16 | 0x769F7
+  unnamed_1160.bin | ORIGINAL | LE16 | 0x79E4E
+  unnamed_1160.bin | ORIGINAL | LE16 | 0x7CA2A
+  unnamed_1160.bin | ORIGINAL | BE16 | 0xA642
+  unnamed_1160.bin | ORIGINAL | BE16 | 0xC0FE
+  unnamed_1160.bin | ORIGINAL | BE16 | 0xF5C1
+  unnamed_1160.bin | ORIGINAL | BE16 | 0x22A65
+  unnamed_1160.bin | ORIGINAL | BE16 | 0x2FFF5
+  unnamed_1160.bin | ORIGINAL | BE16 | 0x41DB1
+  unnamed_1160.bin | ORIGINAL | BE16 | 0x4FFFB
+  unnamed_1160.bin | ORIGINAL | BE16 | 0x5EC7C
+  unnamed_1160.bin | ORIGINAL | BE16 | 0x61FB2
+  unnamed_1160.bin | ORIGINAL | BE16 | 0x8073E
+  unnamed_1160.bin | ORIGINAL | BE16 | 0x8C2B5
+  unnamed_1160.bin | ZLIB_desde_0x10_tam_1483488 | BE | 0x3EC50
+  unnamed_1160.bin | ZLIB_desde_0x10_tam_1483488 | BE | 0x15B2E8
+  unnamed_1160.bin | ZLIB_desde_0x10_tam_1483488 | LE16 | 0x15A733
+  unnamed_1160.bin | ZLIB_desde_0x10_tam_1483488 | LE16 | 0x1628B7
+  unnamed_1160.bin | ZLIB_desde_0x10_tam_1483488 | BE16 | 0x3EC52
+  unnamed_1160.bin | ZLIB_desde_0x10_tam_1483488 | BE16 | 0x12D3C2
+  unnamed_1160.bin | ZLIB_desde_0x10_tam_1483488 | BE16 | 0x14D02E
+  unnamed_1160.bin | ZLIB_desde_0x10_tam_1483488 | BE16 | 0x15B2EA
+  unnamed_1160.bin | ZLIB_desde_0x10_tam_1483488 | BE16 | 0x1686E2
+  unnamed_1163.bin | ZLIB_desde_0x10_tam_8672 | BE | 0x1B60
+  unnamed_1163.bin | ZLIB_desde_0x10_tam_8672 | BE16 | 0x1B62
+  unnamed_1164.bin | ORIGINAL | LE16 | 0x122
+  unnamed_3.bin | ORIGINAL | LE16 | 0xD9D0
+  unnamed_3.bin | ORIGINAL | LE16 | 0x14A4E
+  unnamed_3.bin | ORIGINAL | LE16 | 0x14D2C
+  unnamed_3.bin | ORIGINAL | LE16 | 0x15180
+  unnamed_3.bin | ORIGINAL | LE16 | 0x1608A
+  unnamed_3.bin | ORIGINAL | LE16 | 0x1E06C
+  unnamed_3.bin | ORIGINAL | LE16 | 0x24641
+  unnamed_3.bin | ORIGINAL | LE16 | 0x2A9E5
+  unnamed_3.bin | ORIGINAL | LE16 | 0x2AC57
+  unnamed_3.bin | ORIGINAL | LE16 | 0x2AFDC
+  unnamed_3.bin | ORIGINAL | LE16 | 0x2B0F3
+  unnamed_3.bin | ORIGINAL | LE16 | 0x2BFDB
+  unnamed_3.bin | ORIGINAL | LE16 | 0x2CDB8
+  unnamed_3.bin | ORIGINAL | LE16 | 0x30544
+  unnamed_3.bin | ORIGINAL | LE16 | 0x316C3
+  unnamed_3.bin | ORIGINAL | LE16 | 0x3750B
+  unnamed_3.bin | ORIGINAL | LE16 | 0x3C896
+  unnamed_3.bin | ORIGINAL | LE16 | 0x4394A
+  unnamed_3.bin | ORIGINAL | LE16 | 0x45A6E
+  unnamed_3.bin | ORIGINAL | LE16 | 0x49B1B
+  unnamed_3.bin | ORIGINAL | LE16 | 0x656D2
+  unnamed_3.bin | ORIGINAL | LE16 | 0x7A061
+  unnamed_3.bin | ORIGINAL | LE16 | 0x7D3A4
+  unnamed_3.bin | ORIGINAL | BE16 | 0x752F
+  unnamed_3.bin | ORIGINAL | BE16 | 0xA70A
+  unnamed_3.bin | ORIGINAL | BE16 | 0xA770
+  unnamed_3.bin | ORIGINAL | BE16 | 0xD96F
+  unnamed_3.bin | ORIGINAL | BE16 | 0x441F3
+  unnamed_3.bin | ORIGINAL | BE16 | 0x60620
+  unnamed_3.bin | ZLIB_desde_0x10_tam_1332768 | BE | 0x3C070
+  unnamed_3.bin | ZLIB_desde_0x10_tam_1332768 | BE | 0x12EEC0
+  unnamed_3.bin | ZLIB_desde_0x10_tam_1332768 | BE | 0x1382B8
+  unnamed_3.bin | ZLIB_desde_0x10_tam_1332768 | LE16 | 0x137763
+  unnamed_3.bin | ZLIB_desde_0x10_tam_1332768 | LE16 | 0x13EFB7
+  unnamed_3.bin | ZLIB_desde_0x10_tam_1332768 | BE16 | 0x3C072
+  unnamed_3.bin | ZLIB_desde_0x10_tam_1332768 | BE16 | 0x10ADA2
+  unnamed_3.bin | ZLIB_desde_0x10_tam_1332768 | BE16 | 0x12A26E
+  unnamed_3.bin | ZLIB_desde_0x10_tam_1332768 | BE16 | 0x12EEC2
+  unnamed_3.bin | ZLIB_desde_0x10_tam_1332768 | BE16 | 0x1382BA
+  unnamed_3.bin | ZLIB_desde_0x10_tam_1332768 | BE16 | 0x143A92
+HULEGRASE (71516): 8 coincidencia(s) en total, contando ambas endianidades y capas.
+  unnamed_1160.bin | ZLIB_desde_0x10_tam_1483488 | LE | 0x15A733
+  unnamed_1160.bin | ZLIB_desde_0x10_tam_1483488 | BE | 0x12D3C0
+  unnamed_1160.bin | ZLIB_desde_0x10_tam_1483488 | BE | 0x14D02C
+  unnamed_1160.bin | ZLIB_desde_0x10_tam_1483488 | BE | 0x1686E0
+  unnamed_3.bin | ZLIB_desde_0x10_tam_1332768 | LE | 0x137763
+  unnamed_3.bin | ZLIB_desde_0x10_tam_1332768 | BE | 0x10ADA0
+  unnamed_3.bin | ZLIB_desde_0x10_tam_1332768 | BE | 0x12A26C
+  unnamed_3.bin | ZLIB_desde_0x10_tam_1332768 | BE | 0x143A90
