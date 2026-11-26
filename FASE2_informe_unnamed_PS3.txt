@@ -1,0 +1,306 @@
+AUDITORIA PES 2009 PS3 - FASE 2
+=================================================================
+Fecha: 2026-11-26 13:07:10.005810
+Carpeta: C:\Users\Yankee\OneDrive\Documentos\PES2009 Editor 1.4 Files\unnamed PS3
+Archivos encontrados: 13
+Modo: SOLO LECTURA
+
+
+=================================================================
+ARCHIVO: auditoria_unnamed_ps3.csv
+Ruta: C:\Users\Yankee\OneDrive\Documentos\PES2009 Editor 1.4 Files\unnamed PS3\auditoria_unnamed_ps3.csv
+Tamaño: 24005 bytes
+Primeros 32 bytes: EF BB BF 61 72 63 68 69 76 6F 2C 63 61 70 61 2C 6A 75 67 61 64 6F 72 2C 69 64 5F 64 65 63 69 6D
+No se detectó descompresión zlib.
+
+Coincidencias parciales de 16 bits:
+
+=================================================================
+ARCHIVO: auditoria_unnamed_ps3.txt
+Ruta: C:\Users\Yankee\OneDrive\Documentos\PES2009 Editor 1.4 Files\unnamed PS3\auditoria_unnamed_ps3.txt
+Tamaño: 45272 bytes
+Primeros 32 bytes: 41 55 44 49 54 4F 52 C3 8D 41 20 44 45 20 52 45 43 55 52 53 4F 53 20 55 4E 4E 41 4D 45 44 20 2D
+No se detectó descompresión zlib.
+
+Coincidencias parciales de 16 bits:
+
+=================================================================
+ARCHIVO: unnamed_11.bin
+Ruta: C:\Users\Yankee\OneDrive\Documentos\PES2009 Editor 1.4 Files\unnamed PS3\unnamed_11.bin
+Tamaño: 12992 bytes
+Primeros 32 bytes: 00 01 01 57 45 53 59 53 00 00 32 AB 00 01 92 C0 78 DA ED 7D 0D 74 55 C5 BD EF CC 0E 31 C4 34 C2
+
+Bloques zlib encontrados: 1
+
+ZLIB_1_desde_0x10
+Tamaño descomprimido: 103104 bytes
+Primeros 48 bytes: 00 00 00 07 00 00 00 08 00 00 00 60 00 01 4A 90 FF FF FF F0 00 01 4A F0 00 00 14 80 FF FF FF F0 00 01 5F 70 00 00 14 80 FF FF FF F0 00 01 73 F0
+  Marca FFFFFFF0 (BE) en 0x10: 00 00 00 60 00 01 4A 90 FF FF FF F0 00 01 4A F0 00 00 14 80
+  Marca FFFFFFF0 (BE) en 0x1c: 00 01 4A F0 00 00 14 80 FF FF FF F0 00 01 5F 70 00 00 14 80
+  Marca FFFFFFF0 (BE) en 0x28: 00 01 5F 70 00 00 14 80 FF FF FF F0 00 01 73 F0 00 00 0B 88
+  Marca FFFFFFF0 (BE) en 0x34: 00 01 73 F0 00 00 0B 88 FF FF FF F0 00 01 7F 80 00 00 0F 60
+  Marca FFFFFFF0 (BE) en 0x40: 00 01 7F 80 00 00 0F 60 FF FF FF F0 00 01 8E E0 00 00 02 90
+  Marca FFFFFFF0 (BE) en 0x4c: 00 01 8E E0 00 00 02 90 FF FF FF F0 00 01 91 70 00 00 01 48
+  Marca FFFFFFF0 (BE) en 0x58: 00 01 91 70 00 00 01 48 FF FF FF F0 00 00 00 00 FF FF FF FF
+
+Coincidencias parciales de 16 bits:
+  ORTEGA (1739) 16-bit BE: 0x51
+
+=================================================================
+ARCHIVO: unnamed_1160.bin
+Ruta: C:\Users\Yankee\OneDrive\Documentos\PES2009 Editor 1.4 Files\unnamed PS3\unnamed_1160.bin
+Tamaño: 591248 bytes
+Primeros 32 bytes: 00 01 01 57 45 53 59 53 00 09 05 72 00 16 A2 E0 78 DA 9C BD 0F 60 13 65 9A 3F FE 26 2D 24 08 34
+
+Bloques zlib encontrados: 1
+
+ZLIB_1_desde_0x10
+Tamaño descomprimido: 1483488 bytes
+Primeros 48 bytes: 00 00 00 04 00 00 00 08 00 00 00 40 00 14 CB 38 FF FF FF F0 00 14 CB 80 00 00 8C 80 FF FF FF F0 00 15 58 00 00 00 23 20 FF FF FF F0 00 15 7B 20
+  Marca FFFFFFF0 (BE) en 0x10: 00 00 00 40 00 14 CB 38 FF FF FF F0 00 14 CB 80 00 00 8C 80
+  Marca FFFFFFF0 (BE) en 0x1c: 00 14 CB 80 00 00 8C 80 FF FF FF F0 00 15 58 00 00 00 23 20
+  Marca FFFFFFF0 (BE) en 0x28: 00 15 58 00 00 00 23 20 FF FF FF F0 00 15 7B 20 00 01 27 BC
+  Marca FFFFFFF0 (BE) en 0x34: 00 15 7B 20 00 01 27 BC FF FF FF F0 00 00 00 00 00 00 00 00
+
+Coincidencias parciales de 16 bits:
+  ORTEGA (1739) 16-bit LE: 0x3165, 0x15f44, 0x1f04e, 0x21932, 0x2a6b9, 0x3ec52, 0x46d45, 0x723fd, 0x767c8, 0x8f8dc
+  ORTEGA (1739) 16-bit BE: 0x408f2, 0x453de, 0x52f80, 0x71f94
+  HILDEBRAND (5980) 16-bit LE: 0xc944, 0x107ee, 0x116a8, 0x11caf, 0x14bc0, 0x18929, 0x1e118, 0x28b03, 0x299a8, 0x2a17d, 0x2d544, 0x2e5f1, 0x34672, 0x376ba, 0x3bb1f, 0x3e99f, 0x409f6, 0x450aa, 0x6598a, 0x75773
+  HILDEBRAND (5980) 16-bit BE: 0xa642, 0xc0fe, 0xf5c1, 0x22a65, 0x2fff5, 0x41db1, 0x4fffb, 0x5ec7c, 0x61fb2, 0x8073e, 0x8c2b5
+
+=================================================================
+ARCHIVO: unnamed_1162.bin
+Ruta: C:\Users\Yankee\OneDrive\Documentos\PES2009 Editor 1.4 Files\unnamed PS3\unnamed_1162.bin
+Tamaño: 112 bytes
+Primeros 32 bytes: 02 01 00 57 45 53 59 53 00 00 00 60 00 00 00 00 00 00 00 03 00 00 00 08 00 00 00 30 00 00 00 04
+  Marca FFFFFFF0 (BE) en 0x20: 00 00 00 30 00 00 00 04 FF FF FF F0 00 00 00 40 00 00 00 04
+  Marca FFFFFFF0 (BE) en 0x2c: 00 00 00 40 00 00 00 04 FF FF FF F0 00 00 00 50 00 00 00 04
+  Marca FFFFFFF0 (BE) en 0x38: 00 00 00 50 00 00 00 04 FF FF FF F0 00 00 00 00 00 00 14 CC
+No se detectó descompresión zlib.
+
+Coincidencias parciales de 16 bits:
+
+=================================================================
+ARCHIVO: unnamed_1163.bin
+Ruta: C:\Users\Yankee\OneDrive\Documentos\PES2009 Editor 1.4 Files\unnamed PS3\unnamed_1163.bin
+Tamaño: 5120 bytes
+Primeros 32 bytes: 00 01 01 57 45 53 59 53 00 00 13 E6 00 00 21 E0 78 DA ED D8 F7 77 5D 59 75 07 F0 73 2D EB 49 4F
+
+Bloques zlib encontrados: 1
+
+ZLIB_1_desde_0x10
+Tamaño descomprimido: 8672 bytes
+Primeros 48 bytes: 00 00 00 0D 00 00 00 08 00 00 00 B0 00 00 00 74 FF FF FF F0 00 00 01 30 00 00 00 2C FF FF FF F0 00 00 01 60 00 00 02 88 FF FF FF F0 00 00 03 F0
+  Marca FFFFFFF0 (BE) en 0x10: 00 00 00 B0 00 00 00 74 FF FF FF F0 00 00 01 30 00 00 00 2C
+  Marca FFFFFFF0 (BE) en 0x1c: 00 00 01 30 00 00 00 2C FF FF FF F0 00 00 01 60 00 00 02 88
+  Marca FFFFFFF0 (BE) en 0x28: 00 00 01 60 00 00 02 88 FF FF FF F0 00 00 03 F0 00 00 02 84
+  Marca FFFFFFF0 (BE) en 0x34: 00 00 03 F0 00 00 02 84 FF FF FF F0 00 00 06 80 00 00 02 34
+  Marca FFFFFFF0 (BE) en 0x40: 00 00 06 80 00 00 02 34 FF FF FF F0 00 00 08 C0 00 00 01 28
+  Marca FFFFFFF0 (BE) en 0x4c: 00 00 08 C0 00 00 01 28 FF FF FF F0 00 00 09 F0 00 00 01 28
+  Marca FFFFFFF0 (BE) en 0x58: 00 00 09 F0 00 00 01 28 FF FF FF F0 00 00 0B 20 00 00 01 28
+  Marca FFFFFFF0 (BE) en 0x64: 00 00 0B 20 00 00 01 28 FF FF FF F0 00 00 0C 50 00 00 06 80
+  Marca FFFFFFF0 (BE) en 0x70: 00 00 0C 50 00 00 06 80 FF FF FF F0 00 00 12 D0 00 00 00 90
+  Marca FFFFFFF0 (BE) en 0x7c: 00 00 12 D0 00 00 00 90 FF FF FF F0 00 00 13 60 00 00 04 98
+  Marca FFFFFFF0 (BE) en 0x88: 00 00 13 60 00 00 04 98 FF FF FF F0 00 00 18 00 00 00 00 84
+  Marca FFFFFFF0 (BE) en 0x94: 00 00 18 00 00 00 00 84 FF FF FF F0 00 00 18 90 00 00 09 44
+  Marca FFFFFFF0 (BE) en 0xa0: 00 00 18 90 00 00 09 44 FF FF FF F0 00 00 00 00 00 00 00 00
+
+Coincidencias parciales de 16 bits:
+
+=================================================================
+ARCHIVO: unnamed_1164.bin
+Ruta: C:\Users\Yankee\OneDrive\Documentos\PES2009 Editor 1.4 Files\unnamed PS3\unnamed_1164.bin
+Tamaño: 13776 bytes
+Primeros 32 bytes: 00 01 01 57 45 53 59 53 00 00 35 B2 00 00 89 90 78 DA ED 7D 7B 90 64 E7 55 DF 77 5F FD B8 7D FB
+
+Bloques zlib encontrados: 1
+
+ZLIB_1_desde_0x10
+Tamaño descomprimido: 35216 bytes
+Primeros 48 bytes: 00 00 00 10 00 00 00 08 00 00 00 D0 00 00 08 10 FF FF FF F0 00 00 08 E0 00 00 00 80 FF FF FF F0 00 00 09 60 00 00 00 10 FF FF FF F0 00 00 09 70
+  Marca FFFFFFF0 (BE) en 0x10: 00 00 00 D0 00 00 08 10 FF FF FF F0 00 00 08 E0 00 00 00 80
+  Marca FFFFFFF0 (BE) en 0x1c: 00 00 08 E0 00 00 00 80 FF FF FF F0 00 00 09 60 00 00 00 10
+  Marca FFFFFFF0 (BE) en 0x28: 00 00 09 60 00 00 00 10 FF FF FF F0 00 00 09 70 00 00 34 68
+  Marca FFFFFFF0 (BE) en 0x34: 00 00 09 70 00 00 34 68 FF FF FF F0 00 00 3D E0 00 00 03 40
+  Marca FFFFFFF0 (BE) en 0x40: 00 00 3D E0 00 00 03 40 FF FF FF F0 00 00 41 20 00 00 03 40
+  Marca FFFFFFF0 (BE) en 0x4c: 00 00 41 20 00 00 03 40 FF FF FF F0 00 00 44 60 00 00 00 68
+  Marca FFFFFFF0 (BE) en 0x58: 00 00 44 60 00 00 00 68 FF FF FF F0 00 00 44 D0 00 00 00 34
+  Marca FFFFFFF0 (BE) en 0x64: 00 00 44 D0 00 00 00 34 FF FF FF F0 00 00 45 10 00 00 2C 58
+  Marca FFFFFFF0 (BE) en 0x70: 00 00 45 10 00 00 2C 58 FF FF FF F0 00 00 71 70 00 00 02 C0
+  Marca FFFFFFF0 (BE) en 0x7c: 00 00 71 70 00 00 02 C0 FF FF FF F0 00 00 74 30 00 00 02 C0
+  Marca FFFFFFF0 (BE) en 0x88: 00 00 74 30 00 00 02 C0 FF FF FF F0 00 00 76 F0 00 00 00 58
+  Marca FFFFFFF0 (BE) en 0x94: 00 00 76 F0 00 00 00 58 FF FF FF F0 00 00 77 50 00 00 10 20
+  Marca FFFFFFF0 (BE) en 0xa0: 00 00 77 50 00 00 10 20 FF FF FF F0 00 00 87 70 00 00 01 00
+  Marca FFFFFFF0 (BE) en 0xac: 00 00 87 70 00 00 01 00 FF FF FF F0 00 00 88 70 00 00 01 00
+  Marca FFFFFFF0 (BE) en 0xb8: 00 00 88 70 00 00 01 00 FF FF FF F0 00 00 89 70 00 00 00 20
+  Marca FFFFFFF0 (BE) en 0xc4: 00 00 89 70 00 00 00 20 FF FF FF F0 00 00 00 00 00 00 00 00
+
+Coincidencias parciales de 16 bits:
+  HILDEBRAND (5980) 16-bit LE: 0x122
+
+=================================================================
+ARCHIVO: unnamed_1165.bin
+Ruta: C:\Users\Yankee\OneDrive\Documentos\PES2009 Editor 1.4 Files\unnamed PS3\unnamed_1165.bin
+Tamaño: 17152 bytes
+Primeros 32 bytes: 00 01 01 57 45 53 59 53 00 00 42 E4 00 01 A9 90 78 DA ED 7D 0B 9C 1C 55 95 F7 A9 E9 D7 4C 3A 33
+
+Bloques zlib encontrados: 1
+
+ZLIB_1_desde_0x10
+Tamaño descomprimido: 108944 bytes
+Primeros 48 bytes: 00 00 00 06 00 00 00 08 00 00 00 50 00 00 C5 70 FF FF FF F0 00 00 C5 C0 00 00 0F 30 FF FF FF F0 00 00 D4 F0 00 00 0F 30 FF FF FF F0 00 00 E4 20
+  Marca FFFFFFF0 (BE) en 0x10: 00 00 00 50 00 00 C5 70 FF FF FF F0 00 00 C5 C0 00 00 0F 30
+  Marca FFFFFFF0 (BE) en 0x1c: 00 00 C5 C0 00 00 0F 30 FF FF FF F0 00 00 D4 F0 00 00 0F 30
+  Marca FFFFFFF0 (BE) en 0x28: 00 00 D4 F0 00 00 0F 30 FF FF FF F0 00 00 E4 20 00 00 05 10
+  Marca FFFFFFF0 (BE) en 0x34: 00 00 E4 20 00 00 05 10 FF FF FF F0 00 00 E9 30 00 00 05 10
+  Marca FFFFFFF0 (BE) en 0x40: 00 00 E9 30 00 00 05 10 FF FF FF F0 00 00 EE 40 00 00 BB 50
+  Marca FFFFFFF0 (BE) en 0x4c: 00 00 EE 40 00 00 BB 50 FF FF FF F0 E3 82 AA E3 83 BC E3 82
+
+Coincidencias parciales de 16 bits:
+  ORTEGA (1739) 16-bit BE: 0x182a
+
+=================================================================
+ARCHIVO: unnamed_1166.bin
+Ruta: C:\Users\Yankee\OneDrive\Documentos\PES2009 Editor 1.4 Files\unnamed PS3\unnamed_1166.bin
+Tamaño: 992 bytes
+Primeros 32 bytes: 00 01 01 57 45 53 59 53 00 00 03 CD 00 00 15 60 78 DA ED 97 5D 6C 54 45 14 C7 FF E7 CE 9C 99 DD
+
+Bloques zlib encontrados: 1
+
+ZLIB_1_desde_0x10
+Tamaño descomprimido: 5472 bytes
+Primeros 48 bytes: 00 00 00 27 00 00 00 08 00 00 01 E0 00 00 00 40 FF FF FF F0 00 00 02 20 00 00 00 28 FF FF FF F0 00 00 02 50 00 00 00 18 FF FF FF F0 00 00 02 70
+  Marca FFFFFFF0 (BE) en 0x10: 00 00 01 E0 00 00 00 40 FF FF FF F0 00 00 02 20 00 00 00 28
+  Marca FFFFFFF0 (BE) en 0x1c: 00 00 02 20 00 00 00 28 FF FF FF F0 00 00 02 50 00 00 00 18
+  Marca FFFFFFF0 (BE) en 0x28: 00 00 02 50 00 00 00 18 FF FF FF F0 00 00 02 70 00 00 00 10
+  Marca FFFFFFF0 (BE) en 0x34: 00 00 02 70 00 00 00 10 FF FF FF F0 00 00 02 80 00 00 00 18
+  Marca FFFFFFF0 (BE) en 0x40: 00 00 02 80 00 00 00 18 FF FF FF F0 00 00 02 A0 00 00 00 08
+  Marca FFFFFFF0 (BE) en 0x4c: 00 00 02 A0 00 00 00 08 FF FF FF F0 00 00 02 B0 00 00 00 10
+  Marca FFFFFFF0 (BE) en 0x58: 00 00 02 B0 00 00 00 10 FF FF FF F0 00 00 02 C0 00 00 00 10
+  Marca FFFFFFF0 (BE) en 0x64: 00 00 02 C0 00 00 00 10 FF FF FF F0 00 00 02 D0 00 00 00 78
+  Marca FFFFFFF0 (BE) en 0x70: 00 00 02 D0 00 00 00 78 FF FF FF F0 00 00 03 50 00 00 00 10
+  Marca FFFFFFF0 (BE) en 0x7c: 00 00 03 50 00 00 00 10 FF FF FF F0 00 00 03 60 00 00 00 0C
+  Marca FFFFFFF0 (BE) en 0x88: 00 00 03 60 00 00 00 0C FF FF FF F0 00 00 03 70 00 00 00 04
+  Marca FFFFFFF0 (BE) en 0x94: 00 00 03 70 00 00 00 04 FF FF FF F0 00 00 03 80 00 00 00 28
+  Marca FFFFFFF0 (BE) en 0xa0: 00 00 03 80 00 00 00 28 FF FF FF F0 00 00 03 B0 00 00 00 28
+  Marca FFFFFFF0 (BE) en 0xac: 00 00 03 B0 00 00 00 28 FF FF FF F0 00 00 03 E0 00 00 00 28
+  Marca FFFFFFF0 (BE) en 0xb8: 00 00 03 E0 00 00 00 28 FF FF FF F0 00 00 04 10 00 00 00 24
+  Marca FFFFFFF0 (BE) en 0xc4: 00 00 04 10 00 00 00 24 FF FF FF F0 00 00 04 40 00 00 00 28
+  Marca FFFFFFF0 (BE) en 0xd0: 00 00 04 40 00 00 00 28 FF FF FF F0 00 00 04 70 00 00 00 48
+  Marca FFFFFFF0 (BE) en 0xdc: 00 00 04 70 00 00 00 48 FF FF FF F0 00 00 04 C0 00 00 00 28
+  Marca FFFFFFF0 (BE) en 0xe8: 00 00 04 C0 00 00 00 28 FF FF FF F0 00 00 04 F0 00 00 00 20
+  Marca FFFFFFF0 (BE) en 0xf4: 00 00 04 F0 00 00 00 20 FF FF FF F0 00 00 05 10 00 00 00 24
+  Marca FFFFFFF0 (BE) en 0x100: 00 00 05 10 00 00 00 24 FF FF FF F0 00 00 05 40 00 00 01 30
+  Marca FFFFFFF0 (BE) en 0x10c: 00 00 05 40 00 00 01 30 FF FF FF F0 00 00 06 70 00 00 00 04
+  Marca FFFFFFF0 (BE) en 0x118: 00 00 06 70 00 00 00 04 FF FF FF F0 00 00 06 80 00 00 00 20
+  Marca FFFFFFF0 (BE) en 0x124: 00 00 06 80 00 00 00 20 FF FF FF F0 00 00 06 A0 00 00 00 14
+  Marca FFFFFFF0 (BE) en 0x130: 00 00 06 A0 00 00 00 14 FF FF FF F0 00 00 06 C0 00 00 00 20
+  Marca FFFFFFF0 (BE) en 0x13c: 00 00 06 C0 00 00 00 20 FF FF FF F0 00 00 06 E0 00 00 00 0C
+  Marca FFFFFFF0 (BE) en 0x148: 00 00 06 E0 00 00 00 0C FF FF FF F0 00 00 06 F0 00 00 00 18
+  Marca FFFFFFF0 (BE) en 0x154: 00 00 06 F0 00 00 00 18 FF FF FF F0 00 00 07 10 00 00 00 0C
+  Marca FFFFFFF0 (BE) en 0x160: 00 00 07 10 00 00 00 0C FF FF FF F0 00 00 07 20 00 00 00 0C
+  Marca FFFFFFF0 (BE) en 0x16c: 00 00 07 20 00 00 00 0C FF FF FF F0 00 00 07 30 00 00 01 B8
+  Marca FFFFFFF0 (BE) en 0x178: 00 00 07 30 00 00 01 B8 FF FF FF F0 00 00 08 F0 00 00 00 34
+  Marca FFFFFFF0 (BE) en 0x184: 00 00 08 F0 00 00 00 34 FF FF FF F0 00 00 09 30 00 00 00 34
+  Marca FFFFFFF0 (BE) en 0x190: 00 00 09 30 00 00 00 34 FF FF FF F0 00 00 09 70 00 00 00 40
+  Marca FFFFFFF0 (BE) en 0x19c: 00 00 09 70 00 00 00 40 FF FF FF F0 00 00 09 B0 00 00 02 04
+  Marca FFFFFFF0 (BE) en 0x1a8: 00 00 09 B0 00 00 02 04 FF FF FF F0 00 00 0B C0 00 00 02 48
+  Marca FFFFFFF0 (BE) en 0x1b4: 00 00 0B C0 00 00 02 48 FF FF FF F0 00 00 0E 10 00 00 02 34
+  Marca FFFFFFF0 (BE) en 0x1c0: 00 00 0E 10 00 00 02 34 FF FF FF F0 00 00 10 50 00 00 02 74
+  Marca FFFFFFF0 (BE) en 0x1cc: 00 00 10 50 00 00 02 74 FF FF FF F0 00 00 12 D0 00 00 02 88
+  Marca FFFFFFF0 (BE) en 0x1d8: 00 00 12 D0 00 00 02 88 FF FF FF F0 00 00 00 00 00 15 00 09
+
+Coincidencias parciales de 16 bits:
+
+=================================================================
+ARCHIVO: unnamed_1167.bin
+Ruta: C:\Users\Yankee\OneDrive\Documentos\PES2009 Editor 1.4 Files\unnamed PS3\unnamed_1167.bin
+Tamaño: 13488 bytes
+Primeros 32 bytes: 00 01 01 57 45 53 59 53 00 00 34 9D 00 01 92 C0 78 DA ED 7D 0F 74 55 C5 B9 EF CC 0E 31 C4 88 70
+
+Bloques zlib encontrados: 1
+
+ZLIB_1_desde_0x10
+Tamaño descomprimido: 103104 bytes
+Primeros 48 bytes: 00 00 00 07 00 00 00 08 00 00 00 60 00 01 4A 90 FF FF FF F0 00 01 4A F0 00 00 14 80 FF FF FF F0 00 01 5F 70 00 00 14 80 FF FF FF F0 00 01 73 F0
+  Marca FFFFFFF0 (BE) en 0x10: 00 00 00 60 00 01 4A 90 FF FF FF F0 00 01 4A F0 00 00 14 80
+  Marca FFFFFFF0 (BE) en 0x1c: 00 01 4A F0 00 00 14 80 FF FF FF F0 00 01 5F 70 00 00 14 80
+  Marca FFFFFFF0 (BE) en 0x28: 00 01 5F 70 00 00 14 80 FF FF FF F0 00 01 73 F0 00 00 0B 88
+  Marca FFFFFFF0 (BE) en 0x34: 00 01 73 F0 00 00 0B 88 FF FF FF F0 00 01 7F 80 00 00 0F 60
+  Marca FFFFFFF0 (BE) en 0x40: 00 01 7F 80 00 00 0F 60 FF FF FF F0 00 01 8E E0 00 00 02 90
+  Marca FFFFFFF0 (BE) en 0x4c: 00 01 8E E0 00 00 02 90 FF FF FF F0 00 01 91 70 00 00 01 48
+  Marca FFFFFFF0 (BE) en 0x58: 00 01 91 70 00 00 01 48 FF FF FF F0 00 00 00 00 FF FF FF FF
+
+Coincidencias parciales de 16 bits:
+
+=================================================================
+ARCHIVO: unnamed_3.bin
+Ruta: C:\Users\Yankee\OneDrive\Documentos\PES2009 Editor 1.4 Files\unnamed PS3\unnamed_3.bin
+Tamaño: 527424 bytes
+Primeros 32 bytes: 00 01 01 57 45 53 59 53 00 08 0C 23 00 14 56 20 78 DA 9C 7D 0D 60 13 55 BA F6 49 5A 48 10 68 52
+
+Bloques zlib encontrados: 1
+
+ZLIB_1_desde_0x10
+Tamaño descomprimido: 1332768 bytes
+Primeros 48 bytes: 00 00 00 04 00 00 00 08 00 00 00 40 00 12 9D 80 FF FF FF F0 00 12 9D C0 00 00 8C 80 FF FF FF F0 00 13 2A 40 00 00 23 20 FF FF FF F0 00 13 4D 60
+  Marca FFFFFFF0 (BE) en 0x10: 00 00 00 40 00 12 9D 80 FF FF FF F0 00 12 9D C0 00 00 8C 80
+  Marca FFFFFFF0 (BE) en 0x1c: 00 12 9D C0 00 00 8C 80 FF FF FF F0 00 13 2A 40 00 00 23 20
+  Marca FFFFFFF0 (BE) en 0x28: 00 13 2A 40 00 00 23 20 FF FF FF F0 00 13 4D 60 00 01 08 C0
+  Marca FFFFFFF0 (BE) en 0x34: 00 13 4D 60 00 01 08 C0 FF FF FF F0 00 00 00 00 00 00 00 00
+
+Coincidencias parciales de 16 bits:
+  ORTEGA (1739) 16-bit LE: 0x19561, 0x3949e, 0x406a3, 0x71c7c
+  ORTEGA (1739) 16-bit BE: 0x265f, 0xbf2d, 0xc38a, 0x32f7b, 0x401b4, 0x43e8b, 0x74207, 0x75a6a
+  HILDEBRAND (5980) 16-bit LE: 0xd9d0, 0x14a4e, 0x14d2c, 0x15180, 0x1608a, 0x1e06c, 0x24641, 0x2a9e5, 0x2ac57, 0x2afdc, 0x2b0f3, 0x2bfdb, 0x2cdb8, 0x30544, 0x316c3, 0x3750b, 0x3c896, 0x4394a, 0x45a6e, 0x49b1b
+  HILDEBRAND (5980) 16-bit BE: 0x752f, 0xa70a, 0xa770, 0xd96f, 0x441f3, 0x60620
+
+=================================================================
+ARCHIVO: unnamed_8.bin
+Ruta: C:\Users\Yankee\OneDrive\Documentos\PES2009 Editor 1.4 Files\unnamed PS3\unnamed_8.bin
+Tamaño: 13440 bytes
+Primeros 32 bytes: 00 01 01 57 45 53 59 53 00 00 34 6C 00 00 89 90 78 DA ED 7D 7B 90 63 D9 59 DF B9 0F BD AE AE 5E
+
+Bloques zlib encontrados: 1
+
+ZLIB_1_desde_0x10
+Tamaño descomprimido: 35216 bytes
+Primeros 48 bytes: 00 00 00 10 00 00 00 08 00 00 00 D0 00 00 08 10 FF FF FF F0 00 00 08 E0 00 00 00 80 FF FF FF F0 00 00 09 60 00 00 00 10 FF FF FF F0 00 00 09 70
+  Marca FFFFFFF0 (BE) en 0x10: 00 00 00 D0 00 00 08 10 FF FF FF F0 00 00 08 E0 00 00 00 80
+  Marca FFFFFFF0 (BE) en 0x1c: 00 00 08 E0 00 00 00 80 FF FF FF F0 00 00 09 60 00 00 00 10
+  Marca FFFFFFF0 (BE) en 0x28: 00 00 09 60 00 00 00 10 FF FF FF F0 00 00 09 70 00 00 34 68
+  Marca FFFFFFF0 (BE) en 0x34: 00 00 09 70 00 00 34 68 FF FF FF F0 00 00 3D E0 00 00 03 40
+  Marca FFFFFFF0 (BE) en 0x40: 00 00 3D E0 00 00 03 40 FF FF FF F0 00 00 41 20 00 00 03 40
+  Marca FFFFFFF0 (BE) en 0x4c: 00 00 41 20 00 00 03 40 FF FF FF F0 00 00 44 60 00 00 00 68
+  Marca FFFFFFF0 (BE) en 0x58: 00 00 44 60 00 00 00 68 FF FF FF F0 00 00 44 D0 00 00 00 34
+  Marca FFFFFFF0 (BE) en 0x64: 00 00 44 D0 00 00 00 34 FF FF FF F0 00 00 45 10 00 00 2C 58
+  Marca FFFFFFF0 (BE) en 0x70: 00 00 45 10 00 00 2C 58 FF FF FF F0 00 00 71 70 00 00 02 C0
+  Marca FFFFFFF0 (BE) en 0x7c: 00 00 71 70 00 00 02 C0 FF FF FF F0 00 00 74 30 00 00 02 C0
+  Marca FFFFFFF0 (BE) en 0x88: 00 00 74 30 00 00 02 C0 FF FF FF F0 00 00 76 F0 00 00 00 58
+  Marca FFFFFFF0 (BE) en 0x94: 00 00 76 F0 00 00 00 58 FF FF FF F0 00 00 77 50 00 00 10 20
+  Marca FFFFFFF0 (BE) en 0xa0: 00 00 77 50 00 00 10 20 FF FF FF F0 00 00 87 70 00 00 01 00
+  Marca FFFFFFF0 (BE) en 0xac: 00 00 87 70 00 00 01 00 FF FF FF F0 00 00 88 70 00 00 01 00
+  Marca FFFFFFF0 (BE) en 0xb8: 00 00 88 70 00 00 01 00 FF FF FF F0 00 00 89 70 00 00 00 20
+  Marca FFFFFFF0 (BE) en 0xc4: 00 00 89 70 00 00 00 20 FF FF FF F0 00 00 00 00 00 00 00 00
+
+Coincidencias parciales de 16 bits:
+
+=================================================================
+ARCHIVO: unnamed_9.bin
+Ruta: C:\Users\Yankee\OneDrive\Documentos\PES2009 Editor 1.4 Files\unnamed PS3\unnamed_9.bin
+Tamaño: 17232 bytes
+Primeros 32 bytes: 00 01 01 57 45 53 59 53 00 00 43 36 00 01 A9 90 78 DA ED BD 0B 9C 1D 55 95 2E BE AA CF AB 3B 9D
+
+Bloques zlib encontrados: 1
+
+ZLIB_1_desde_0x10
+Tamaño descomprimido: 108944 bytes
+Primeros 48 bytes: 00 00 00 06 00 00 00 08 00 00 00 50 00 00 C5 70 FF FF FF F0 00 00 C5 C0 00 00 0F 30 FF FF FF F0 00 00 D4 F0 00 00 0F 30 FF FF FF F0 00 00 E4 20
+  Marca FFFFFFF0 (BE) en 0x10: 00 00 00 50 00 00 C5 70 FF FF FF F0 00 00 C5 C0 00 00 0F 30
+  Marca FFFFFFF0 (BE) en 0x1c: 00 00 C5 C0 00 00 0F 30 FF FF FF F0 00 00 D4 F0 00 00 0F 30
+  Marca FFFFFFF0 (BE) en 0x28: 00 00 D4 F0 00 00 0F 30 FF FF FF F0 00 00 E4 20 00 00 05 10
+  Marca FFFFFFF0 (BE) en 0x34: 00 00 E4 20 00 00 05 10 FF FF FF F0 00 00 E9 30 00 00 05 10
+  Marca FFFFFFF0 (BE) en 0x40: 00 00 E9 30 00 00 05 10 FF FF FF F0 00 00 EE 40 00 00 BB 50
+  Marca FFFFFFF0 (BE) en 0x4c: 00 00 EE 40 00 00 BB 50 FF FF FF F0 E3 82 AA E3 83 BC E3 82
+
+Coincidencias parciales de 16 bits:
