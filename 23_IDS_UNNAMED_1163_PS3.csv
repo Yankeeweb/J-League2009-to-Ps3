@@ -1,0 +1,2086 @@
+﻿Bloque;Funcion deducida;Posicion (u32);ID;Nombre (unnamed_1160 PS3);Modo cara;ID>=65536;Base en BD;Equipo(s) en plantillas;Categoria
+0;ML por defecto (28);0;1858;IVAROV;Special;no;;MASTERLEAGUE DEFAULT;ML oculto
+0;ML por defecto (28);1;1861;VALENY;Special;no;;MASTERLEAGUE DEFAULT;ML oculto
+0;ML por defecto (28);2;9700;JARIC;Special;no;;MASTERLEAGUE DEFAULT;ML oculto
+0;ML por defecto (28);3;1859;STREMER;Special;no;;MASTERLEAGUE DEFAULT;ML oculto
+0;ML por defecto (28);4;9701;DODO;Special;no;;MASTERLEAGUE DEFAULT;ML oculto
+0;ML por defecto (28);5;1862;IOUGA;Special;no;;MASTERLEAGUE DEFAULT;ML oculto
+0;ML por defecto (28);6;1865;ESPIMAS;Special;no;;MASTERLEAGUE DEFAULT;ML oculto
+0;ML por defecto (28);7;1864;XIMELEZ;Special;no;;MASTERLEAGUE DEFAULT;ML oculto
+0;ML por defecto (28);8;1866;MINANDA;Special;no;;MASTERLEAGUE DEFAULT;ML oculto
+0;ML por defecto (28);9;9702;ORDAZ;Special;no;;MASTERLEAGUE DEFAULT;ML oculto
+0;ML por defecto (28);10;1867;CASTOLO;Special;no;;MASTERLEAGUE DEFAULT;ML oculto
+0;ML por defecto (28);11;9703;LOTHAR;Default;no;;MASTERLEAGUE DEFAULT;ML oculto
+0;ML por defecto (28);12;3242;ZAMENHOF;Default;no;;MASTERLEAGUE DEFAULT;ML oculto
+0;ML por defecto (28);13;1869;CECIU;Default;no;;MASTERLEAGUE DEFAULT;ML oculto
+0;ML por defecto (28);14;9704;LIBERMANN;Default;no;;MASTERLEAGUE DEFAULT;ML oculto
+0;ML por defecto (28);15;9705;RUSKIN;Default;no;;MASTERLEAGUE DEFAULT;ML oculto
+0;ML por defecto (28);16;9706;GIERSEN;Default;no;;MASTERLEAGUE DEFAULT;ML oculto
+0;ML por defecto (28);17;9707;STEIN;Default;no;;MASTERLEAGUE DEFAULT;ML oculto
+0;ML por defecto (28);18;1874;MACCO;Default;no;;MASTERLEAGUE DEFAULT;ML oculto
+0;ML por defecto (28);19;9708;FOUQUE;Default;no;;MASTERLEAGUE DEFAULT;ML oculto
+0;ML por defecto (28);20;1876;BURCHET;Default;no;;MASTERLEAGUE DEFAULT;ML oculto
+0;ML por defecto (28);21;9709;HAMSUN;Default;no;;MASTERLEAGUE DEFAULT;ML oculto
+0;ML por defecto (28);22;1878;HUYLENS;Default;no;;MASTERLEAGUE DEFAULT;ML oculto
+0;ML por defecto (28);23;50041;BAUMANN;Default;no;;MASTERLEAGUE DEFAULT;ML oculto
+0;ML por defecto (28);24;50163;EL MOUBARKI;Default;no;;MASTERLEAGUE DEFAULT;ML oculto
+0;ML por defecto (28);25;50093;VAN DEN BERG;Default;no;;MASTERLEAGUE DEFAULT;ML oculto
+0;ML por defecto (28);26;50027;ETTORI;Default;no;;MASTERLEAGUE DEFAULT;ML oculto
+0;ML por defecto (28);27;50101;GUTIERREZ;Default;no;;MASTERLEAGUE DEFAULT;ML oculto
+1;sin equipo (10);0;1860;DULIC;Default;no;;SIN EQUIPO;sin equipo
+1;sin equipo (10);1;1863;CELNILI;Default;no;;SIN EQUIPO;sin equipo
+1;sin equipo (10);2;1868;BAROTA;Default;no;;SIN EQUIPO;sin equipo
+1;sin equipo (10);3;1879;KELSEN;Default;no;;SIN EQUIPO;sin equipo
+1;sin equipo (10);4;1870;VORNANDER;Default;no;;SIN EQUIPO;sin equipo
+1;sin equipo (10);5;1871;EDINGSON;Default;no;;SIN EQUIPO;sin equipo
+1;sin equipo (10);6;1872;NACHDECAL;Default;no;;SIN EQUIPO;sin equipo
+1;sin equipo (10);7;1873;HARTY;Default;no;;SIN EQUIPO;sin equipo
+1;sin equipo (10);8;1875;OSTWAUT;Default;no;;SIN EQUIPO;sin equipo
+1;sin equipo (10);9;1877;NJORGO;Default;no;;SIN EQUIPO;sin equipo
+2;clasicos (161);0;66344;SIYANEN;Default;si;;CLASSIC ENGLAND;clasico
+2;clasicos (161);1;66355;ADION;Default;si;;CLASSIC ENGLAND;clasico
+2;clasicos (161);2;66345;SUMERSLADE;Default;si;;CLASSIC ENGLAND;clasico
+2;clasicos (161);3;67435;LE DOE;Default;si;;CLASSIC ENGLAND;clasico
+2;clasicos (161);4;67472;SAINTPEALER;Default;si;;CLASSIC ENGLAND;clasico
+2;clasicos (161);5;96720;PLYGUTS;Default;si;;CLASSIC ENGLAND;clasico
+2;clasicos (161);6;67868;IMGHE;Default;si;;CLASSIC ENGLAND;clasico
+2;clasicos (161);7;66360;MALMORAN;Default;si;;CLASSIC ENGLAND;clasico
+2;clasicos (161);8;68362;GALBONE;Default;si;;CLASSIC ENGLAND;clasico
+2;clasicos (161);9;67423;SHILECON;Default;si;;CLASSIC ENGLAND;clasico
+2;clasicos (161);10;67493;SHIRARE;Default;si;;CLASSIC ENGLAND;clasico
+2;clasicos (161);11;66365;MALQUIN;Default;si;;CLASSIC ENGLAND;clasico
+2;clasicos (161);12;66346;KILCAN;Default;si;;CLASSIC ENGLAND;clasico
+2;clasicos (161);13;66349;WARD;Default;si;;CLASSIC ENGLAND;clasico
+2;clasicos (161);14;68745;REYLACK;Default;si;;CLASSIC ENGLAND;clasico
+2;clasicos (161);15;68361;HORNER;Default;si;;CLASSIC ENGLAND;clasico
+2;clasicos (161);16;68363;RODEN;Default;si;;CLASSIC ENGLAND;clasico
+2;clasicos (161);17;68525;MARCORE;Default;si;;CLASSIC ENGLAND;clasico
+2;clasicos (161);18;96722;BURDNER;Default;si;;CLASSIC ENGLAND;clasico
+2;clasicos (161);19;68360;WAROL;Default;si;;CLASSIC ENGLAND;clasico
+2;clasicos (161);20;96721;IL RANCE;Default;si;;CLASSIC ENGLAND;clasico
+2;clasicos (161);21;70425;FERDY;Default;si;;CLASSIC ENGLAND;clasico
+2;clasicos (161);22;68364;LINDEN;Default;si;;CLASSIC ENGLAND;clasico
+2;clasicos (161);23;66410;BATHEZ;Default;si;;CLASSIC FRANCE;clasico
+2;clasicos (161);24;67667;BRUIN;Default;si;;CLASSIC FRANCE;clasico
+2;clasicos (161);25;66411;DAIRSELL;Default;si;;CLASSIC FRANCE;clasico
+2;clasicos (161);26;67524;ALGAUEI;Default;si;;CLASSIC FRANCE;clasico
+2;clasicos (161);27;66413;LIRAZAL;Default;si;;CLASSIC FRANCE;clasico
+2;clasicos (161);28;67525;DEROEM;Default;si;;CLASSIC FRANCE;clasico
+2;clasicos (161);29;68548;KATANYFU;Default;si;;CLASSIC FRANCE;clasico
+2;clasicos (161);30;66415;POOROE;Default;si;;CLASSIC FRANCE;clasico
+2;clasicos (161);31;66419;ZIROM;Default;si;;CLASSIC FRANCE;clasico
+2;clasicos (161);32;66418;DJIUTALEFF;Default;si;;CLASSIC FRANCE;clasico
+2;clasicos (161);33;100129;GUYRONTIN;Default;si;;CLASSIC FRANCE;clasico
+2;clasicos (161);34;68057;LINGNE;Default;si;;CLASSIC FRANCE;clasico
+2;clasicos (161);35;66412;LEGHASCI;Default;si;;CLASSIC FRANCE;clasico
+2;clasicos (161);36;68314;ARGU;Default;si;;CLASSIC FRANCE;clasico
+2;clasicos (161);37;68316;FILMONDIN;Default;si;;CLASSIC FRANCE;clasico
+2;clasicos (161);38;67714;BODOLYSIN;Default;si;;CLASSIC FRANCE;clasico
+2;clasicos (161);39;66422;CALMELA;Default;si;;CLASSIC FRANCE;clasico
+2;clasicos (161);40;104004;GUERTOI;Default;si;;CLASSIC FRANCE;clasico
+2;clasicos (161);41;67871;GIGEN;Default;si;;CLASSIC FRANCE;clasico
+2;clasicos (161);42;68319;PROQUINEI;Default;si;;CLASSIC FRANCE;clasico
+2;clasicos (161);43;67617;DERRAI;Default;si;;CLASSIC FRANCE;clasico
+2;clasicos (161);44;68320;PUTAM;Default;si;;CLASSIC FRANCE;clasico
+2;clasicos (161);45;68321;CALCOMA;Default;si;;CLASSIC FRANCE;clasico
+2;clasicos (161);46;66542;HUBER;Default;si;;CLASSIC GERMANY;clasico
+2;clasicos (161);47;75143;ZONER;Default;si;;CLASSIC GERMANY;clasico
+2;clasicos (161);48;67940;BEHRENGAUNA;Default;si;;CLASSIC GERMANY;clasico
+2;clasicos (161);49;67746;KOLMANN;Default;si;;CLASSIC GERMANY;clasico
+2;clasicos (161);50;67867;MALETZ;Default;si;;CLASSIC GERMANY;clasico
+2;clasicos (161);51;67948;BURCKLAND;Default;si;;CLASSIC GERMANY;clasico
+2;clasicos (161);52;67955;LISAGAWSKI;Default;si;;CLASSIC GERMANY;clasico
+2;clasicos (161);53;67949;BNARCK;Default;si;;CLASSIC GERMANY;clasico
+2;clasicos (161);54;67953;SCHELNOW;Default;si;;CLASSIC GERMANY;clasico
+2;clasicos (161);55;67891;CLANTZGAN;Default;si;;CLASSIC GERMANY;clasico
+2;clasicos (161);56;67956;VAUNER;Default;si;;CLASSIC GERMANY;clasico
+2;clasicos (161);57;100130;KOETHLA;Default;si;;CLASSIC GERMANY;clasico
+2;clasicos (161);58;67861;ITZMOLER;Default;si;;CLASSIC GERMANY;clasico
+2;clasicos (161);59;66544;NODOKORY;Default;si;;CLASSIC GERMANY;clasico
+2;clasicos (161);60;100131;HEMTON;Default;si;;CLASSIC GERMANY;clasico
+2;clasicos (161);61;66559;HEINLEBE;Default;si;;CLASSIC GERMANY;clasico
+2;clasicos (161);62;66557;ZIEDE;Default;si;;CLASSIC GERMANY;clasico
+2;clasicos (161);63;67765;JERNISCH;Default;si;;CLASSIC GERMANY;clasico
+2;clasicos (161);64;69146;REUNSARA;Default;si;;CLASSIC GERMANY;clasico
+2;clasicos (161);65;66549;DARTLEY;Default;si;;CLASSIC GERMANY;clasico
+2;clasicos (161);66;69984;MEYNO;Default;si;;CLASSIC GERMANY;clasico
+2;clasicos (161);67;73787;HOEITOR;Default;si;;CLASSIC GERMANY;clasico
+2;clasicos (161);68;66552;BILKOS;Default;si;;CLASSIC GERMANY;clasico
+2;clasicos (161);69;67860;PALUNCA;Default;si;;CLASSIC ITALY;clasico
+2;clasicos (161);70;67687;CORSACOUPE;Default;si;;CLASSIC ITALY;clasico
+2;clasicos (161);71;68344;BAROINI;Default;si;;CLASSIC ITALY;clasico
+2;clasicos (161);72;73704;TARESKI;Default;si;;CLASSIC ITALY;clasico
+2;clasicos (161);73;67713;BENIRRO;Default;si;;CLASSIC ITALY;clasico
+2;clasicos (161);74;67704;DINMO BRATTO;Default;si;;CLASSIC ITALY;clasico
+2;clasicos (161);75;66503;ALMELINI;Default;si;;CLASSIC ITALY;clasico
+2;clasicos (161);76;100136;BESNOLA;Default;si;;CLASSIC ITALY;clasico
+2;clasicos (161);77;72685;DORAMORE;Default;si;;CLASSIC ITALY;clasico
+2;clasicos (161);78;67880;LON BARRON;Default;si;;CLASSIC ITALY;clasico
+2;clasicos (161);79;73699;MALGALE;Default;si;;CLASSIC ITALY;clasico
+2;clasicos (161);80;67698;PERUCCHI;Default;si;;CLASSIC ITALY;clasico
+2;clasicos (161);81;66512;DI BRATSSO;Default;si;;CLASSIC ITALY;clasico
+2;clasicos (161);82;68346;BENBOLI;Default;si;;CLASSIC ITALY;clasico
+2;clasicos (161);83;67676;FENORRA;Default;si;;CLASSIC ITALY;clasico
+2;clasicos (161);84;66505;DE LIBRO;Default;si;;CLASSIC ITALY;clasico
+2;clasicos (161);85;67442;DEMARCO;Default;si;;CLASSIC ITALY;clasico
+2;clasicos (161);86;72684;GIANPAAS;Default;si;;CLASSIC ITALY;clasico
+2;clasicos (161);87;68352;MAROGHI;Default;si;;CLASSIC ITALY;clasico
+2;clasicos (161);88;67438;SORUA;Default;si;;CLASSIC ITALY;clasico
+2;clasicos (161);89;68605;SJTACCHI;Default;si;;CLASSIC ITALY;clasico
+2;clasicos (161);90;67887;VERRONI;Default;si;;CLASSIC ITALY;clasico
+2;clasicos (161);91;104005;CACCILI;Default;si;;CLASSIC ITALY;clasico
+2;clasicos (161);92;67434;DE HOME;Default;si;;CLASSIC NETHERLANDS;clasico
+2;clasicos (161);93;66456;FIL DA BUUNI;Default;si;;CLASSIC NETHERLANDS;clasico
+2;clasicos (161);94;66455;TYUTAU;Default;si;;CLASSIC NETHERLANDS;clasico
+2;clasicos (161);95;66458;RAIGINAR;Default;si;;CLASSIC NETHERLANDS;clasico
+2;clasicos (161);96;66466;NULAM;Default;si;;CLASSIC NETHERLANDS;clasico
+2;clasicos (161);97;67630;WITSCHBERG;Default;si;;CLASSIC NETHERLANDS;clasico
+2;clasicos (161);98;66469;WELTAR;Default;si;;CLASSIC NETHERLANDS;clasico
+2;clasicos (161);99;100138;JORME;Default;si;;CLASSIC NETHERLANDS;clasico
+2;clasicos (161);100;66464;ORHAIMNALZ;Default;si;;CLASSIC NETHERLANDS;clasico
+2;clasicos (161);101;66460;HOFU;Default;si;;CLASSIC NETHERLANDS;clasico
+2;clasicos (161);102;67428;BEMKAP;Default;si;;CLASSIC NETHERLANDS;clasico
+2;clasicos (161);103;67914;VON HEIKEMEN;Default;si;;CLASSIC NETHERLANDS;clasico
+2;clasicos (161);104;67915;ROMAAL KULTAN;Default;si;;CLASSIC NETHERLANDS;clasico
+2;clasicos (161);105;100137;BKALUND;Default;si;;CLASSIC NETHERLANDS;clasico
+2;clasicos (161);106;67919;WALTOOR;Default;si;;CLASSIC NETHERLANDS;clasico
+2;clasicos (161);107;67916;RAUKOORES;Default;si;;CLASSIC NETHERLANDS;clasico
+2;clasicos (161);108;66470;RON DA BUUNI;Default;si;;CLASSIC NETHERLANDS;clasico
+2;clasicos (161);109;67924;GULAAS;Default;si;;CLASSIC NETHERLANDS;clasico
+2;clasicos (161);110;67923;VON BOLSEN;Default;si;;CLASSIC NETHERLANDS;clasico
+2;clasicos (161);111;67933;CWARIM;Default;si;;CLASSIC NETHERLANDS;clasico
+2;clasicos (161);112;67642;V. RUBAKKEN;Default;si;;CLASSIC NETHERLANDS;clasico
+2;clasicos (161);113;67439;HOTTEUBENIK;Default;si;;CLASSIC NETHERLANDS;clasico
+2;clasicos (161);114;68068;VAN OOIDORK;Default;si;;CLASSIC NETHERLANDS;clasico
+2;clasicos (161);115;72897;CAYZRORE;Default;si;;CLASSIC ARGENTINA;clasico
+2;clasicos (161);116;67981;RUNZAL;Default;si;;CLASSIC ARGENTINA;clasico
+2;clasicos (161);117;67270;SEMINI;Default;si;;CLASSIC ARGENTINA;clasico
+2;clasicos (161);118;67689;CHIERO;Default;si;;CLASSIC ARGENTINA;clasico
+2;clasicos (161);119;67281;ALANENDO;Default;si;;CLASSIC ARGENTINA;clasico
+2;clasicos (161);120;67691;ROGUEIRO;Default;si;;CLASSIC ARGENTINA;clasico
+2;clasicos (161);121;67271;SILJOME;Default;si;;CLASSIC ARGENTINA;clasico
+2;clasicos (161);122;67988;BUJUTAVA;Default;si;;CLASSIC ARGENTINA;clasico
+2;clasicos (161);123;67986;HERJOTE;Default;si;;CLASSIC ARGENTINA;clasico
+2;clasicos (161);124;67989;MALGANI;Default;si;;CLASSIC ARGENTINA;clasico
+2;clasicos (161);125;67277;BAQUISTATA;Default;si;;CLASSIC ARGENTINA;clasico
+2;clasicos (161);126;67288;BUROS;Default;si;;CLASSIC ARGENTINA;clasico
+2;clasicos (161);127;67991;PALTEZA;Default;si;;CLASSIC ARGENTINA;clasico
+2;clasicos (161);128;67280;VIGHATZ;Default;si;;CLASSIC ARGENTINA;clasico
+2;clasicos (161);129;67278;POTEQUINO;Default;si;;CLASSIC ARGENTINA;clasico
+2;clasicos (161);130;67984;CURALLE;Default;si;;CLASSIC ARGENTINA;clasico
+2;clasicos (161);131;67985;BARENQUA;Default;si;;CLASSIC ARGENTINA;clasico
+2;clasicos (161);132;67996;CALASSI;Default;si;;CLASSIC ARGENTINA;clasico
+2;clasicos (161);133;67285;GULY LOMER;Default;si;;CLASSIC ARGENTINA;clasico
+2;clasicos (161);134;68434;CAMIRRA;Default;si;;CLASSIC ARGENTINA;clasico
+2;clasicos (161);135;67990;BAZQUENI;Default;si;;CLASSIC ARGENTINA;clasico
+2;clasicos (161);136;67999;DIORAZ;Default;si;;CLASSIC ARGENTINA;clasico
+2;clasicos (161);137;67744;BOLIBO;Default;si;;CLASSIC ARGENTINA;clasico
+2;clasicos (161);138;67862;TARALM;Default;si;;CLASSIC BRAZIL;clasico
+2;clasicos (161);139;67959;JENIO CEMAR;Default;si;;CLASSIC BRAZIL;clasico
+2;clasicos (161);140;104003;RICALRO;Default;si;;CLASSIC BRAZIL;clasico
+2;clasicos (161);141;76705;JIRJONHO;Default;si;;CLASSIC BRAZIL;clasico
+2;clasicos (161);142;67688;LEYMAURO;Default;si;;CLASSIC BRAZIL;clasico
+2;clasicos (161);143;67537;MALO SILA;Default;si;;CLASSIC BRAZIL;clasico
+2;clasicos (161);144;67870;DORTE;Default;si;;CLASSIC BRAZIL;clasico
+2;clasicos (161);145;67876;RASAN;Default;si;;CLASSIC BRAZIL;clasico
+2;clasicos (161);146;101405;ZILCAO;Default;si;;CLASSIC BRAZIL;clasico
+2;clasicos (161);147;68775;BENAR;Default;si;;CLASSIC BRAZIL;clasico
+2;clasicos (161);148;67166;ROZERIO;Default;si;;CLASSIC BRAZIL;clasico
+2;clasicos (161);149;67958;LEMON;Default;si;;CLASSIC BRAZIL;clasico
+2;clasicos (161);150;67173;COLSEISO;Default;si;;CLASSIC BRAZIL;clasico
+2;clasicos (161);151;67172;SALMAIO;Default;si;;CLASSIC BRAZIL;clasico
+2;clasicos (161);152;67963;TOR SERINA;Default;si;;CLASSIC BRAZIL;clasico
+2;clasicos (161);153;67540;DJERAIGHO;Default;si;;CLASSIC BRAZIL;clasico
+2;clasicos (161);154;67964;FUHREN;Default;si;;CLASSIC BRAZIL;clasico
+2;clasicos (161);155;67966;ZILRE;Default;si;;CLASSIC BRAZIL;clasico
+2;clasicos (161);156;67965;SOLQUERAS;Default;si;;CLASSIC BRAZIL;clasico
+2;clasicos (161);157;67770;LIOVA;Default;si;;CLASSIC BRAZIL;clasico
+2;clasicos (161);158;67968;CAMRE;Default;si;;CLASSIC BRAZIL;clasico
+2;clasicos (161);159;68602;MIRACIR;Default;si;;CLASSIC BRAZIL;clasico
+2;clasicos (161);160;67975;PALM;Default;si;;CLASSIC BRAZIL;clasico
+3;ML ocultos HIDE (160);0;68059;BUZO;Default;si;;MASTERLEAGUE HIDE1;ML oculto
+3;ML ocultos HIDE (160);1;68208;AGUOLA;Default;si;;MASTERLEAGUE HIDE1;ML oculto
+3;ML ocultos HIDE (160);2;68290;KELEM;Default;si;;MASTERLEAGUE HIDE1;ML oculto
+3;ML ocultos HIDE (160);3;66553;BAMMAMU;Default;si;;MASTERLEAGUE HIDE1;ML oculto
+3;ML ocultos HIDE (160);4;69977;RONDO;Default;si;;MASTERLEAGUE HIDE1;ML oculto
+3;ML ocultos HIDE (160);5;69985;PARGOE;Default;si;;MASTERLEAGUE HIDE1;ML oculto
+3;ML ocultos HIDE (160);6;69990;HARMEY;Default;si;;MASTERLEAGUE HIDE1;ML oculto
+3;ML ocultos HIDE (160);7;104481;DULAINGUI;Default;si;;MASTERLEAGUE HIDE1;ML oculto
+3;ML ocultos HIDE (160);8;69998;MAJU FREITON;Default;si;;MASTERLEAGUE HIDE1;ML oculto
+3;ML ocultos HIDE (160);9;70010;ROMELS;Default;si;;MASTERLEAGUE HIDE1;ML oculto
+3;ML ocultos HIDE (160);10;71167;REYKINCE;Default;si;;MASTERLEAGUE HIDE1;ML oculto
+3;ML ocultos HIDE (160);11;71169;LANE;Default;si;;MASTERLEAGUE HIDE1;ML oculto
+3;ML ocultos HIDE (160);12;71968;SCHTORMOND;Default;si;;MASTERLEAGUE HIDE1;ML oculto
+3;ML ocultos HIDE (160);13;72001;WIRG;Default;si;;MASTERLEAGUE HIDE1;ML oculto
+3;ML ocultos HIDE (160);14;72019;JOCHIMA;Default;si;;MASTERLEAGUE HIDE1;ML oculto
+3;ML ocultos HIDE (160);15;74088;KEALMEIG;Default;si;;MASTERLEAGUE HIDE1;ML oculto
+3;ML ocultos HIDE (160);16;74459;HURANZE;Default;si;;MASTERLEAGUE HIDE1;ML oculto
+3;ML ocultos HIDE (160);17;97865;WORKOLANN;Default;si;;MASTERLEAGUE HIDE1;ML oculto
+3;ML ocultos HIDE (160);18;102305;HUBELMEIS;Default;si;;MASTERLEAGUE HIDE1;ML oculto
+3;ML ocultos HIDE (160);19;102306;TOJIKLABE;Default;si;;MASTERLEAGUE HIDE1;ML oculto
+3;ML ocultos HIDE (160);20;103907;TAGARD;Default;si;;MASTERLEAGUE HIDE1;ML oculto
+3;ML ocultos HIDE (160);21;103908;MEIAR;Default;si;;MASTERLEAGUE HIDE1;ML oculto
+3;ML ocultos HIDE (160);22;71172;ALOAR;Default;si;;MASTERLEAGUE HIDE1;ML oculto
+3;ML ocultos HIDE (160);23;97899;HECTOR;Default;si;;MASTERLEAGUE HIDE1;ML oculto
+3;ML ocultos HIDE (160);24;98721;NOLAND;Default;si;;MASTERLEAGUE HIDE1;ML oculto
+3;ML ocultos HIDE (160);25;67279;SOIM;Default;si;;MASTERLEAGUE HIDE1;ML oculto
+3;ML ocultos HIDE (160);26;101416;EL SORKU;Default;si;;MASTERLEAGUE HIDE1;ML oculto
+3;ML ocultos HIDE (160);27;67174;ZE ROMENTO;Default;si;;MASTERLEAGUE HIDE1;ML oculto
+3;ML ocultos HIDE (160);28;67582;MARKERIYO;Default;si;;MASTERLEAGUE HIDE1;ML oculto
+3;ML ocultos HIDE (160);29;71865;SANT;Default;si;;MASTERLEAGUE HIDE1;ML oculto
+3;ML ocultos HIDE (160);30;71872;BOGLON;Default;si;;MASTERLEAGUE HIDE1;ML oculto
+3;ML ocultos HIDE (160);31;95928;GUTIMACCI;Default;si;;MASTERLEAGUE HIDE1;ML oculto
+3;ML ocultos HIDE (160);32;67749;DEAN;Default;si;;MASTERLEAGUE HIDE2;ML oculto
+3;ML ocultos HIDE (160);33;104048;HETANOQUI;Default;si;;MASTERLEAGUE HIDE2;ML oculto
+3;ML ocultos HIDE (160);34;98720;RAFNAL;Default;si;;MASTERLEAGUE HIDE2;ML oculto
+3;ML ocultos HIDE (160);35;101090;BCARU;Default;si;;MASTERLEAGUE HIDE2;ML oculto
+3;ML ocultos HIDE (160);36;70642;FAMLAN;Default;si;;MASTERLEAGUE HIDE2;ML oculto
+3;ML ocultos HIDE (160);37;67656;VON BOKKUR;Default;si;;MASTERLEAGUE HIDE2;ML oculto
+3;ML ocultos HIDE (160);38;71627;EZOJAZOL;Default;si;;MASTERLEAGUE HIDE2;ML oculto
+3;ML ocultos HIDE (160);39;71730;BOULEZOZE;Default;si;;MASTERLEAGUE HIDE2;ML oculto
+3;ML ocultos HIDE (160);40;69862;ZACCRITO;Default;si;;MASTERLEAGUE HIDE2;ML oculto
+3;ML ocultos HIDE (160);41;69997;KISLANIC;Default;si;;MASTERLEAGUE HIDE2;ML oculto
+3;ML ocultos HIDE (160);42;71096;SLATEL;Default;si;;MASTERLEAGUE HIDE2;ML oculto
+3;ML ocultos HIDE (160);43;74050;AGURASSEL;Default;si;;MASTERLEAGUE HIDE2;ML oculto
+3;ML ocultos HIDE (160);44;97875;NULSHERAN;Default;si;;MASTERLEAGUE HIDE2;ML oculto
+3;ML ocultos HIDE (160);45;99970;DAL DENGHI;Default;si;;MASTERLEAGUE HIDE2;ML oculto
+3;ML ocultos HIDE (160);46;103909;KOTTJIB;Default;si;;MASTERLEAGUE HIDE2;ML oculto
+3;ML ocultos HIDE (160);47;65588;OGURA;Default;si;;MASTERLEAGUE HIDE2;ML oculto
+3;ML ocultos HIDE (160);48;65784;INAHARA;Default;si;;MASTERLEAGUE HIDE2;ML oculto
+3;ML ocultos HIDE (160);49;67290;NIRASAKI;Default;si;;MASTERLEAGUE HIDE2;ML oculto
+3;ML ocultos HIDE (160);50;65627;M D HO;Default;si;;MASTERLEAGUE HIDE2;ML oculto
+3;ML ocultos HIDE (160);51;67340;DAHOO;Default;si;;MASTERLEAGUE HIDE2;ML oculto
+3;ML ocultos HIDE (160);52;67011;OTOKA;Default;si;;MASTERLEAGUE HIDE2;ML oculto
+3;ML ocultos HIDE (160);53;67035;ELKAMA;Default;si;;MASTERLEAGUE HIDE2;ML oculto
+3;ML ocultos HIDE (160);54;73698;RONA KIRA;Default;si;;MASTERLEAGUE HIDE2;ML oculto
+3;ML ocultos HIDE (160);55;67576;WIEGO;Default;si;;MASTERLEAGUE HIDE2;ML oculto
+3;ML ocultos HIDE (160);56;66389;ISLERO;Default;si;;MASTERLEAGUE HIDE2;ML oculto
+3;ML ocultos HIDE (160);57;66393;GULANGIALA;Default;si;;MASTERLEAGUE HIDE2;ML oculto
+3;ML ocultos HIDE (160);58;66395;MEYELENA;Default;si;;MASTERLEAGUE HIDE2;ML oculto
+3;ML ocultos HIDE (160);59;67507;ROOTZ ELIQUELO;Default;si;;MASTERLEAGUE HIDE2;ML oculto
+3;ML ocultos HIDE (160);60;74761;PURUZA;Default;si;;MASTERLEAGUE HIDE2;ML oculto
+3;ML ocultos HIDE (160);61;96780;BUSSARANA;Default;si;;MASTERLEAGUE HIDE2;ML oculto
+3;ML ocultos HIDE (160);62;66368;CORSO;Default;si;;MASTERLEAGUE HIDE2;ML oculto
+3;ML ocultos HIDE (160);63;66373;LOO CORNA;Default;si;;MASTERLEAGUE HIDE2;ML oculto
+3;ML ocultos HIDE (160);64;67869;PARL SALSA;Default;si;;MASTERLEAGUE HIDE3;ML oculto
+3;ML ocultos HIDE (160);65;68741;ELCHERINO;Default;si;;MASTERLEAGUE HIDE3;ML oculto
+3;ML ocultos HIDE (160);66;65766;STJANORIC;Default;si;;MASTERLEAGUE HIDE3;ML oculto
+3;ML ocultos HIDE (160);67;66784;MINILOVIC;Default;si;;MASTERLEAGUE HIDE3;ML oculto
+3;ML ocultos HIDE (160);68;66793;MIRAKENIC;Default;si;;MASTERLEAGUE HIDE3;ML oculto
+3;ML ocultos HIDE (160);69;67872;SARTERIC;Default;si;;MASTERLEAGUE HIDE3;ML oculto
+3;ML ocultos HIDE (160);70;66770;SHURAK;Default;si;;MASTERLEAGUE HIDE3;ML oculto
+3;ML ocultos HIDE (160);71;66771;BORAMIKKI;Default;si;;MASTERLEAGUE HIDE3;ML oculto
+3;ML ocultos HIDE (160);72;67695;BOHREN;Default;si;;MASTERLEAGUE HIDE3;ML oculto
+3;ML ocultos HIDE (160);73;66921;KAYUKIN;Default;si;;MASTERLEAGUE HIDE3;ML oculto
+3;ML ocultos HIDE (160);74;66923;MOWKERAI;Default;si;;MASTERLEAGUE HIDE3;ML oculto
+3;ML ocultos HIDE (160);75;68742;YALEM;Default;si;;MASTERLEAGUE HIDE3;ML oculto
+3;ML ocultos HIDE (160);76;66564;SHIRAWTEL;Default;si;;MASTERLEAGUE HIDE3;ML oculto
+3;ML ocultos HIDE (160);77;72655;LANDROAM;Default;si;;MASTERLEAGUE HIDE3;ML oculto
+3;ML ocultos HIDE (160);78;67878;MIL LANDELEF;Default;si;;MASTERLEAGUE HIDE3;ML oculto
+3;ML ocultos HIDE (160);79;68376;DURLMINTS;Default;si;;MASTERLEAGUE HIDE3;ML oculto
+3;ML ocultos HIDE (160);80;68377;DELY RUN;Default;si;;MASTERLEAGUE HIDE3;ML oculto
+3;ML ocultos HIDE (160);81;68379;IWAM RUSSEL;Default;si;;MASTERLEAGUE HIDE3;ML oculto
+3;ML ocultos HIDE (160);82;68310;BENUKI;Default;si;;MASTERLEAGUE HIDE3;ML oculto
+3;ML ocultos HIDE (160);83;66261;LAW KIT;Default;si;;MASTERLEAGUE HIDE3;ML oculto
+3;ML ocultos HIDE (160);84;66550;SIOM;Default;si;;MASTERLEAGUE HIDE3;ML oculto
+3;ML ocultos HIDE (160);85;67767;EFERVOLTZ;Default;si;;MASTERLEAGUE HIDE3;ML oculto
+3;ML ocultos HIDE (160);86;67864;PJIROMEL;Default;si;;MASTERLEAGUE HIDE3;ML oculto
+3;ML ocultos HIDE (160);87;67877;SCIRENI;Default;si;;MASTERLEAGUE HIDE3;ML oculto
+3;ML ocultos HIDE (160);88;67885;SKORIMILOV;Default;si;;MASTERLEAGUE HIDE3;ML oculto
+3;ML ocultos HIDE (160);89;66527;POPOCHSKI;Default;si;;MASTERLEAGUE HIDE3;ML oculto
+3;ML ocultos HIDE (160);90;67873;HANUE;Default;si;;MASTERLEAGUE HIDE3;ML oculto
+3;ML ocultos HIDE (160);91;67882;SIMANE;Default;si;;MASTERLEAGUE HIDE3;ML oculto
+3;ML ocultos HIDE (160);92;68740;PURSEL;Default;si;;MASTERLEAGUE HIDE3;ML oculto
+3;ML ocultos HIDE (160);93;66595;SOLASAL;Default;si;;MASTERLEAGUE HIDE3;ML oculto
+3;ML ocultos HIDE (160);94;67091;CALMEN;Default;si;;MASTERLEAGUE HIDE3;ML oculto
+3;ML ocultos HIDE (160);95;68743;HUNO SAMETZ;Default;si;;MASTERLEAGUE HIDE3;ML oculto
+3;ML ocultos HIDE (160);96;68449;WANTOSE;Default;si;;MASTERLEAGUE HIDE4;ML oculto
+3;ML ocultos HIDE (160);97;67211;SALSALO;Default;si;;MASTERLEAGUE HIDE4;ML oculto
+3;ML ocultos HIDE (160);98;67223;CHIMRAL;Default;si;;MASTERLEAGUE HIDE4;ML oculto
+3;ML ocultos HIDE (160);99;68744;FROEQUERTOLI;Default;si;;MASTERLEAGUE HIDE4;ML oculto
+3;ML ocultos HIDE (160);100;67875;VERDONAN;Default;si;;MASTERLEAGUE HIDE4;ML oculto
+3;ML ocultos HIDE (160);101;72636;HIGORE;Default;si;;MASTERLEAGUE HIDE4;ML oculto
+3;ML ocultos HIDE (160);102;67135;O. COLDONA;Default;si;;MASTERLEAGUE HIDE4;ML oculto
+3;ML ocultos HIDE (160);103;65780;MIYASHITA;Default;si;;MASTERLEAGUE HIDE4;ML oculto
+3;ML ocultos HIDE (160);104;67297;D S LI;Default;si;;MASTERLEAGUE HIDE4;ML oculto
+3;ML ocultos HIDE (160);105;67306;J R AN;Default;si;;MASTERLEAGUE HIDE4;ML oculto
+3;ML ocultos HIDE (160);106;65719;ALBERT;Default;si;;MASTERLEAGUE HIDE4;ML oculto
+3;ML ocultos HIDE (160);107;67763;KUBON;Default;si;;MASTERLEAGUE HIDE4;ML oculto
+3;ML ocultos HIDE (160);108;98059;ELAND;Default;si;;MASTERLEAGUE HIDE4;ML oculto
+3;ML ocultos HIDE (160);109;67032;OTENSE;Default;si;;MASTERLEAGUE HIDE4;ML oculto
+3;ML ocultos HIDE (160);110;66328;SAFACE;Default;si;;MASTERLEAGUE HIDE4;ML oculto
+3;ML ocultos HIDE (160);111;66364;FURIPASO;Default;si;;MASTERLEAGUE HIDE4;ML oculto
+3;ML ocultos HIDE (160);112;67454;FILLER;Default;si;base 1918 FOWLER;MASTERLEAGUE HIDE4;ML oculto
+3;ML ocultos HIDE (160);113;75122;MARINAMASSO;Default;si;;MASTERLEAGUE HIDE4;ML oculto
+3;ML ocultos HIDE (160);114;66354;ANDY SCOLME;Default;si;;MASTERLEAGUE HIDE4;ML oculto
+3;ML ocultos HIDE (160);115;67189;PIDENA;Default;si;base 1653 PIZARRO;MASTERLEAGUE HIDE4;ML oculto
+3;ML ocultos HIDE (160);116;66502;FROLA;Default;si;;MASTERLEAGUE HIDE4;ML oculto
+3;ML ocultos HIDE (160);117;67731;CHINEZAL;Default;si;;MASTERLEAGUE HIDE4;ML oculto
+3;ML ocultos HIDE (160);118;72211;TARNINO;Default;si;;MASTERLEAGUE HIDE4;ML oculto
+3;ML ocultos HIDE (160);119;74158;CRUNARI;Default;si;;MASTERLEAGUE HIDE4;ML oculto
+3;ML ocultos HIDE (160);120;102804;PARANCHI;Default;si;base 37268 PALOSCHI;MASTERLEAGUE HIDE4;ML oculto
+3;ML ocultos HIDE (160);121;72207;LONCIO;Default;si;;MASTERLEAGUE HIDE4;ML oculto
+3;ML ocultos HIDE (160);122;66425;MIMOUT;Default;si;;MASTERLEAGUE HIDE4;ML oculto
+3;ML ocultos HIDE (160);123;66441;EICE MTONGHA;Default;si;;MASTERLEAGUE HIDE4;ML oculto
+3;ML ocultos HIDE (160);124;66881;HALAH SUMUL;Default;si;;MASTERLEAGUE HIDE4;ML oculto
+3;ML ocultos HIDE (160);125;66900;REGALIS;Default;si;;MASTERLEAGUE HIDE4;ML oculto
+3;ML ocultos HIDE (160);126;66427;ROMECE;Default;si;;MASTERLEAGUE HIDE4;ML oculto
+3;ML ocultos HIDE (160);127;104483;DZATZKIV;Default;si;;MASTERLEAGUE HIDE4;ML oculto
+3;ML ocultos HIDE (160);128;71542;KOCAMOGA;Default;si;;MASTERLEAGUE HIDE5;ML oculto
+3;ML ocultos HIDE (160);129;66459;DARIT;Default;si;;MASTERLEAGUE HIDE5;ML oculto
+3;ML ocultos HIDE (160);130;66462;CREIBAAD;Default;si;;MASTERLEAGUE HIDE5;ML oculto
+3;ML ocultos HIDE (160);131;68687;EDIMARSUN;Default;si;base 3151 EDMILSON;MASTERLEAGUE HIDE5;ML oculto
+3;ML ocultos HIDE (160);132;68766;ENERZONE;Default;si;base 3230 EWERTHON;MASTERLEAGUE HIDE5;ML oculto
+3;ML ocultos HIDE (160);133;67512;ILCAZA;Default;si;;MASTERLEAGUE HIDE5;ML oculto
+3;ML ocultos HIDE (160);134;67521;CALZAIR;Default;si;;MASTERLEAGUE HIDE5;ML oculto
+3;ML ocultos HIDE (160);135;67254;REORA;Default;si;;MASTERLEAGUE HIDE5;ML oculto
+3;ML ocultos HIDE (160);136;100436;RARA SORAN;Default;si;base 34900 RAFAEL SÓBIS;MASTERLEAGUE HIDE5;ML oculto
+3;ML ocultos HIDE (160);137;67019;ATAHOA;Default;si;;MASTERLEAGUE HIDE5;ML oculto
+3;ML ocultos HIDE (160);138;67100;BRANT;Default;si;;MASTERLEAGUE HIDE5;ML oculto
+3;ML ocultos HIDE (160);139;67102;BORETTI;Default;si;;MASTERLEAGUE HIDE5;ML oculto
+3;ML ocultos HIDE (160);140;67088;MARCROAD;Default;si;;MASTERLEAGUE HIDE5;ML oculto
+3;ML ocultos HIDE (160);141;67269;AMONI;Default;si;;MASTERLEAGUE HIDE5;ML oculto
+3;ML ocultos HIDE (160);142;67274;VUETON;Default;si;;MASTERLEAGUE HIDE5;ML oculto
+3;ML ocultos HIDE (160);143;67276;COUL LOMER;Default;si;;MASTERLEAGUE HIDE5;ML oculto
+3;ML ocultos HIDE (160);144;100435;DANI CALMONA;Default;si;base 34899 DANIEL CARVALHO;MASTERLEAGUE HIDE5;ML oculto
+3;ML ocultos HIDE (160);145;67516;SOMANI;Default;si;;MASTERLEAGUE HIDE5;ML oculto
+3;ML ocultos HIDE (160);146;67164;REVANT;Default;si;base 1628 RIVALDO;MASTERLEAGUE HIDE5;ML oculto
+3;ML ocultos HIDE (160);147;101419;MAZMOLENO;Default;si;;MASTERLEAGUE HIDE5;ML oculto
+3;ML ocultos HIDE (160);148;67161;CASHOO;Default;si;;MASTERLEAGUE HIDE5;ML oculto
+3;ML ocultos HIDE (160);149;67178;ROJEIO;Default;si;;MASTERLEAGUE HIDE5;ML oculto
+3;ML ocultos HIDE (160);150;67673;ROMEYDA;Default;si;;MASTERLEAGUE HIDE5;ML oculto
+3;ML ocultos HIDE (160);151;67742;ALONCAO;Default;si;;MASTERLEAGUE HIDE5;ML oculto
+3;ML ocultos HIDE (160);152;67518;VASIO;Default;si;;MASTERLEAGUE HIDE5;ML oculto
+3;ML ocultos HIDE (160);153;70114;WAQUIRSON;Default;si;;MASTERLEAGUE HIDE5;ML oculto
+3;ML ocultos HIDE (160);154;66403;HEMNARA;Default;si;base 867 IVÁN HELGUERA;MASTERLEAGUE HIDE5;ML oculto
+3;ML ocultos HIDE (160);155;71913;BARMINHO;Default;si;;MASTERLEAGUE HIDE5;ML oculto
+3;ML ocultos HIDE (160);156;74570;BALTHAN LOW;Default;si;;MASTERLEAGUE HIDE5;ML oculto
+3;ML ocultos HIDE (160);157;68458;DELACREZ;Default;si;;MASTERLEAGUE HIDE5;ML oculto
+3;ML ocultos HIDE (160);158;70672;DERCO;Default;si;;MASTERLEAGUE HIDE5;ML oculto
+3;ML ocultos HIDE (160);159;98267;BIZQUA;Default;si;;MASTERLEAGUE HIDE5;ML oculto
+4;sin equipo, ficticios 50000-51484 (140);0;50000;ANDREWS;Default;no;;SIN EQUIPO;sin equipo
+4;sin equipo, ficticios 50000-51484 (140);1;50001;BAKER;Default;no;;SIN EQUIPO;sin equipo
+4;sin equipo, ficticios 50000-51484 (140);2;50002;CARTER;Default;no;;SIN EQUIPO;sin equipo
+4;sin equipo, ficticios 50000-51484 (140);3;50004;GIBSON;Default;no;;SIN EQUIPO;sin equipo
+4;sin equipo, ficticios 50000-51484 (140);4;50006;JACKSON;Default;no;;SIN EQUIPO;sin equipo
+4;sin equipo, ficticios 50000-51484 (140);5;50007;MITCHELL;Default;no;;SIN EQUIPO;sin equipo
+4;sin equipo, ficticios 50000-51484 (140);6;50009;MURRAY;Default;no;;SIN EQUIPO;sin equipo
+4;sin equipo, ficticios 50000-51484 (140);7;50010;NEWMAN;Default;no;;SIN EQUIPO;sin equipo
+4;sin equipo, ficticios 50000-51484 (140);8;50012;ROWLAND;Default;no;;SIN EQUIPO;sin equipo
+4;sin equipo, ficticios 50000-51484 (140);9;50013;SHAW;Default;no;;SIN EQUIPO;sin equipo
+4;sin equipo, ficticios 50000-51484 (140);10;50014;SIMPSON;Default;no;;SIN EQUIPO;sin equipo
+4;sin equipo, ficticios 50000-51484 (140);11;50016;WALTON;Default;no;;SIN EQUIPO;sin equipo
+4;sin equipo, ficticios 50000-51484 (140);12;50018;WILKINS;Default;no;;SIN EQUIPO;sin equipo
+4;sin equipo, ficticios 50000-51484 (140);13;50019;WOOD;Default;no;;SIN EQUIPO;sin equipo
+4;sin equipo, ficticios 50000-51484 (140);14;50020;ADAM;Default;no;;SIN EQUIPO;sin equipo
+4;sin equipo, ficticios 50000-51484 (140);15;50021;ANDRE;Default;no;;SIN EQUIPO;sin equipo
+4;sin equipo, ficticios 50000-51484 (140);16;50024;BOUQUET;Default;no;;SIN EQUIPO;sin equipo
+4;sin equipo, ficticios 50000-51484 (140);17;50025;CLEMENT;Default;no;;SIN EQUIPO;sin equipo
+4;sin equipo, ficticios 50000-51484 (140);18;50026;DUPONT;Default;no;;SIN EQUIPO;sin equipo
+4;sin equipo, ficticios 50000-51484 (140);19;50028;FERNANDEZ;Default;no;;SIN EQUIPO;sin equipo
+4;sin equipo, ficticios 50000-51484 (140);20;50030;JEAN;Default;no;;SIN EQUIPO;sin equipo
+4;sin equipo, ficticios 50000-51484 (140);21;50031;LECLERC;Default;no;;SIN EQUIPO;sin equipo
+4;sin equipo, ficticios 50000-51484 (140);22;50032;MARCHAND;Default;no;;SIN EQUIPO;sin equipo
+4;sin equipo, ficticios 50000-51484 (140);23;50033;MARTEL;Default;no;;SIN EQUIPO;sin equipo
+4;sin equipo, ficticios 50000-51484 (140);24;50034;PERRIN;Default;no;;SIN EQUIPO;sin equipo
+4;sin equipo, ficticios 50000-51484 (140);25;50036;RENARD;Default;no;;SIN EQUIPO;sin equipo
+4;sin equipo, ficticios 50000-51484 (140);26;50037;RIOU;Default;no;;SIN EQUIPO;sin equipo
+4;sin equipo, ficticios 50000-51484 (140);27;50039;TRAORE;Default;no;;SIN EQUIPO;sin equipo
+4;sin equipo, ficticios 50000-51484 (140);28;50040;BARTH;Default;no;;SIN EQUIPO;sin equipo
+4;sin equipo, ficticios 50000-51484 (140);29;50043;BERGER;Default;no;;SIN EQUIPO;sin equipo
+4;sin equipo, ficticios 50000-51484 (140);30;50044;DIETRICH;Default;no;;SIN EQUIPO;sin equipo
+4;sin equipo, ficticios 50000-51484 (140);31;50045;ECKSTEIN;Default;no;;SIN EQUIPO;sin equipo
+4;sin equipo, ficticios 50000-51484 (140);32;50046;FISCHER;Default;no;;SIN EQUIPO;sin equipo
+4;sin equipo, ficticios 50000-51484 (140);33;50048;HOFFMANN;Default;no;;SIN EQUIPO;sin equipo
+4;sin equipo, ficticios 50000-51484 (140);34;50049;HOLZER;Default;no;;SIN EQUIPO;sin equipo
+4;sin equipo, ficticios 50000-51484 (140);35;50050;KAISER;Default;no;;SIN EQUIPO;sin equipo
+4;sin equipo, ficticios 50000-51484 (140);36;50051;KREMER;Default;no;;SIN EQUIPO;sin equipo
+4;sin equipo, ficticios 50000-51484 (140);37;50052;LINDNER;Default;no;;SIN EQUIPO;sin equipo
+4;sin equipo, ficticios 50000-51484 (140);38;50053;LORENZ;Default;no;;SIN EQUIPO;sin equipo
+4;sin equipo, ficticios 50000-51484 (140);39;50059;WOLF;Default;no;;SIN EQUIPO;sin equipo
+4;sin equipo, ficticios 50000-51484 (140);40;50063;BIANCHI;Default;no;;SIN EQUIPO;sin equipo
+4;sin equipo, ficticios 50000-51484 (140);41;50080;ARTS;Default;no;;SIN EQUIPO;sin equipo
+4;sin equipo, ficticios 50000-51484 (140);42;50081;BOS;Default;no;;SIN EQUIPO;sin equipo
+4;sin equipo, ficticios 50000-51484 (140);43;50082;DOESBURG;Default;no;;SIN EQUIPO;sin equipo
+4;sin equipo, ficticios 50000-51484 (140);44;50085;HOEKSTRA;Default;no;;SIN EQUIPO;sin equipo
+4;sin equipo, ficticios 50000-51484 (140);45;50087;KOEMAN;Default;no;;SIN EQUIPO;sin equipo
+4;sin equipo, ficticios 50000-51484 (140);46;50089;POSTMA;Default;no;;SIN EQUIPO;sin equipo
+4;sin equipo, ficticios 50000-51484 (140);47;50094;VAN DER MEER;Default;no;;SIN EQUIPO;sin equipo
+4;sin equipo, ficticios 50000-51484 (140);48;50098;CHAPI;Default;no;;SIN EQUIPO;sin equipo
+4;sin equipo, ficticios 50000-51484 (140);49;50102;HERRERO;Default;no;;SIN EQUIPO;sin equipo
+4;sin equipo, ficticios 50000-51484 (140);50;50104;MENENDEZ;Default;no;;SIN EQUIPO;sin equipo
+4;sin equipo, ficticios 50000-51484 (140);51;50105;MERINO;Default;no;;SIN EQUIPO;sin equipo
+4;sin equipo, ficticios 50000-51484 (140);52;50106;NAVARRO;Default;no;;SIN EQUIPO;sin equipo
+4;sin equipo, ficticios 50000-51484 (140);53;50110;PRIETO;Default;no;;SIN EQUIPO;sin equipo
+4;sin equipo, ficticios 50000-51484 (140);54;50111;RUBIO;Default;no;;SIN EQUIPO;sin equipo
+4;sin equipo, ficticios 50000-51484 (140);55;50112;SANZ;Default;no;;SIN EQUIPO;sin equipo
+4;sin equipo, ficticios 50000-51484 (140);56;50113;SERRANO;Default;no;;SIN EQUIPO;sin equipo
+4;sin equipo, ficticios 50000-51484 (140);57;50114;SOLER;Default;no;;SIN EQUIPO;sin equipo
+4;sin equipo, ficticios 50000-51484 (140);58;50115;WEBER;Default;no;;SIN EQUIPO;sin equipo
+4;sin equipo, ficticios 50000-51484 (140);59;50116;CUYPERS;Default;no;;SIN EQUIPO;sin equipo
+4;sin equipo, ficticios 50000-51484 (140);60;50118;MERTENS;Default;no;;SIN EQUIPO;sin equipo
+4;sin equipo, ficticios 50000-51484 (140);61;50122;BOSNJAK;Default;no;;SIN EQUIPO;sin equipo
+4;sin equipo, ficticios 50000-51484 (140);62;50124;SIEGL;Default;no;;SIN EQUIPO;sin equipo
+4;sin equipo, ficticios 50000-51484 (140);63;50126;JACOBSEN;Default;no;;SIN EQUIPO;sin equipo
+4;sin equipo, ficticios 50000-51484 (140);64;50127;AALTONEN;Default;no;;SIN EQUIPO;sin equipo
+4;sin equipo, ficticios 50000-51484 (140);65;50128;DELIOS;Default;no;;SIN EQUIPO;sin equipo
+4;sin equipo, ficticios 50000-51484 (140);66;50129;IOANNIDIS;Default;no;;SIN EQUIPO;sin equipo
+4;sin equipo, ficticios 50000-51484 (140);67;50132;CONWEY;Default;no;;SIN EQUIPO;sin equipo
+4;sin equipo, ficticios 50000-51484 (140);68;50134;O'SULLIVAN;Default;no;;SIN EQUIPO;sin equipo
+4;sin equipo, ficticios 50000-51484 (140);69;50135;CLARKE;Default;no;;SIN EQUIPO;sin equipo
+4;sin equipo, ficticios 50000-51484 (140);70;50138;ANDRE;Default;no;;SIN EQUIPO;sin equipo
+4;sin equipo, ficticios 50000-51484 (140);71;50141;BUGA;Default;no;;SIN EQUIPO;sin equipo
+4;sin equipo, ficticios 50000-51484 (140);72;50144;ZAKHAROV;Default;no;;SIN EQUIPO;sin equipo
+4;sin equipo, ficticios 50000-51484 (140);73;50145;GRAHAM;Default;no;;SIN EQUIPO;sin equipo
+4;sin equipo, ficticios 50000-51484 (140);74;50148;FRANOVIC;Default;no;;SIN EQUIPO;sin equipo
+4;sin equipo, ficticios 50000-51484 (140);75;50149;JOVANCEVIC;Default;no;;SIN EQUIPO;sin equipo
+4;sin equipo, ficticios 50000-51484 (140);76;50155;CEM;Default;no;;SIN EQUIPO;sin equipo
+4;sin equipo, ficticios 50000-51484 (140);77;50156;ENGIN;Default;no;;SIN EQUIPO;sin equipo
+4;sin equipo, ficticios 50000-51484 (140);78;50159;STOYANOV;Default;no;;SIN EQUIPO;sin equipo
+4;sin equipo, ficticios 50000-51484 (140);79;50160;GRIFFITHS;Default;no;;SIN EQUIPO;sin equipo
+4;sin equipo, ficticios 50000-51484 (140);80;50161;KOMOL;Default;no;;SIN EQUIPO;sin equipo
+4;sin equipo, ficticios 50000-51484 (140);81;50162;ABDEL SALAM;Default;no;;SIN EQUIPO;sin equipo
+4;sin equipo, ficticios 50000-51484 (140);82;50164;SHITTU;Default;no;;SIN EQUIPO;sin equipo
+4;sin equipo, ficticios 50000-51484 (140);83;50166;KHUMALO;Default;no;;SIN EQUIPO;sin equipo
+4;sin equipo, ficticios 50000-51484 (140);84;50167;MOKRANI;Default;no;;SIN EQUIPO;sin equipo
+4;sin equipo, ficticios 50000-51484 (140);85;50169;SAMUELS;Default;no;;SIN EQUIPO;sin equipo
+4;sin equipo, ficticios 50000-51484 (140);86;50171;BUCHANAN;Default;no;;SIN EQUIPO;sin equipo
+4;sin equipo, ficticios 50000-51484 (140);87;50172;ACOSTA;Default;no;;SIN EQUIPO;sin equipo
+4;sin equipo, ficticios 50000-51484 (140);88;50173;BUSTOS;Default;no;;SIN EQUIPO;sin equipo
+4;sin equipo, ficticios 50000-51484 (140);89;50174;CABRERA;Default;no;;SIN EQUIPO;sin equipo
+4;sin equipo, ficticios 50000-51484 (140);90;50175;JUAREZ;Default;no;;SIN EQUIPO;sin equipo
+4;sin equipo, ficticios 50000-51484 (140);91;50177;RIVERO;Default;no;;SIN EQUIPO;sin equipo
+4;sin equipo, ficticios 50000-51484 (140);92;50181;BORGES;Default;no;;SIN EQUIPO;sin equipo
+4;sin equipo, ficticios 50000-51484 (140);93;50183;GUIMARAES;Default;no;;SIN EQUIPO;sin equipo
+4;sin equipo, ficticios 50000-51484 (140);94;50184;MACHADO;Default;no;;SIN EQUIPO;sin equipo
+4;sin equipo, ficticios 50000-51484 (140);95;50185;NASCIMENTO;Default;no;;SIN EQUIPO;sin equipo
+4;sin equipo, ficticios 50000-51484 (140);96;50187;SOARES;Default;no;;SIN EQUIPO;sin equipo
+4;sin equipo, ficticios 50000-51484 (140);97;50189;ROLONG;Default;no;;SIN EQUIPO;sin equipo
+4;sin equipo, ficticios 50000-51484 (140);98;50191;PRANDINI;Default;no;;SIN EQUIPO;sin equipo
+4;sin equipo, ficticios 50000-51484 (140);99;50192;WANG MINGWEI;Default;no;;SIN EQUIPO;sin equipo
+4;sin equipo, ficticios 50000-51484 (140);100;50193;NOUSHEVAR;Default;no;;SIN EQUIPO;sin equipo
+4;sin equipo, ficticios 50000-51484 (140);101;50195;YAMADA;Default;no;;SIN EQUIPO;sin equipo
+4;sin equipo, ficticios 50000-51484 (140);102;50196;KIM CYUN HI;Default;no;;SIN EQUIPO;sin equipo
+4;sin equipo, ficticios 50000-51484 (140);103;50198;BOFFA;Default;no;;SIN EQUIPO;sin equipo
+4;sin equipo, ficticios 50000-51484 (140);104;50215;BRADLEY;Default;no;;SIN EQUIPO;sin equipo
+4;sin equipo, ficticios 50000-51484 (140);105;50285;OLIVER;Default;no;;SIN EQUIPO;sin equipo
+4;sin equipo, ficticios 50000-51484 (140);106;50311;SPENCER;Default;no;;SIN EQUIPO;sin equipo
+4;sin equipo, ficticios 50000-51484 (140);107;50340;BENON;Default;no;;SIN EQUIPO;sin equipo
+4;sin equipo, ficticios 50000-51484 (140);108;50421;MOULIN;Default;no;;SIN EQUIPO;sin equipo
+4;sin equipo, ficticios 50000-51484 (140);109;50457;WIART;Default;no;;SIN EQUIPO;sin equipo
+4;sin equipo, ficticios 50000-51484 (140);110;50493;GUNTHER;Default;no;;SIN EQUIPO;sin equipo
+4;sin equipo, ficticios 50000-51484 (140);111;50503;HUBER;Default;no;;SIN EQUIPO;sin equipo
+4;sin equipo, ficticios 50000-51484 (140);112;50512;KRUGER;Default;no;;SIN EQUIPO;sin equipo
+4;sin equipo, ficticios 50000-51484 (140);113;50645;GAMBINO;Default;no;;SIN EQUIPO;sin equipo
+4;sin equipo, ficticios 50000-51484 (140);114;50772;NIJKAMP;Default;no;;SIN EQUIPO;sin equipo
+4;sin equipo, ficticios 50000-51484 (140);115;50801;VAN DIJK;Default;no;;SIN EQUIPO;sin equipo
+4;sin equipo, ficticios 50000-51484 (140);116;50850;ESPINOSA;Default;no;;SIN EQUIPO;sin equipo
+4;sin equipo, ficticios 50000-51484 (140);117;50907;RAMON;Default;no;;SIN EQUIPO;sin equipo
+4;sin equipo, ficticios 50000-51484 (140);118;50947;FEURER;Default;no;;SIN EQUIPO;sin equipo
+4;sin equipo, ficticios 50000-51484 (140);119;50999;MATIC;Default;no;;SIN EQUIPO;sin equipo
+4;sin equipo, ficticios 50000-51484 (140);120;51007;GOTTWALD;Default;no;;SIN EQUIPO;sin equipo
+4;sin equipo, ficticios 50000-51484 (140);121;51017;FREDERIKSEN;Default;no;;SIN EQUIPO;sin equipo
+4;sin equipo, ficticios 50000-51484 (140);122;51108;HUGO;Default;no;;SIN EQUIPO;sin equipo
+4;sin equipo, ficticios 50000-51484 (140);123;51151;YEGOROV;Default;no;;SIN EQUIPO;sin equipo
+4;sin equipo, ficticios 50000-51484 (140);124;51210;FREDRIKSSON;Default;no;;SIN EQUIPO;sin equipo
+4;sin equipo, ficticios 50000-51484 (140);125;51251;SHUBIN;Default;no;;SIN EQUIPO;sin equipo
+4;sin equipo, ficticios 50000-51484 (140);126;51358;ORELLANO;Default;no;;SIN EQUIPO;sin equipo
+4;sin equipo, ficticios 50000-51484 (140);127;51422;SOLIMAR;Default;no;;SIN EQUIPO;sin equipo
+4;sin equipo, ficticios 50000-51484 (140);128;51464;KOBAYASHI;Default;no;;SIN EQUIPO;sin equipo
+4;sin equipo, ficticios 50000-51484 (140);129;51465;MATSUMOTO;Default;no;;SIN EQUIPO;sin equipo
+4;sin equipo, ficticios 50000-51484 (140);130;51467;SASAKI;Default;no;;SIN EQUIPO;sin equipo
+4;sin equipo, ficticios 50000-51484 (140);131;51470;TAKAHASHI;Default;no;;SIN EQUIPO;sin equipo
+4;sin equipo, ficticios 50000-51484 (140);132;51476;KIM U DON;Default;no;;SIN EQUIPO;sin equipo
+4;sin equipo, ficticios 50000-51484 (140);133;51478;KIM MYON U;Default;no;;SIN EQUIPO;sin equipo
+4;sin equipo, ficticios 50000-51484 (140);134;51479;I GYON FUN;Default;no;;SIN EQUIPO;sin equipo
+4;sin equipo, ficticios 50000-51484 (140);135;51480;I CHOL YON;Default;no;;SIN EQUIPO;sin equipo
+4;sin equipo, ficticios 50000-51484 (140);136;51481;PARK JYUN HI;Default;no;;SIN EQUIPO;sin equipo
+4;sin equipo, ficticios 50000-51484 (140);137;51482;CHE HYON HON;Default;no;;SIN EQUIPO;sin equipo
+4;sin equipo, ficticios 50000-51484 (140);138;51483;HONG YON NAM;Default;no;;SIN EQUIPO;sin equipo
+4;sin equipo, ficticios 50000-51484 (140);139;51484;CHO JIN WHA;Default;no;;SIN EQUIPO;sin equipo
+5;copias nacionales con original en club (73);0;66832;SLIAN PELOKOV;Default;si;base 1296 S. PETROV;BULGARIA;seleccion
+5;copias nacionales con original en club (73);1;103454;GURTON;Default;si;base 37918 GUZAN;UNITED STATES;seleccion
+5;copias nacionales con original en club (73);2;98341;BLOND;Default;si;base 32805 JASON BROWN;WALES;seleccion
+5;copias nacionales con original en club (73);3;68307;DENPO;Default;si;base 2771 DIOUF;SENEGAL;seleccion
+5;copias nacionales con original en club (73);4;66546;KRUGER;Default;si;base 1010 BALLACK;GERMANY;seleccion
+5;copias nacionales con original en club (73);5;101932;IKAVIC;Default;si;base 36396 IVANOVIC;SERBIA;seleccion
+5;copias nacionales con original en club (73);6;70307;HALLASO;Default;si;base 4771 HOWARD;UNITED STATES;seleccion
+5;copias nacionales con original en club (73);7;95736;DEWLAY;Default;si;base 30200 DEMPSEY;UNITED STATES;seleccion
+5;copias nacionales con original en club (73);8;66337;DAYMEES;Default;si;base 801 SIMON DAVIES;WALES;seleccion
+5;copias nacionales con original en club (73);9;70357;KARNA;Default;si;base 4821 KAMARA;SENEGAL;seleccion
+5;copias nacionales con original en club (73);10;95717;SAN RARETTS;Default;si;base 30181 SAM RICKETTS;WALES;seleccion
+5;copias nacionales con original en club (73);11;98364;SIRIKAEL;Default;si;base 32828 SKRTEL;SLOVAKIA;seleccion
+5;copias nacionales con original en club (73);12;66340;BELASIE;Default;si;base 804 BELLAMY;WALES;seleccion
+5;copias nacionales con original en club (73);13;66844;MARCH PELOKOV;Default;si;base 1308 M. PETROV;BULGARIA;seleccion
+5;copias nacionales con original en club (73);14;72272;BODOJIV;Default;si;base 6736 BOJINOV;BULGARIA;seleccion
+5;copias nacionales con original en club (73);15;70565;VIRICCHI;Default;si;base 5029 VIDIC;SERBIA;seleccion
+5;copias nacionales con original en club (73);16;66846;BENBATOV;Default;si;base 1310 BERBATOV;BULGARIA;seleccion
+5;copias nacionales con original en club (73);17;103385;TOKAJIC;Default;si;base 37849 Z. TOSIĆ;SERBIA;seleccion
+5;copias nacionales con original en club (73);18;69398;BEGA;Default;si;base 3862 BEYE;SENEGAL;seleccion
+5;copias nacionales con original en club (73);19;69396;BOUS;Default;si;base 3860 BOUBA DIOP;SENEGAL;seleccion
+5;copias nacionales con original en club (73);20;74697;RINARD TAFFY;Default;si;base 9161 RICHARD DUFFY;WALES;seleccion
+5;copias nacionales con original en club (73);21;69847;FLUE;Default;si;base 4311 DIAGNE FAYE;SENEGAL;seleccion
+5;copias nacionales con original en club (73);22;100151;SORIN;Default;si;base 34615 IBRAHIMA SONKO;SENEGAL;seleccion
+5;copias nacionales con original en club (73);23;68308;ANNECASILA;Default;si;base 2772 HENRI CAMARA;SENEGAL;seleccion
+5;copias nacionales con original en club (73);24;101032;BECK;Default;si;base 35496 BALE;WALES;seleccion
+5;copias nacionales con original en club (73);25;74879;MALOV CECF;Default;si;base 9343 MAREK CECH;SLOVAKIA;seleccion
+5;copias nacionales con original en club (73);26;75077;CONAIZO;Default;si;base 9541 COLLINS;WALES;seleccion
+5;copias nacionales con original en club (73);27;70141;CATTISON;Default;si;base 4605 GABBIDON;WALES;seleccion
+5;copias nacionales con original en club (73);28;72708;SPARTIO;Default;si;base 7172 SPECTOR;UNITED STATES;seleccion
+5;copias nacionales con original en club (73);29;70144;KULMASO;Default;si;base 4608 KOUMAS;WALES;seleccion
+5;copias nacionales con original en club (73);30;70352;DIRARA;Default;si;base 4816 DIAWARA;SENEGAL;seleccion
+5;copias nacionales con original en club (73);31;102932;FGATHO;Default;si;base 37396 BEN FREJ;TUNISIA;seleccion
+5;copias nacionales con original en club (73);32;72329;VALZZAK;Default;si;base 6793 VITTEK;SLOVAKIA;seleccion
+5;copias nacionales con original en club (73);33;69306;NJANGO;Default;si;base 3770 NIANG;SENEGAL;seleccion
+5;copias nacionales con original en club (73);34;73382;NIESHIMA;Default;si;base 7846 NDAW;SENEGAL;seleccion
+5;copias nacionales con original en club (73);35;73392;BAY SARGO;Default;si;base 7856 BEN SAADA;TUNISIA;seleccion
+5;copias nacionales con original en club (73);36;68656;BONACELNA;Default;si;base 3120 BOCANEGRA;UNITED STATES;seleccion
+5;copias nacionales con original en club (73);37;98736;CITIEDREY;Default;si;base 33200 C. NDIAYE;SENEGAL;seleccion
+5;copias nacionales con original en club (73);38;100549;SALRAI;Default;si;base 35013 M. B. SALL;SENEGAL;seleccion
+5;copias nacionales con original en club (73);39;103267;MIKHUR;Default;si;base 37731 MIKARI;TUNISIA;seleccion
+5;copias nacionales con original en club (73);40;73210;DAGI NEMETOS;Default;si;base 7674 DOS SANTOS;TUNISIA;seleccion
+5;copias nacionales con original en club (73);41;100747;SRUN;Default;si;base 35211 SEBO;SLOVAKIA;seleccion
+5;copias nacionales con original en club (73);42;101012;KURTAJIC;Default;si;base 35476 KUZMANOVIC;SERBIA;seleccion
+5;copias nacionales con original en club (73);43;100624;JASLEVIC;Default;si;base 35088 JANKOVIC;SERBIA;seleccion
+5;copias nacionales con original en club (73);44;66791;D. STANKVIC;Default;si;base 1255 DEJAN STANKOVIC;SERBIA;seleccion
+5;copias nacionales con original en club (73);45;101827;PALWANDA;Default;si;base 36291 PAPA WAIGO;SENEGAL;seleccion
+5;copias nacionales con original en club (73);46;99335;HALITAM;Default;si;base 33799 HAMSIK;SLOVAKIA;seleccion
+5;copias nacionales con original en club (73);47;98367;KRNJTEK;Default;si;base 32831 KRAJCÍK;SLOVAKIA;seleccion
+5;copias nacionales con original en club (73);48;71153;LAGORIC;Default;si;base 5617 LAZOVIĆ;SERBIA;seleccion
+5;copias nacionales con original en club (73);49;102480;RDJOREVIC;Default;si;base 36944 RAJKOVIC;SERBIA;seleccion
+5;copias nacionales con original en club (73);50;71949;DE MUILEN;Default;si;base 6413 DE GUZMAN;CANADA;seleccion
+5;copias nacionales con original en club (73);51;102405;SRUTOJIC;Default;si;base 36869 M. SMILJANIC;SERBIA;seleccion
+5;copias nacionales con original en club (73);52;99971;SKNOMAVIC;Default;si;base 34435 STOJKOVIC;SERBIA;seleccion
+5;copias nacionales con original en club (73);53;67755;MESSENGER;Default;si;base 2219 C. METZELDER;GERMANY;seleccion
+5;copias nacionales con original en club (73);54;71428;NEGODAZEN;Default;si;base 5892 NEKOUNAM;IRAN;seleccion
+5;copias nacionales con original en club (73);55;98577;SHARGUI;Default;si;base 33041 SHOJAEI;IRAN;seleccion
+5;copias nacionales con original en club (73);56;73579;MIRUIC;Default;si;base 8043 ZIGIC;SERBIA;seleccion
+5;copias nacionales con original en club (73);57;69474;DRAKLOVIC;Default;si;base 3938 DRAGUTINOVIC;SERBIA;seleccion
+5;copias nacionales con original en club (73);58;72499;JOLIC;Default;si;base 6963 RNIC;SERBIA;seleccion
+5;copias nacionales con original en club (73);59;95886;KMKOVSKI;Default;si;base 30350 KLUKOWSKI;CANADA;seleccion
+5;copias nacionales con original en club (73);60;69530;SARA;Default;si;base 3994 SARR;SENEGAL;seleccion
+5;copias nacionales con original en club (73);61;73306;OLIEVE;Default;si;base 7770 ONYEWU;UNITED STATES;seleccion
+5;copias nacionales con original en club (73);62;75125;JOSAROLIC;Default;si;base 9589 JOVANOVIC;SERBIA;seleccion
+5;copias nacionales con original en club (73);63;101749;STREMAN;Default;si;base 36213 SVENTO;SLOVAKIA;seleccion
+5;copias nacionales con original en club (73);64;99498;HALTHERON;Default;si;base 33962 HUTCHINSON;CANADA;seleccion
+5;copias nacionales con original en club (73);65;100891;SAKET;Default;si;base 35355 SAPARA;SLOVAKIA;seleccion
+5;copias nacionales con original en club (73);66;70985;HITCHSERNO;Default;si;base 5449 HIRSCHFELD;CANADA;seleccion
+5;copias nacionales con original en club (73);67;103386;HUCALON;Default;si;base 37850 HUBOCAN;SLOVAKIA;seleccion
+5;copias nacionales con original en club (73);68;75111;SONTOHENASKY;Default;si;base 9575 CONTOFALSKÝ;SLOVAKIA;seleccion
+5;copias nacionales con original en club (73);69;103456;EZLO;Default;si;base 37920 M. EDU;UNITED STATES;seleccion
+5;copias nacionales con original en club (73);70;68653;BEYAGURRY;Default;si;base 3117 BEASLEY;UNITED STATES;seleccion
+5;copias nacionales con original en club (73);71;98366;HOLIKOM;Default;si;base 32830 HOLOSKO;SLOVAKIA;seleccion
+5;copias nacionales con original en club (73);72;69274;DOLAI;Default;si;base 3738 DULJAJ;SERBIA;seleccion
+6;originales en club de B5 (73);0;1296;S. PETROV;Default;no;;WEST MIDLANDS VILLAGE;club
+6;originales en club de B5 (73);1;37918;GUZAN;Default;no;;WEST MIDLANDS VILLAGE;club
+6;originales en club de B5 (73);2;32805;JASON BROWN;Default;no;;LANCASHIRE;club
+6;originales en club de B5 (73);3;2771;DIOUF;Default;no;;LANCASHIRE;club
+6;originales en club de B5 (73);4;1010;BALLACK;Special;no;;LONDON FC;club
+6;originales en club de B5 (73);5;36396;IVANOVIC;Default;no;;LONDON FC;club
+6;originales en club de B5 (73);6;4771;HOWARD;Special;no;;MERSEYSIDE BLUE;club
+6;originales en club de B5 (73);7;30200;DEMPSEY;Default;no;;WEST LONDON WHITE;club
+6;originales en club de B5 (73);8;801;SIMON DAVIES;Default;no;;WEST LONDON WHITE;club
+6;originales en club de B5 (73);9;4821;KAMARA;Default;no;;WEST LONDON WHITE;club
+6;originales en club de B5 (73);10;30181;SAM RICKETTS;Default;no;;YORKSHIRE ORANGE;club
+6;originales en club de B5 (73);11;32828;SKRTEL;Default;no;;LIVERPOOL FC;club
+6;originales en club de B5 (73);12;804;BELLAMY;Special;no;;MAN BLUE;club
+6;originales en club de B5 (73);13;1308;M. PETROV;Special;no;;MAN BLUE;club
+6;originales en club de B5 (73);14;6736;BOJINOV;Default;no;;MAN BLUE;club
+6;originales en club de B5 (73);15;5029;VIDIC;Special;no;;MANCHESTER UNITED;club
+6;originales en club de B5 (73);16;1310;BERBATOV;Special;no;;MANCHESTER UNITED;club
+6;originales en club de B5 (73);17;37849;Z. TOSIĆ;Default;no;;MANCHESTER UNITED;club
+6;originales en club de B5 (73);18;3862;BEYE;Special;no;;TYNESIDE;club
+6;originales en club de B5 (73);19;3860;BOUBA DIOP;Default;no;;POMPY;club
+6;originales en club de B5 (73);20;9161;RICHARD DUFFY;Default;no;;POMPY;club
+6;originales en club de B5 (73);21;4311;DIAGNE FAYE;Default;no;;THE POTTERIES;club
+6;originales en club de B5 (73);22;34615;IBRAHIMA SONKO;Default;no;;THE POTTERIES;club
+6;originales en club de B5 (73);23;2772;HENRI CAMARA;Default;no;;THE POTTERIES;club
+6;originales en club de B5 (73);24;35496;BALE;Default;no;;NORTH EAST LONDON;club
+6;originales en club de B5 (73);25;9343;MAREK CECH;Default;no;;WEST MIDLANDS STRIPES;club
+6;originales en club de B5 (73);26;9541;COLLINS;Default;no;;EAST LONDON;club
+6;originales en club de B5 (73);27;4605;GABBIDON;Default;no;;EAST LONDON;club
+6;originales en club de B5 (73);28;7172;SPECTOR;Default;no;;EAST LONDON;club
+6;originales en club de B5 (73);29;4608;KOUMAS;Default;no;;LANCASHIRE ATHLETIC;club
+6;originales en club de B5 (73);30;4816;DIAWARA;Default;no;;FC GIRONDINS DE BORDEAUX;club
+6;originales en club de B5 (73);31;37396;BEN FREJ;Default;no;;LE MANS UNION CLUB 72;club
+6;originales en club de B5 (73);32;6793;VITTEK;Default;no;;LOSC LILLE METROPOLE;club
+6;originales en club de B5 (73);33;3770;NIANG;Default;no;;OLYMPIQUE DE MARSEILLE;club
+6;originales en club de B5 (73);34;7846;NDAW;Default;no;;FC NANTES;club
+6;originales en club de B5 (73);35;7856;BEN SAADA;Default;no;;OGC NICE COTE D'AZUR;club
+6;originales en club de B5 (73);36;3120;BOCANEGRA;Default;no;;STADE RENNAIS F.C.;club
+6;originales en club de B5 (73);37;33200;C. NDIAYE;Default;no;;STADE RENNAIS F.C.;club
+6;originales en club de B5 (73);38;35013;M. B. SALL;Default;no;;A.S. SAINT-ETIENNE;club
+6;originales en club de B5 (73);39;37731;MIKARI;Default;no;;FC SOCHAUX-MONTBELIARD;club
+6;originales en club de B5 (73);40;7674;DOS SANTOS;Default;no;;FC SOCHAUX-MONTBELIARD;club
+6;originales en club de B5 (73);41;35211;SEBO;Default;no;;VALENCIENNES FC;club
+6;originales en club de B5 (73);42;35476;KUZMANOVIC;Default;no;;ACF FIORENTINA;club
+6;originales en club de B5 (73);43;35088;JANKOVIC;Default;no;;GENOA CFC;club
+6;originales en club de B5 (73);44;1255;DEJAN STANKOVIC;Special;no;;INTER;club
+6;originales en club de B5 (73);45;36291;PAPA WAIGO;Default;no;;U.S. LECCE;club
+6;originales en club de B5 (73);46;33799;HAMSIK;Special;no;;S.S.C. NAPOLI;club
+6;originales en club de B5 (73);47;32831;KRAJCÍK;Default;no;;REGGINA CALCIO;club
+6;originales en club de B5 (73);48;5617;LAZOVIĆ;Default;no;;PSV;club
+6;originales en club de B5 (73);49;36944;RAJKOVIC;Default;no;;FC TWENTE;club
+6;originales en club de B5 (73);50;6413;DE GUZMAN;Default;no;;R.C. DEPORTIVO LA CORUNA;club
+6;originales en club de B5 (73);51;36869;M. SMILJANIC;Default;no;;R.C.D. ESPANYOL;club
+6;originales en club de B5 (73);52;34435;STOJKOVIC;Default;no;;GET AZUL;club
+6;originales en club de B5 (73);53;2219;C. METZELDER;Special;no;;REAL MADRID C.F.;club
+6;originales en club de B5 (73);54;5892;NEKOUNAM;Default;no;;PAMP ROJO;club
+6;originales en club de B5 (73);55;33041;SHOJAEI;Default;no;;PAMP ROJO;club
+6;originales en club de B5 (73);56;8043;ZIGIC;Default;no;;SANT BLANCO/VERDE;club
+6;originales en club de B5 (73);57;3938;DRAGUTINOVIC;Default;no;;SEV BLANCO;club
+6;originales en club de B5 (73);58;6963;RNIC;Default;no;;RSC ANDERLECHT;club
+6;originales en club de B5 (73);59;30350;KLUKOWSKI;Default;no;;CLUB BRUGGE KV;club
+6;originales en club de B5 (73);60;3994;SARR;Default;no;;STANDARD DE LIEGE;club
+6;originales en club de B5 (73);61;7770;ONYEWU;Special;no;;STANDARD DE LIEGE;club
+6;originales en club de B5 (73);62;9589;JOVANOVIC;Default;no;;STANDARD DE LIEGE;club
+6;originales en club de B5 (73);63;36213;SVENTO;Default;no;;SK SLAVIA PRAHA;club
+6;originales en club de B5 (73);64;33962;HUTCHINSON;Default;no;;F.C. COPENHAGEN;club
+6;originales en club de B5 (73);65;35355;SAPARA;Default;no;;ROSENBORG BALLKLUB;club
+6;originales en club de B5 (73);66;5449;HIRSCHFELD;Default;no;;CFR CLUJ;club
+6;originales en club de B5 (73);67;37850;HUBOCAN;Default;no;;FC ZENIT ST. PETERSBURG;club
+6;originales en club de B5 (73);68;9575;CONTOFALSKÝ;Default;no;;FC ZENIT ST. PETERSBURG;club
+6;originales en club de B5 (73);69;37920;M. EDU;Default;no;;RANGERS FOOTBALL CLUB;club
+6;originales en club de B5 (73);70;3117;BEASLEY;Special;no;;RANGERS FOOTBALL CLUB;club
+6;originales en club de B5 (73);71;32830;HOLOSKO;Default;no;;BESIKTAS JK;club
+6;originales en club de B5 (73);72;3738;DULJAJ;Default;no;;SHAKHTAR DONETSK;club
+7;sin equipo, subconjunto ficticio (73);0;50000;ANDREWS;Default;no;;SIN EQUIPO;sin equipo
+7;sin equipo, subconjunto ficticio (73);1;50001;BAKER;Default;no;;SIN EQUIPO;sin equipo
+7;sin equipo, subconjunto ficticio (73);2;50002;CARTER;Default;no;;SIN EQUIPO;sin equipo
+7;sin equipo, subconjunto ficticio (73);3;50004;GIBSON;Default;no;;SIN EQUIPO;sin equipo
+7;sin equipo, subconjunto ficticio (73);4;50006;JACKSON;Default;no;;SIN EQUIPO;sin equipo
+7;sin equipo, subconjunto ficticio (73);5;50007;MITCHELL;Default;no;;SIN EQUIPO;sin equipo
+7;sin equipo, subconjunto ficticio (73);6;50009;MURRAY;Default;no;;SIN EQUIPO;sin equipo
+7;sin equipo, subconjunto ficticio (73);7;50010;NEWMAN;Default;no;;SIN EQUIPO;sin equipo
+7;sin equipo, subconjunto ficticio (73);8;50012;ROWLAND;Default;no;;SIN EQUIPO;sin equipo
+7;sin equipo, subconjunto ficticio (73);9;50013;SHAW;Default;no;;SIN EQUIPO;sin equipo
+7;sin equipo, subconjunto ficticio (73);10;50014;SIMPSON;Default;no;;SIN EQUIPO;sin equipo
+7;sin equipo, subconjunto ficticio (73);11;50016;WALTON;Default;no;;SIN EQUIPO;sin equipo
+7;sin equipo, subconjunto ficticio (73);12;50018;WILKINS;Default;no;;SIN EQUIPO;sin equipo
+7;sin equipo, subconjunto ficticio (73);13;50019;WOOD;Default;no;;SIN EQUIPO;sin equipo
+7;sin equipo, subconjunto ficticio (73);14;50020;ADAM;Default;no;;SIN EQUIPO;sin equipo
+7;sin equipo, subconjunto ficticio (73);15;50021;ANDRE;Default;no;;SIN EQUIPO;sin equipo
+7;sin equipo, subconjunto ficticio (73);16;50024;BOUQUET;Default;no;;SIN EQUIPO;sin equipo
+7;sin equipo, subconjunto ficticio (73);17;50025;CLEMENT;Default;no;;SIN EQUIPO;sin equipo
+7;sin equipo, subconjunto ficticio (73);18;50026;DUPONT;Default;no;;SIN EQUIPO;sin equipo
+7;sin equipo, subconjunto ficticio (73);19;50028;FERNANDEZ;Default;no;;SIN EQUIPO;sin equipo
+7;sin equipo, subconjunto ficticio (73);20;50030;JEAN;Default;no;;SIN EQUIPO;sin equipo
+7;sin equipo, subconjunto ficticio (73);21;50031;LECLERC;Default;no;;SIN EQUIPO;sin equipo
+7;sin equipo, subconjunto ficticio (73);22;50032;MARCHAND;Default;no;;SIN EQUIPO;sin equipo
+7;sin equipo, subconjunto ficticio (73);23;50033;MARTEL;Default;no;;SIN EQUIPO;sin equipo
+7;sin equipo, subconjunto ficticio (73);24;50034;PERRIN;Default;no;;SIN EQUIPO;sin equipo
+7;sin equipo, subconjunto ficticio (73);25;50036;RENARD;Default;no;;SIN EQUIPO;sin equipo
+7;sin equipo, subconjunto ficticio (73);26;50037;RIOU;Default;no;;SIN EQUIPO;sin equipo
+7;sin equipo, subconjunto ficticio (73);27;50039;TRAORE;Default;no;;SIN EQUIPO;sin equipo
+7;sin equipo, subconjunto ficticio (73);28;50040;BARTH;Default;no;;SIN EQUIPO;sin equipo
+7;sin equipo, subconjunto ficticio (73);29;50043;BERGER;Default;no;;SIN EQUIPO;sin equipo
+7;sin equipo, subconjunto ficticio (73);30;50044;DIETRICH;Default;no;;SIN EQUIPO;sin equipo
+7;sin equipo, subconjunto ficticio (73);31;50045;ECKSTEIN;Default;no;;SIN EQUIPO;sin equipo
+7;sin equipo, subconjunto ficticio (73);32;50046;FISCHER;Default;no;;SIN EQUIPO;sin equipo
+7;sin equipo, subconjunto ficticio (73);33;50048;HOFFMANN;Default;no;;SIN EQUIPO;sin equipo
+7;sin equipo, subconjunto ficticio (73);34;50049;HOLZER;Default;no;;SIN EQUIPO;sin equipo
+7;sin equipo, subconjunto ficticio (73);35;50050;KAISER;Default;no;;SIN EQUIPO;sin equipo
+7;sin equipo, subconjunto ficticio (73);36;50051;KREMER;Default;no;;SIN EQUIPO;sin equipo
+7;sin equipo, subconjunto ficticio (73);37;50052;LINDNER;Default;no;;SIN EQUIPO;sin equipo
+7;sin equipo, subconjunto ficticio (73);38;50053;LORENZ;Default;no;;SIN EQUIPO;sin equipo
+7;sin equipo, subconjunto ficticio (73);39;50059;WOLF;Default;no;;SIN EQUIPO;sin equipo
+7;sin equipo, subconjunto ficticio (73);40;50063;BIANCHI;Default;no;;SIN EQUIPO;sin equipo
+7;sin equipo, subconjunto ficticio (73);41;50080;ARTS;Default;no;;SIN EQUIPO;sin equipo
+7;sin equipo, subconjunto ficticio (73);42;50081;BOS;Default;no;;SIN EQUIPO;sin equipo
+7;sin equipo, subconjunto ficticio (73);43;50082;DOESBURG;Default;no;;SIN EQUIPO;sin equipo
+7;sin equipo, subconjunto ficticio (73);44;50085;HOEKSTRA;Default;no;;SIN EQUIPO;sin equipo
+7;sin equipo, subconjunto ficticio (73);45;50087;KOEMAN;Default;no;;SIN EQUIPO;sin equipo
+7;sin equipo, subconjunto ficticio (73);46;50089;POSTMA;Default;no;;SIN EQUIPO;sin equipo
+7;sin equipo, subconjunto ficticio (73);47;50094;VAN DER MEER;Default;no;;SIN EQUIPO;sin equipo
+7;sin equipo, subconjunto ficticio (73);48;50098;CHAPI;Default;no;;SIN EQUIPO;sin equipo
+7;sin equipo, subconjunto ficticio (73);49;50102;HERRERO;Default;no;;SIN EQUIPO;sin equipo
+7;sin equipo, subconjunto ficticio (73);50;50104;MENENDEZ;Default;no;;SIN EQUIPO;sin equipo
+7;sin equipo, subconjunto ficticio (73);51;50105;MERINO;Default;no;;SIN EQUIPO;sin equipo
+7;sin equipo, subconjunto ficticio (73);52;50106;NAVARRO;Default;no;;SIN EQUIPO;sin equipo
+7;sin equipo, subconjunto ficticio (73);53;50110;PRIETO;Default;no;;SIN EQUIPO;sin equipo
+7;sin equipo, subconjunto ficticio (73);54;50111;RUBIO;Default;no;;SIN EQUIPO;sin equipo
+7;sin equipo, subconjunto ficticio (73);55;50112;SANZ;Default;no;;SIN EQUIPO;sin equipo
+7;sin equipo, subconjunto ficticio (73);56;50113;SERRANO;Default;no;;SIN EQUIPO;sin equipo
+7;sin equipo, subconjunto ficticio (73);57;50114;SOLER;Default;no;;SIN EQUIPO;sin equipo
+7;sin equipo, subconjunto ficticio (73);58;50115;WEBER;Default;no;;SIN EQUIPO;sin equipo
+7;sin equipo, subconjunto ficticio (73);59;50116;CUYPERS;Default;no;;SIN EQUIPO;sin equipo
+7;sin equipo, subconjunto ficticio (73);60;50118;MERTENS;Default;no;;SIN EQUIPO;sin equipo
+7;sin equipo, subconjunto ficticio (73);61;50122;BOSNJAK;Default;no;;SIN EQUIPO;sin equipo
+7;sin equipo, subconjunto ficticio (73);62;50124;SIEGL;Default;no;;SIN EQUIPO;sin equipo
+7;sin equipo, subconjunto ficticio (73);63;50126;JACOBSEN;Default;no;;SIN EQUIPO;sin equipo
+7;sin equipo, subconjunto ficticio (73);64;50127;AALTONEN;Default;no;;SIN EQUIPO;sin equipo
+7;sin equipo, subconjunto ficticio (73);65;50128;DELIOS;Default;no;;SIN EQUIPO;sin equipo
+7;sin equipo, subconjunto ficticio (73);66;50129;IOANNIDIS;Default;no;;SIN EQUIPO;sin equipo
+7;sin equipo, subconjunto ficticio (73);67;50132;CONWEY;Default;no;;SIN EQUIPO;sin equipo
+7;sin equipo, subconjunto ficticio (73);68;50134;O'SULLIVAN;Default;no;;SIN EQUIPO;sin equipo
+7;sin equipo, subconjunto ficticio (73);69;50135;CLARKE;Default;no;;SIN EQUIPO;sin equipo
+7;sin equipo, subconjunto ficticio (73);70;50138;ANDRE;Default;no;;SIN EQUIPO;sin equipo
+7;sin equipo, subconjunto ficticio (73);71;50141;BUGA;Default;no;;SIN EQUIPO;sin equipo
+7;sin equipo, subconjunto ficticio (73);72;50144;ZAKHAROV;Default;no;;SIN EQUIPO;sin equipo
+8;TEAM A-R (415);0;52475;PLAYER A1;Default;no;;TEAM A;TEAM A-R
+8;TEAM A-R (415);1;52476;PLAYER A2;Default;no;;TEAM A;TEAM A-R
+8;TEAM A-R (415);2;52477;PLAYER A3;Default;no;;TEAM A;TEAM A-R
+8;TEAM A-R (415);3;52478;PLAYER A4;Default;no;;TEAM A;TEAM A-R
+8;TEAM A-R (415);4;52479;PLAYER A5;Default;no;;TEAM A;TEAM A-R
+8;TEAM A-R (415);5;52480;PLAYER A6;Default;no;;TEAM A;TEAM A-R
+8;TEAM A-R (415);6;52481;PLAYER A7;Default;no;;TEAM A;TEAM A-R
+8;TEAM A-R (415);7;52482;PLAYER A8;Default;no;;TEAM A;TEAM A-R
+8;TEAM A-R (415);8;52483;PLAYER A9;Default;no;;TEAM A;TEAM A-R
+8;TEAM A-R (415);9;52484;PLAYER A10;Default;no;;TEAM A;TEAM A-R
+8;TEAM A-R (415);10;52485;PLAYER A11;Default;no;;TEAM A;TEAM A-R
+8;TEAM A-R (415);11;52486;PLAYER A12;Default;no;;TEAM A;TEAM A-R
+8;TEAM A-R (415);12;52487;PLAYER A13;Default;no;;TEAM A;TEAM A-R
+8;TEAM A-R (415);13;52488;PLAYER A14;Default;no;;TEAM A;TEAM A-R
+8;TEAM A-R (415);14;52489;PLAYER A15;Default;no;;TEAM A;TEAM A-R
+8;TEAM A-R (415);15;52490;PLAYER A16;Default;no;;TEAM A;TEAM A-R
+8;TEAM A-R (415);16;52491;PLAYER A17;Default;no;;TEAM A;TEAM A-R
+8;TEAM A-R (415);17;52492;PLAYER A18;Default;no;;TEAM A;TEAM A-R
+8;TEAM A-R (415);18;52493;PLAYER A19;Default;no;;TEAM A;TEAM A-R
+8;TEAM A-R (415);19;52494;PLAYER A20;Default;no;;TEAM A;TEAM A-R
+8;TEAM A-R (415);20;52495;PLAYER A21;Default;no;;TEAM A;TEAM A-R
+8;TEAM A-R (415);21;52496;PLAYER A22;Default;no;;TEAM A;TEAM A-R
+8;TEAM A-R (415);22;52497;PLAYER A23;Default;no;;TEAM A;TEAM A-R
+8;TEAM A-R (415);23;35493;PLAYER A24;Default;no;;TEAM A;TEAM A-R
+8;TEAM A-R (415);24;52498;PLAYER B1;Default;no;;TEAM B;TEAM A-R
+8;TEAM A-R (415);25;52499;PLAYER B2;Default;no;;TEAM B;TEAM A-R
+8;TEAM A-R (415);26;52500;PLAYER B3;Default;no;;TEAM B;TEAM A-R
+8;TEAM A-R (415);27;52501;PLAYER B4;Default;no;;TEAM B;TEAM A-R
+8;TEAM A-R (415);28;52502;PLAYER B5;Default;no;;TEAM B;TEAM A-R
+8;TEAM A-R (415);29;52503;PLAYER B6;Default;no;;TEAM B;TEAM A-R
+8;TEAM A-R (415);30;52504;PLAYER B7;Default;no;;TEAM B;TEAM A-R
+8;TEAM A-R (415);31;52505;PLAYER B8;Default;no;;TEAM B;TEAM A-R
+8;TEAM A-R (415);32;52506;PLAYER B9;Default;no;;TEAM B;TEAM A-R
+8;TEAM A-R (415);33;52507;PLAYER B10;Default;no;;TEAM B;TEAM A-R
+8;TEAM A-R (415);34;52508;PLAYER B11;Default;no;;TEAM B;TEAM A-R
+8;TEAM A-R (415);35;52509;PLAYER B12;Default;no;;TEAM B;TEAM A-R
+8;TEAM A-R (415);36;52510;PLAYER B13;Default;no;;TEAM B;TEAM A-R
+8;TEAM A-R (415);37;52511;PLAYER B14;Default;no;;TEAM B;TEAM A-R
+8;TEAM A-R (415);38;52512;PLAYER B15;Default;no;;TEAM B;TEAM A-R
+8;TEAM A-R (415);39;52513;PLAYER B16;Default;no;;TEAM B;TEAM A-R
+8;TEAM A-R (415);40;52514;PLAYER B17;Default;no;;TEAM B;TEAM A-R
+8;TEAM A-R (415);41;52515;PLAYER B18;Default;no;;TEAM B;TEAM A-R
+8;TEAM A-R (415);42;52516;PLAYER B19;Default;no;;TEAM B;TEAM A-R
+8;TEAM A-R (415);43;52517;PLAYER B20;Default;no;;TEAM B;TEAM A-R
+8;TEAM A-R (415);44;52518;PLAYER B21;Default;no;;TEAM B;TEAM A-R
+8;TEAM A-R (415);45;52519;PLAYER B22;Default;no;;TEAM B;TEAM A-R
+8;TEAM A-R (415);46;52520;PLAYER B23;Default;no;;TEAM B;TEAM A-R
+8;TEAM A-R (415);47;52521;PLAYER C1;Default;no;;TEAM C;TEAM A-R
+8;TEAM A-R (415);48;52522;PLAYER C2;Default;no;;TEAM C;TEAM A-R
+8;TEAM A-R (415);49;52523;PLAYER C3;Default;no;;TEAM C;TEAM A-R
+8;TEAM A-R (415);50;52524;PLAYER C4;Default;no;;TEAM C;TEAM A-R
+8;TEAM A-R (415);51;52525;PLAYER C5;Default;no;;TEAM C;TEAM A-R
+8;TEAM A-R (415);52;52526;PLAYER C6;Default;no;;TEAM C;TEAM A-R
+8;TEAM A-R (415);53;52527;PLAYER C7;Default;no;;TEAM C;TEAM A-R
+8;TEAM A-R (415);54;52528;PLAYER C8;Default;no;;TEAM C;TEAM A-R
+8;TEAM A-R (415);55;52529;PLAYER C9;Default;no;;TEAM C;TEAM A-R
+8;TEAM A-R (415);56;52530;PLAYER C10;Default;no;;TEAM C;TEAM A-R
+8;TEAM A-R (415);57;52531;PLAYER C11;Default;no;;TEAM C;TEAM A-R
+8;TEAM A-R (415);58;52532;PLAYER C12;Default;no;;TEAM C;TEAM A-R
+8;TEAM A-R (415);59;52533;PLAYER C13;Default;no;;TEAM C;TEAM A-R
+8;TEAM A-R (415);60;52534;PLAYER C14;Default;no;;TEAM C;TEAM A-R
+8;TEAM A-R (415);61;52535;PLAYER C15;Default;no;;TEAM C;TEAM A-R
+8;TEAM A-R (415);62;52536;PLAYER C16;Default;no;;TEAM C;TEAM A-R
+8;TEAM A-R (415);63;52537;PLAYER C17;Default;no;;TEAM C;TEAM A-R
+8;TEAM A-R (415);64;52538;PLAYER C18;Default;no;;TEAM C;TEAM A-R
+8;TEAM A-R (415);65;52539;PLAYER C19;Default;no;;TEAM C;TEAM A-R
+8;TEAM A-R (415);66;52540;PLAYER C20;Default;no;;TEAM C;TEAM A-R
+8;TEAM A-R (415);67;52541;PLAYER C21;Default;no;;TEAM C;TEAM A-R
+8;TEAM A-R (415);68;52542;PLAYER C22;Default;no;;TEAM C;TEAM A-R
+8;TEAM A-R (415);69;52543;PLAYER C23;Default;no;;TEAM C;TEAM A-R
+8;TEAM A-R (415);70;52544;PLAYER D1;Default;no;;TEAM D;TEAM A-R
+8;TEAM A-R (415);71;52545;PLAYER D2;Default;no;;TEAM D;TEAM A-R
+8;TEAM A-R (415);72;52546;PLAYER D3;Default;no;;TEAM D;TEAM A-R
+8;TEAM A-R (415);73;52547;PLAYER D4;Default;no;;TEAM D;TEAM A-R
+8;TEAM A-R (415);74;52548;PLAYER D5;Default;no;;TEAM D;TEAM A-R
+8;TEAM A-R (415);75;52549;PLAYER D6;Default;no;;TEAM D;TEAM A-R
+8;TEAM A-R (415);76;52550;PLAYER D7;Default;no;;TEAM D;TEAM A-R
+8;TEAM A-R (415);77;52551;PLAYER D8;Default;no;;TEAM D;TEAM A-R
+8;TEAM A-R (415);78;52552;PLAYER D9;Default;no;;TEAM D;TEAM A-R
+8;TEAM A-R (415);79;52553;PLAYER D10;Default;no;;TEAM D;TEAM A-R
+8;TEAM A-R (415);80;52554;PLAYER D11;Default;no;;TEAM D;TEAM A-R
+8;TEAM A-R (415);81;52555;PLAYER D12;Default;no;;TEAM D;TEAM A-R
+8;TEAM A-R (415);82;52556;PLAYER D13;Default;no;;TEAM D;TEAM A-R
+8;TEAM A-R (415);83;52557;PLAYER D14;Default;no;;TEAM D;TEAM A-R
+8;TEAM A-R (415);84;52558;PLAYER D15;Default;no;;TEAM D;TEAM A-R
+8;TEAM A-R (415);85;52559;PLAYER D16;Default;no;;TEAM D;TEAM A-R
+8;TEAM A-R (415);86;52560;PLAYER D17;Default;no;;TEAM D;TEAM A-R
+8;TEAM A-R (415);87;52561;PLAYER D18;Default;no;;TEAM D;TEAM A-R
+8;TEAM A-R (415);88;52562;PLAYER D19;Default;no;;TEAM D;TEAM A-R
+8;TEAM A-R (415);89;52563;PLAYER D20;Default;no;;TEAM D;TEAM A-R
+8;TEAM A-R (415);90;52564;PLAYER D21;Default;no;;TEAM D;TEAM A-R
+8;TEAM A-R (415);91;52565;PLAYER D22;Default;no;;TEAM D;TEAM A-R
+8;TEAM A-R (415);92;52566;PLAYER D23;Default;no;;TEAM D;TEAM A-R
+8;TEAM A-R (415);93;52567;PLAYER E1;Default;no;;TEAM E;TEAM A-R
+8;TEAM A-R (415);94;52568;PLAYER E2;Default;no;;TEAM E;TEAM A-R
+8;TEAM A-R (415);95;52569;PLAYER E3;Default;no;;TEAM E;TEAM A-R
+8;TEAM A-R (415);96;52570;PLAYER E4;Default;no;;TEAM E;TEAM A-R
+8;TEAM A-R (415);97;52571;PLAYER E5;Default;no;;TEAM E;TEAM A-R
+8;TEAM A-R (415);98;52572;PLAYER E6;Default;no;;TEAM E;TEAM A-R
+8;TEAM A-R (415);99;52573;PLAYER E7;Default;no;;TEAM E;TEAM A-R
+8;TEAM A-R (415);100;52574;PLAYER E8;Default;no;;TEAM E;TEAM A-R
+8;TEAM A-R (415);101;52575;PLAYER E9;Default;no;;TEAM E;TEAM A-R
+8;TEAM A-R (415);102;52576;PLAYER E10;Default;no;;TEAM E;TEAM A-R
+8;TEAM A-R (415);103;52577;PLAYER E11;Default;no;;TEAM E;TEAM A-R
+8;TEAM A-R (415);104;52578;PLAYER E12;Default;no;;TEAM E;TEAM A-R
+8;TEAM A-R (415);105;52579;PLAYER E13;Default;no;;TEAM E;TEAM A-R
+8;TEAM A-R (415);106;52580;PLAYER E14;Default;no;;TEAM E;TEAM A-R
+8;TEAM A-R (415);107;52581;PLAYER E15;Default;no;;TEAM E;TEAM A-R
+8;TEAM A-R (415);108;52582;PLAYER E16;Default;no;;TEAM E;TEAM A-R
+8;TEAM A-R (415);109;52583;PLAYER E17;Default;no;;TEAM E;TEAM A-R
+8;TEAM A-R (415);110;52584;PLAYER E18;Default;no;;TEAM E;TEAM A-R
+8;TEAM A-R (415);111;52585;PLAYER E19;Default;no;;TEAM E;TEAM A-R
+8;TEAM A-R (415);112;52586;PLAYER E20;Default;no;;TEAM E;TEAM A-R
+8;TEAM A-R (415);113;52587;PLAYER E21;Default;no;;TEAM E;TEAM A-R
+8;TEAM A-R (415);114;52588;PLAYER E22;Default;no;;TEAM E;TEAM A-R
+8;TEAM A-R (415);115;52589;PLAYER E23;Default;no;;TEAM E;TEAM A-R
+8;TEAM A-R (415);116;52590;PLAYER F1;Default;no;;TEAM F;TEAM A-R
+8;TEAM A-R (415);117;52591;PLAYER F2;Default;no;;TEAM F;TEAM A-R
+8;TEAM A-R (415);118;52592;PLAYER F3;Default;no;;TEAM F;TEAM A-R
+8;TEAM A-R (415);119;52593;PLAYER F4;Default;no;;TEAM F;TEAM A-R
+8;TEAM A-R (415);120;52594;PLAYER F5;Default;no;;TEAM F;TEAM A-R
+8;TEAM A-R (415);121;52595;PLAYER F6;Default;no;;TEAM F;TEAM A-R
+8;TEAM A-R (415);122;52596;PLAYER F7;Default;no;;TEAM F;TEAM A-R
+8;TEAM A-R (415);123;52597;PLAYER F8;Default;no;;TEAM F;TEAM A-R
+8;TEAM A-R (415);124;52598;PLAYER F9;Default;no;;TEAM F;TEAM A-R
+8;TEAM A-R (415);125;52599;PLAYER F10;Default;no;;TEAM F;TEAM A-R
+8;TEAM A-R (415);126;52600;PLAYER F11;Default;no;;TEAM F;TEAM A-R
+8;TEAM A-R (415);127;52601;PLAYER F12;Default;no;;TEAM F;TEAM A-R
+8;TEAM A-R (415);128;52602;PLAYER F13;Default;no;;TEAM F;TEAM A-R
+8;TEAM A-R (415);129;52603;PLAYER F14;Default;no;;TEAM F;TEAM A-R
+8;TEAM A-R (415);130;52604;PLAYER F15;Default;no;;TEAM F;TEAM A-R
+8;TEAM A-R (415);131;52605;PLAYER F16;Default;no;;TEAM F;TEAM A-R
+8;TEAM A-R (415);132;52606;PLAYER F17;Default;no;;TEAM F;TEAM A-R
+8;TEAM A-R (415);133;52607;PLAYER F18;Default;no;;TEAM F;TEAM A-R
+8;TEAM A-R (415);134;52608;PLAYER F19;Default;no;;TEAM F;TEAM A-R
+8;TEAM A-R (415);135;52609;PLAYER F20;Default;no;;TEAM F;TEAM A-R
+8;TEAM A-R (415);136;52610;PLAYER F21;Default;no;;TEAM F;TEAM A-R
+8;TEAM A-R (415);137;52611;PLAYER F22;Default;no;;TEAM F;TEAM A-R
+8;TEAM A-R (415);138;52612;PLAYER F23;Default;no;;TEAM F;TEAM A-R
+8;TEAM A-R (415);139;52613;PLAYER G1;Default;no;;TEAM G;TEAM A-R
+8;TEAM A-R (415);140;52614;PLAYER G2;Default;no;;TEAM G;TEAM A-R
+8;TEAM A-R (415);141;52615;PLAYER G3;Default;no;;TEAM G;TEAM A-R
+8;TEAM A-R (415);142;52616;PLAYER G4;Default;no;;TEAM G;TEAM A-R
+8;TEAM A-R (415);143;52617;PLAYER G5;Default;no;;TEAM G;TEAM A-R
+8;TEAM A-R (415);144;52618;PLAYER G6;Default;no;;TEAM G;TEAM A-R
+8;TEAM A-R (415);145;52619;PLAYER G7;Default;no;;TEAM G;TEAM A-R
+8;TEAM A-R (415);146;52620;PLAYER G8;Default;no;;TEAM G;TEAM A-R
+8;TEAM A-R (415);147;52621;PLAYER G9;Default;no;;TEAM G;TEAM A-R
+8;TEAM A-R (415);148;52622;PLAYER G10;Default;no;;TEAM G;TEAM A-R
+8;TEAM A-R (415);149;52623;PLAYER G11;Default;no;;TEAM G;TEAM A-R
+8;TEAM A-R (415);150;52624;PLAYER G12;Default;no;;TEAM G;TEAM A-R
+8;TEAM A-R (415);151;52625;PLAYER G13;Default;no;;TEAM G;TEAM A-R
+8;TEAM A-R (415);152;52626;PLAYER G14;Default;no;;TEAM G;TEAM A-R
+8;TEAM A-R (415);153;52627;PLAYER G15;Default;no;;TEAM G;TEAM A-R
+8;TEAM A-R (415);154;52628;PLAYER G16;Default;no;;TEAM G;TEAM A-R
+8;TEAM A-R (415);155;52629;PLAYER G17;Default;no;;TEAM G;TEAM A-R
+8;TEAM A-R (415);156;52630;PLAYER G18;Default;no;;TEAM G;TEAM A-R
+8;TEAM A-R (415);157;52631;PLAYER G19;Default;no;;TEAM G;TEAM A-R
+8;TEAM A-R (415);158;52632;PLAYER G20;Default;no;;TEAM G;TEAM A-R
+8;TEAM A-R (415);159;52633;PLAYER G21;Default;no;;TEAM G;TEAM A-R
+8;TEAM A-R (415);160;52634;PLAYER G22;Default;no;;TEAM G;TEAM A-R
+8;TEAM A-R (415);161;52635;PLAYER G23;Default;no;;TEAM G;TEAM A-R
+8;TEAM A-R (415);162;52636;PLAYER H1;Default;no;;TEAM H;TEAM A-R
+8;TEAM A-R (415);163;52637;PLAYER H2;Default;no;;TEAM H;TEAM A-R
+8;TEAM A-R (415);164;52638;PLAYER H3;Default;no;;TEAM H;TEAM A-R
+8;TEAM A-R (415);165;52639;PLAYER H4;Default;no;;TEAM H;TEAM A-R
+8;TEAM A-R (415);166;52640;PLAYER H5;Default;no;;TEAM H;TEAM A-R
+8;TEAM A-R (415);167;52641;PLAYER H6;Default;no;;TEAM H;TEAM A-R
+8;TEAM A-R (415);168;52642;PLAYER H7;Default;no;;TEAM H;TEAM A-R
+8;TEAM A-R (415);169;52643;PLAYER H8;Default;no;;TEAM H;TEAM A-R
+8;TEAM A-R (415);170;52644;PLAYER H9;Default;no;;TEAM H;TEAM A-R
+8;TEAM A-R (415);171;52645;PLAYER H10;Default;no;;TEAM H;TEAM A-R
+8;TEAM A-R (415);172;52646;PLAYER H11;Default;no;;TEAM H;TEAM A-R
+8;TEAM A-R (415);173;52647;PLAYER H12;Default;no;;TEAM H;TEAM A-R
+8;TEAM A-R (415);174;52648;PLAYER H13;Default;no;;TEAM H;TEAM A-R
+8;TEAM A-R (415);175;52649;PLAYER H14;Default;no;;TEAM H;TEAM A-R
+8;TEAM A-R (415);176;52650;PLAYER H15;Default;no;;TEAM H;TEAM A-R
+8;TEAM A-R (415);177;52651;PLAYER H16;Default;no;;TEAM H;TEAM A-R
+8;TEAM A-R (415);178;52652;PLAYER H17;Default;no;;TEAM H;TEAM A-R
+8;TEAM A-R (415);179;52653;PLAYER H18;Default;no;;TEAM H;TEAM A-R
+8;TEAM A-R (415);180;52654;PLAYER H19;Default;no;;TEAM H;TEAM A-R
+8;TEAM A-R (415);181;52655;PLAYER H20;Default;no;;TEAM H;TEAM A-R
+8;TEAM A-R (415);182;52656;PLAYER H21;Default;no;;TEAM H;TEAM A-R
+8;TEAM A-R (415);183;52657;PLAYER H22;Default;no;;TEAM H;TEAM A-R
+8;TEAM A-R (415);184;52658;PLAYER H23;Default;no;;TEAM H;TEAM A-R
+8;TEAM A-R (415);185;52659;PLAYER I1;Default;no;;TEAM I;TEAM A-R
+8;TEAM A-R (415);186;52660;PLAYER I2;Default;no;;TEAM I;TEAM A-R
+8;TEAM A-R (415);187;52661;PLAYER I3;Default;no;;TEAM I;TEAM A-R
+8;TEAM A-R (415);188;52662;PLAYER I4;Default;no;;TEAM I;TEAM A-R
+8;TEAM A-R (415);189;52663;PLAYER I5;Default;no;;TEAM I;TEAM A-R
+8;TEAM A-R (415);190;52664;PLAYER I6;Default;no;;TEAM I;TEAM A-R
+8;TEAM A-R (415);191;52665;PLAYER I7;Default;no;;TEAM I;TEAM A-R
+8;TEAM A-R (415);192;52666;PLAYER I8;Default;no;;TEAM I;TEAM A-R
+8;TEAM A-R (415);193;52667;PLAYER I9;Default;no;;TEAM I;TEAM A-R
+8;TEAM A-R (415);194;52668;PLAYER I10;Default;no;;TEAM I;TEAM A-R
+8;TEAM A-R (415);195;52669;PLAYER I11;Default;no;;TEAM I;TEAM A-R
+8;TEAM A-R (415);196;52670;PLAYER I12;Default;no;;TEAM I;TEAM A-R
+8;TEAM A-R (415);197;52671;PLAYER I13;Default;no;;TEAM I;TEAM A-R
+8;TEAM A-R (415);198;52672;PLAYER I14;Default;no;;TEAM I;TEAM A-R
+8;TEAM A-R (415);199;52673;PLAYER I15;Default;no;;TEAM I;TEAM A-R
+8;TEAM A-R (415);200;52674;PLAYER I16;Default;no;;TEAM I;TEAM A-R
+8;TEAM A-R (415);201;52675;PLAYER I17;Default;no;;TEAM I;TEAM A-R
+8;TEAM A-R (415);202;52676;PLAYER I18;Default;no;;TEAM I;TEAM A-R
+8;TEAM A-R (415);203;52677;PLAYER I19;Default;no;;TEAM I;TEAM A-R
+8;TEAM A-R (415);204;52678;PLAYER I20;Default;no;;TEAM I;TEAM A-R
+8;TEAM A-R (415);205;52679;PLAYER I21;Default;no;;TEAM I;TEAM A-R
+8;TEAM A-R (415);206;52680;PLAYER I22;Default;no;;TEAM I;TEAM A-R
+8;TEAM A-R (415);207;52681;PLAYER I23;Default;no;;TEAM I;TEAM A-R
+8;TEAM A-R (415);208;52682;PLAYER J1;Default;no;;TEAM J;TEAM A-R
+8;TEAM A-R (415);209;52683;PLAYER J2;Default;no;;TEAM J;TEAM A-R
+8;TEAM A-R (415);210;52684;PLAYER J3;Default;no;;TEAM J;TEAM A-R
+8;TEAM A-R (415);211;52685;PLAYER J4;Default;no;;TEAM J;TEAM A-R
+8;TEAM A-R (415);212;52686;PLAYER J5;Default;no;;TEAM J;TEAM A-R
+8;TEAM A-R (415);213;52687;PLAYER J6;Default;no;;TEAM J;TEAM A-R
+8;TEAM A-R (415);214;52688;PLAYER J7;Default;no;;TEAM J;TEAM A-R
+8;TEAM A-R (415);215;52689;PLAYER J8;Default;no;;TEAM J;TEAM A-R
+8;TEAM A-R (415);216;52690;PLAYER J9;Default;no;;TEAM J;TEAM A-R
+8;TEAM A-R (415);217;52691;PLAYER J10;Default;no;;TEAM J;TEAM A-R
+8;TEAM A-R (415);218;52692;PLAYER J11;Default;no;;TEAM J;TEAM A-R
+8;TEAM A-R (415);219;52693;PLAYER J12;Default;no;;TEAM J;TEAM A-R
+8;TEAM A-R (415);220;52694;PLAYER J13;Default;no;;TEAM J;TEAM A-R
+8;TEAM A-R (415);221;52695;PLAYER J14;Default;no;;TEAM J;TEAM A-R
+8;TEAM A-R (415);222;52696;PLAYER J15;Default;no;;TEAM J;TEAM A-R
+8;TEAM A-R (415);223;52697;PLAYER J16;Default;no;;TEAM J;TEAM A-R
+8;TEAM A-R (415);224;52698;PLAYER J17;Default;no;;TEAM J;TEAM A-R
+8;TEAM A-R (415);225;52699;PLAYER J18;Default;no;;TEAM J;TEAM A-R
+8;TEAM A-R (415);226;52700;PLAYER J19;Default;no;;TEAM J;TEAM A-R
+8;TEAM A-R (415);227;52701;PLAYER J20;Default;no;;TEAM J;TEAM A-R
+8;TEAM A-R (415);228;52702;PLAYER J21;Default;no;;TEAM J;TEAM A-R
+8;TEAM A-R (415);229;52703;PLAYER J22;Default;no;;TEAM J;TEAM A-R
+8;TEAM A-R (415);230;52704;PLAYER J23;Default;no;;TEAM J;TEAM A-R
+8;TEAM A-R (415);231;52705;PLAYER K1;Default;no;;TEAM K;TEAM A-R
+8;TEAM A-R (415);232;52706;PLAYER K2;Default;no;;TEAM K;TEAM A-R
+8;TEAM A-R (415);233;52707;PLAYER K3;Default;no;;TEAM K;TEAM A-R
+8;TEAM A-R (415);234;52708;PLAYER K4;Default;no;;TEAM K;TEAM A-R
+8;TEAM A-R (415);235;52709;PLAYER K5;Default;no;;TEAM K;TEAM A-R
+8;TEAM A-R (415);236;52710;PLAYER K6;Default;no;;TEAM K;TEAM A-R
+8;TEAM A-R (415);237;52711;PLAYER K7;Default;no;;TEAM K;TEAM A-R
+8;TEAM A-R (415);238;52712;PLAYER K8;Default;no;;TEAM K;TEAM A-R
+8;TEAM A-R (415);239;52713;PLAYER K9;Default;no;;TEAM K;TEAM A-R
+8;TEAM A-R (415);240;52714;PLAYER K10;Default;no;;TEAM K;TEAM A-R
+8;TEAM A-R (415);241;52715;PLAYER K11;Default;no;;TEAM K;TEAM A-R
+8;TEAM A-R (415);242;52716;PLAYER K12;Default;no;;TEAM K;TEAM A-R
+8;TEAM A-R (415);243;52717;PLAYER K13;Default;no;;TEAM K;TEAM A-R
+8;TEAM A-R (415);244;52718;PLAYER K14;Default;no;;TEAM K;TEAM A-R
+8;TEAM A-R (415);245;52719;PLAYER K15;Default;no;;TEAM K;TEAM A-R
+8;TEAM A-R (415);246;52720;PLAYER K16;Default;no;;TEAM K;TEAM A-R
+8;TEAM A-R (415);247;52721;PLAYER K17;Default;no;;TEAM K;TEAM A-R
+8;TEAM A-R (415);248;52722;PLAYER K18;Default;no;;TEAM K;TEAM A-R
+8;TEAM A-R (415);249;52723;PLAYER K19;Default;no;;TEAM K;TEAM A-R
+8;TEAM A-R (415);250;52724;PLAYER K20;Default;no;;TEAM K;TEAM A-R
+8;TEAM A-R (415);251;52725;PLAYER K21;Default;no;;TEAM K;TEAM A-R
+8;TEAM A-R (415);252;52726;PLAYER K22;Default;no;;TEAM K;TEAM A-R
+8;TEAM A-R (415);253;52727;PLAYER K23;Default;no;;TEAM K;TEAM A-R
+8;TEAM A-R (415);254;52728;PLAYER L1;Default;no;;TEAM L;TEAM A-R
+8;TEAM A-R (415);255;52729;PLAYER L2;Default;no;;TEAM L;TEAM A-R
+8;TEAM A-R (415);256;52730;PLAYER L3;Default;no;;TEAM L;TEAM A-R
+8;TEAM A-R (415);257;52731;PLAYER L4;Default;no;;TEAM L;TEAM A-R
+8;TEAM A-R (415);258;52732;PLAYER L5;Default;no;;TEAM L;TEAM A-R
+8;TEAM A-R (415);259;52733;PLAYER L6;Default;no;;TEAM L;TEAM A-R
+8;TEAM A-R (415);260;52734;PLAYER L7;Default;no;;TEAM L;TEAM A-R
+8;TEAM A-R (415);261;52735;PLAYER L8;Default;no;;TEAM L;TEAM A-R
+8;TEAM A-R (415);262;52736;PLAYER L9;Default;no;;TEAM L;TEAM A-R
+8;TEAM A-R (415);263;52737;PLAYER L10;Default;no;;TEAM L;TEAM A-R
+8;TEAM A-R (415);264;52738;PLAYER L11;Default;no;;TEAM L;TEAM A-R
+8;TEAM A-R (415);265;52739;PLAYER L12;Default;no;;TEAM L;TEAM A-R
+8;TEAM A-R (415);266;52740;PLAYER L13;Default;no;;TEAM L;TEAM A-R
+8;TEAM A-R (415);267;52741;PLAYER L14;Default;no;;TEAM L;TEAM A-R
+8;TEAM A-R (415);268;52742;PLAYER L15;Default;no;;TEAM L;TEAM A-R
+8;TEAM A-R (415);269;52743;PLAYER L16;Default;no;;TEAM L;TEAM A-R
+8;TEAM A-R (415);270;52744;PLAYER L17;Default;no;;TEAM L;TEAM A-R
+8;TEAM A-R (415);271;52745;PLAYER L18;Default;no;;TEAM L;TEAM A-R
+8;TEAM A-R (415);272;52746;PLAYER L19;Default;no;;TEAM L;TEAM A-R
+8;TEAM A-R (415);273;52747;PLAYER L20;Default;no;;TEAM L;TEAM A-R
+8;TEAM A-R (415);274;52748;PLAYER L21;Default;no;;TEAM L;TEAM A-R
+8;TEAM A-R (415);275;52749;PLAYER L22;Default;no;;TEAM L;TEAM A-R
+8;TEAM A-R (415);276;52750;PLAYER L23;Default;no;;TEAM L;TEAM A-R
+8;TEAM A-R (415);277;52751;PLAYER M1;Default;no;;TEAM M;TEAM A-R
+8;TEAM A-R (415);278;52752;PLAYER M2;Default;no;;TEAM M;TEAM A-R
+8;TEAM A-R (415);279;52753;PLAYER M3;Default;no;;TEAM M;TEAM A-R
+8;TEAM A-R (415);280;52754;PLAYER M4;Default;no;;TEAM M;TEAM A-R
+8;TEAM A-R (415);281;52755;PLAYER M5;Default;no;;TEAM M;TEAM A-R
+8;TEAM A-R (415);282;52756;PLAYER M6;Default;no;;TEAM M;TEAM A-R
+8;TEAM A-R (415);283;52757;PLAYER M7;Default;no;;TEAM M;TEAM A-R
+8;TEAM A-R (415);284;52758;PLAYER M8;Default;no;;TEAM M;TEAM A-R
+8;TEAM A-R (415);285;52759;PLAYER M9;Default;no;;TEAM M;TEAM A-R
+8;TEAM A-R (415);286;52760;PLAYER M10;Default;no;;TEAM M;TEAM A-R
+8;TEAM A-R (415);287;52761;PLAYER M11;Default;no;;TEAM M;TEAM A-R
+8;TEAM A-R (415);288;52762;PLAYER M12;Default;no;;TEAM M;TEAM A-R
+8;TEAM A-R (415);289;52763;PLAYER M13;Default;no;;TEAM M;TEAM A-R
+8;TEAM A-R (415);290;52764;PLAYER M14;Default;no;;TEAM M;TEAM A-R
+8;TEAM A-R (415);291;52765;PLAYER M15;Default;no;;TEAM M;TEAM A-R
+8;TEAM A-R (415);292;52766;PLAYER M16;Default;no;;TEAM M;TEAM A-R
+8;TEAM A-R (415);293;52767;PLAYER M17;Default;no;;TEAM M;TEAM A-R
+8;TEAM A-R (415);294;52768;PLAYER M18;Default;no;;TEAM M;TEAM A-R
+8;TEAM A-R (415);295;52769;PLAYER M19;Default;no;;TEAM M;TEAM A-R
+8;TEAM A-R (415);296;52770;PLAYER M20;Default;no;;TEAM M;TEAM A-R
+8;TEAM A-R (415);297;52771;PLAYER M21;Default;no;;TEAM M;TEAM A-R
+8;TEAM A-R (415);298;52772;PLAYER M22;Default;no;;TEAM M;TEAM A-R
+8;TEAM A-R (415);299;52773;PLAYER M23;Default;no;;TEAM M;TEAM A-R
+8;TEAM A-R (415);300;52774;PLAYER N1;Default;no;;TEAM N;TEAM A-R
+8;TEAM A-R (415);301;52775;PLAYER N2;Default;no;;TEAM N;TEAM A-R
+8;TEAM A-R (415);302;52776;PLAYER N3;Default;no;;TEAM N;TEAM A-R
+8;TEAM A-R (415);303;52777;PLAYER N4;Default;no;;TEAM N;TEAM A-R
+8;TEAM A-R (415);304;52778;PLAYER N5;Default;no;;TEAM N;TEAM A-R
+8;TEAM A-R (415);305;52779;PLAYER N6;Default;no;;TEAM N;TEAM A-R
+8;TEAM A-R (415);306;52780;PLAYER N7;Default;no;;TEAM N;TEAM A-R
+8;TEAM A-R (415);307;52781;PLAYER N8;Default;no;;TEAM N;TEAM A-R
+8;TEAM A-R (415);308;52782;PLAYER N9;Default;no;;TEAM N;TEAM A-R
+8;TEAM A-R (415);309;52783;PLAYER N10;Default;no;;TEAM N;TEAM A-R
+8;TEAM A-R (415);310;52784;PLAYER N11;Default;no;;TEAM N;TEAM A-R
+8;TEAM A-R (415);311;52785;PLAYER N12;Default;no;;TEAM N;TEAM A-R
+8;TEAM A-R (415);312;52786;PLAYER N13;Default;no;;TEAM N;TEAM A-R
+8;TEAM A-R (415);313;52787;PLAYER N14;Default;no;;TEAM N;TEAM A-R
+8;TEAM A-R (415);314;52788;PLAYER N15;Default;no;;TEAM N;TEAM A-R
+8;TEAM A-R (415);315;52789;PLAYER N16;Default;no;;TEAM N;TEAM A-R
+8;TEAM A-R (415);316;52790;PLAYER N17;Default;no;;TEAM N;TEAM A-R
+8;TEAM A-R (415);317;52791;PLAYER N18;Default;no;;TEAM N;TEAM A-R
+8;TEAM A-R (415);318;52792;PLAYER N19;Default;no;;TEAM N;TEAM A-R
+8;TEAM A-R (415);319;52793;PLAYER N20;Default;no;;TEAM N;TEAM A-R
+8;TEAM A-R (415);320;52794;PLAYER N21;Default;no;;TEAM N;TEAM A-R
+8;TEAM A-R (415);321;52795;PLAYER N22;Default;no;;TEAM N;TEAM A-R
+8;TEAM A-R (415);322;52796;PLAYER N23;Default;no;;TEAM N;TEAM A-R
+8;TEAM A-R (415);323;52797;PLAYER O1;Default;no;;TEAM O;TEAM A-R
+8;TEAM A-R (415);324;52798;PLAYER O2;Default;no;;TEAM O;TEAM A-R
+8;TEAM A-R (415);325;52799;PLAYER O3;Default;no;;TEAM O;TEAM A-R
+8;TEAM A-R (415);326;52800;PLAYER O4;Default;no;;TEAM O;TEAM A-R
+8;TEAM A-R (415);327;52801;PLAYER O5;Default;no;;TEAM O;TEAM A-R
+8;TEAM A-R (415);328;52802;PLAYER O6;Default;no;;TEAM O;TEAM A-R
+8;TEAM A-R (415);329;52803;PLAYER O7;Default;no;;TEAM O;TEAM A-R
+8;TEAM A-R (415);330;52804;PLAYER O8;Default;no;;TEAM O;TEAM A-R
+8;TEAM A-R (415);331;52805;PLAYER O9;Default;no;;TEAM O;TEAM A-R
+8;TEAM A-R (415);332;52806;PLAYER O10;Default;no;;TEAM O;TEAM A-R
+8;TEAM A-R (415);333;52807;PLAYER O11;Default;no;;TEAM O;TEAM A-R
+8;TEAM A-R (415);334;52808;PLAYER O12;Default;no;;TEAM O;TEAM A-R
+8;TEAM A-R (415);335;52809;PLAYER O13;Default;no;;TEAM O;TEAM A-R
+8;TEAM A-R (415);336;52810;PLAYER O14;Default;no;;TEAM O;TEAM A-R
+8;TEAM A-R (415);337;52811;PLAYER O15;Default;no;;TEAM O;TEAM A-R
+8;TEAM A-R (415);338;52812;PLAYER O16;Default;no;;TEAM O;TEAM A-R
+8;TEAM A-R (415);339;52813;PLAYER O17;Default;no;;TEAM O;TEAM A-R
+8;TEAM A-R (415);340;52814;PLAYER O18;Default;no;;TEAM O;TEAM A-R
+8;TEAM A-R (415);341;52815;PLAYER O19;Default;no;;TEAM O;TEAM A-R
+8;TEAM A-R (415);342;52816;PLAYER O20;Default;no;;TEAM O;TEAM A-R
+8;TEAM A-R (415);343;52817;PLAYER O21;Default;no;;TEAM O;TEAM A-R
+8;TEAM A-R (415);344;52818;PLAYER O22;Default;no;;TEAM O;TEAM A-R
+8;TEAM A-R (415);345;52819;PLAYER O23;Default;no;;TEAM O;TEAM A-R
+8;TEAM A-R (415);346;52820;PLAYER P1;Default;no;;TEAM P;TEAM A-R
+8;TEAM A-R (415);347;52821;PLAYER P2;Default;no;;TEAM P;TEAM A-R
+8;TEAM A-R (415);348;52822;PLAYER P3;Default;no;;TEAM P;TEAM A-R
+8;TEAM A-R (415);349;52823;PLAYER P4;Default;no;;TEAM P;TEAM A-R
+8;TEAM A-R (415);350;52824;PLAYER P5;Default;no;;TEAM P;TEAM A-R
+8;TEAM A-R (415);351;52825;PLAYER P6;Default;no;;TEAM P;TEAM A-R
+8;TEAM A-R (415);352;52826;PLAYER P7;Default;no;;TEAM P;TEAM A-R
+8;TEAM A-R (415);353;52827;PLAYER P8;Default;no;;TEAM P;TEAM A-R
+8;TEAM A-R (415);354;52828;PLAYER P9;Default;no;;TEAM P;TEAM A-R
+8;TEAM A-R (415);355;52829;PLAYER P10;Default;no;;TEAM P;TEAM A-R
+8;TEAM A-R (415);356;52830;PLAYER P11;Default;no;;TEAM P;TEAM A-R
+8;TEAM A-R (415);357;52831;PLAYER P12;Default;no;;TEAM P;TEAM A-R
+8;TEAM A-R (415);358;52832;PLAYER P13;Default;no;;TEAM P;TEAM A-R
+8;TEAM A-R (415);359;52833;PLAYER P14;Default;no;;TEAM P;TEAM A-R
+8;TEAM A-R (415);360;52834;PLAYER P15;Default;no;;TEAM P;TEAM A-R
+8;TEAM A-R (415);361;52835;PLAYER P16;Default;no;;TEAM P;TEAM A-R
+8;TEAM A-R (415);362;52836;PLAYER P17;Default;no;;TEAM P;TEAM A-R
+8;TEAM A-R (415);363;52837;PLAYER P18;Default;no;;TEAM P;TEAM A-R
+8;TEAM A-R (415);364;52838;PLAYER P19;Default;no;;TEAM P;TEAM A-R
+8;TEAM A-R (415);365;52839;PLAYER P20;Default;no;;TEAM P;TEAM A-R
+8;TEAM A-R (415);366;52840;PLAYER P21;Default;no;;TEAM P;TEAM A-R
+8;TEAM A-R (415);367;52841;PLAYER P22;Default;no;;TEAM P;TEAM A-R
+8;TEAM A-R (415);368;52842;PLAYER P23;Default;no;;TEAM P;TEAM A-R
+8;TEAM A-R (415);369;52843;PLAYER Q1;Default;no;;TEAM Q;TEAM A-R
+8;TEAM A-R (415);370;52844;PLAYER Q2;Default;no;;TEAM Q;TEAM A-R
+8;TEAM A-R (415);371;52845;PLAYER Q3;Default;no;;TEAM Q;TEAM A-R
+8;TEAM A-R (415);372;52846;PLAYER Q4;Default;no;;TEAM Q;TEAM A-R
+8;TEAM A-R (415);373;52847;PLAYER Q5;Default;no;;TEAM Q;TEAM A-R
+8;TEAM A-R (415);374;52848;PLAYER Q6;Default;no;;TEAM Q;TEAM A-R
+8;TEAM A-R (415);375;52849;PLAYER Q7;Default;no;;TEAM Q;TEAM A-R
+8;TEAM A-R (415);376;52850;PLAYER Q8;Default;no;;TEAM Q;TEAM A-R
+8;TEAM A-R (415);377;52851;PLAYER Q9;Default;no;;TEAM Q;TEAM A-R
+8;TEAM A-R (415);378;52852;PLAYER Q10;Default;no;;TEAM Q;TEAM A-R
+8;TEAM A-R (415);379;52853;PLAYER Q11;Default;no;;TEAM Q;TEAM A-R
+8;TEAM A-R (415);380;52854;PLAYER Q12;Default;no;;TEAM Q;TEAM A-R
+8;TEAM A-R (415);381;52855;PLAYER Q13;Default;no;;TEAM Q;TEAM A-R
+8;TEAM A-R (415);382;52856;PLAYER Q14;Default;no;;TEAM Q;TEAM A-R
+8;TEAM A-R (415);383;52857;PLAYER Q15;Default;no;;TEAM Q;TEAM A-R
+8;TEAM A-R (415);384;52858;PLAYER Q16;Default;no;;TEAM Q;TEAM A-R
+8;TEAM A-R (415);385;52859;PLAYER Q17;Default;no;;TEAM Q;TEAM A-R
+8;TEAM A-R (415);386;52860;PLAYER Q18;Default;no;;TEAM Q;TEAM A-R
+8;TEAM A-R (415);387;52861;PLAYER Q19;Default;no;;TEAM Q;TEAM A-R
+8;TEAM A-R (415);388;52862;PLAYER Q20;Default;no;;TEAM Q;TEAM A-R
+8;TEAM A-R (415);389;52863;PLAYER Q21;Default;no;;TEAM Q;TEAM A-R
+8;TEAM A-R (415);390;52864;PLAYER Q22;Default;no;;TEAM Q;TEAM A-R
+8;TEAM A-R (415);391;52865;PLAYER Q23;Default;no;;TEAM Q;TEAM A-R
+8;TEAM A-R (415);392;52866;PLAYER R1;Default;no;;TEAM R;TEAM A-R
+8;TEAM A-R (415);393;52867;PLAYER R2;Default;no;;TEAM R;TEAM A-R
+8;TEAM A-R (415);394;52868;PLAYER R3;Default;no;;TEAM R;TEAM A-R
+8;TEAM A-R (415);395;52869;PLAYER R4;Default;no;;TEAM R;TEAM A-R
+8;TEAM A-R (415);396;52870;PLAYER R5;Default;no;;TEAM R;TEAM A-R
+8;TEAM A-R (415);397;52871;PLAYER R6;Default;no;;TEAM R;TEAM A-R
+8;TEAM A-R (415);398;52872;PLAYER R7;Default;no;;TEAM R;TEAM A-R
+8;TEAM A-R (415);399;52873;PLAYER R8;Default;no;;TEAM R;TEAM A-R
+8;TEAM A-R (415);400;52874;PLAYER R9;Default;no;;TEAM R;TEAM A-R
+8;TEAM A-R (415);401;52875;PLAYER R10;Default;no;;TEAM R;TEAM A-R
+8;TEAM A-R (415);402;52876;PLAYER R11;Default;no;;TEAM R;TEAM A-R
+8;TEAM A-R (415);403;52877;PLAYER R12;Default;no;;TEAM R;TEAM A-R
+8;TEAM A-R (415);404;52878;PLAYER R13;Default;no;;TEAM R;TEAM A-R
+8;TEAM A-R (415);405;52879;PLAYER R14;Default;no;;TEAM R;TEAM A-R
+8;TEAM A-R (415);406;52880;PLAYER R15;Default;no;;TEAM R;TEAM A-R
+8;TEAM A-R (415);407;52881;PLAYER R16;Default;no;;TEAM R;TEAM A-R
+8;TEAM A-R (415);408;52882;PLAYER R17;Default;no;;TEAM R;TEAM A-R
+8;TEAM A-R (415);409;52883;PLAYER R18;Default;no;;TEAM R;TEAM A-R
+8;TEAM A-R (415);410;52884;PLAYER R19;Default;no;;TEAM R;TEAM A-R
+8;TEAM A-R (415);411;52885;PLAYER R20;Default;no;;TEAM R;TEAM A-R
+8;TEAM A-R (415);412;52886;PLAYER R21;Default;no;;TEAM R;TEAM A-R
+8;TEAM A-R (415);413;52887;PLAYER R22;Default;no;;TEAM R;TEAM A-R
+8;TEAM A-R (415);414;52888;PLAYER R23;Default;no;;TEAM R;TEAM A-R
+9;Japan Special (35);0;221;NARAZAKI;Special;no;;JAPAN;seleccion
+9;Japan Special (35);1;135;NAKAZAWA;Special;no;;JAPAN;seleccion
+9;Japan Special (35);2;320;TULIO;Special;no;;JAPAN;seleccion
+9;Japan Special (35);3;15267;UCHIDA;Special;no;;JAPAN;seleccion
+9;Japan Special (35);4;329;KOMANO;Special;no;;JAPAN;seleccion
+9;Japan Special (35);5;3305;HASEBE;Special;no;;JAPAN;seleccion
+9;Japan Special (35);6;250;ENDO;Special;no;;JAPAN;seleccion
+9;Japan Special (35);7;163;NAKAMURA;Special;no;;"JAPAN; CELTIC FC";seleccion
+9;Japan Special (35);8;558;MATSUI;Special;no;;"JAPAN; A.S. SAINT-ETIENNE";seleccion
+9;Japan Special (35);9;277;OKUBO;Special;no;;JAPAN;seleccion
+9;Japan Special (35);10;632;TAMADA;Special;no;;JAPAN;seleccion
+9;Japan Special (35);11;155;KAWAGUCHI;Special;no;;JAPAN;seleccion
+9;Japan Special (35);12;2489;KAWASHIMA;Special;no;;JAPAN;seleccion
+9;Japan Special (35);13;72;ABE;Special;no;;JAPAN;seleccion
+9;Japan Special (35);14;15814;NAGATOMO;Special;no;;JAPAN;seleccion
+9;Japan Special (35);15;65;SUZUKI;Special;no;;JAPAN;seleccion
+9;Japan Special (35);16;3275;KONNO;Special;no;;JAPAN;seleccion
+9;Japan Special (35);17;15310;YASUDA;Special;no;;JAPAN;seleccion
+9;Japan Special (35);18;5305;K. NAKAMURA;Special;no;;JAPAN;seleccion
+9;Japan Special (35);19;9;YAMASE;Special;no;;JAPAN;seleccion
+9;Japan Special (35);20;3310;HANYU;Special;no;;JAPAN;seleccion
+9;Japan Special (35);21;15000;TASHIRO;Special;no;;JAPAN;seleccion
+9;Japan Special (35);22;5232;MAKI;Special;no;;JAPAN;seleccion
+9;Japan Special (35);23;11010;MIZUMOTO;Special;no;;JAPAN;Japan
+9;Japan Special (35);24;442;TERADA;Special;no;;JAPAN;Japan
+9;Japan Special (35);25;3391;IGAWA;Special;no;;JAPAN;Japan
+9;Japan Special (35);26;11004;IWAMASA;Special;no;;JAPAN;Japan
+9;Japan Special (35);27;2490;TAKAGI;Special;no;;JAPAN;Japan
+9;Japan Special (35);28;658;HASHIMOTO;Special;no;;JAPAN;Japan
+9;Japan Special (35);29;15320;KAGAWA;Special;no;;JAPAN;Japan
+9;Japan Special (35);30;3313;YAMAGISHI;Special;no;;JAPAN;Japan
+9;Japan Special (35);31;11;BANDO;Special;no;;JAPAN;Japan
+9;Japan Special (35);32;5236;YANO;Special;no;;JAPAN;Japan
+9;Japan Special (35);33;220;MAEDA;Special;no;;JAPAN;Japan
+9;Japan Special (35);34;209;TAKAHARA;Special;no;;JAPAN;Japan
+10;equipos auxiliares y selecciones ocultas (293);0;98468;LACHO;Default;si;;TRAINING1;otros/training
+10;equipos auxiliares y selecciones ocultas (293);1;71871;MANERAZ;Default;si;;TRAINING1;otros/training
+10;equipos auxiliares y selecciones ocultas (293);2;98473;KALON;Default;si;;TRAINING1;otros/training
+10;equipos auxiliares y selecciones ocultas (293);3;98489;MARM ALESA;Default;si;;TRAINING1;otros/training
+10;equipos auxiliares y selecciones ocultas (293);4;98471;YAGA ATLA;Default;si;;TRAINING1;otros/training
+10;equipos auxiliares y selecciones ocultas (293);5;98491;ALEZ MARACAL;Default;si;;TRAINING1;otros/training
+10;equipos auxiliares y selecciones ocultas (293);6;98493;FARSAIDO;Default;si;;TRAINING1;otros/training
+10;equipos auxiliares y selecciones ocultas (293);7;98495;MERDOLTA;Default;si;;TRAINING1;otros/training
+10;equipos auxiliares y selecciones ocultas (293);8;98492;GILDINGUA;Default;si;;TRAINING1;otros/training
+10;equipos auxiliares y selecciones ocultas (293);9;98508;FARAIO;Default;si;;TRAINING1;otros/training
+10;equipos auxiliares y selecciones ocultas (293);10;100998;MARIDIO;Default;si;base 35462 MANUCHO;TRAINING1;otros/training
+10;equipos auxiliares y selecciones ocultas (293);11;98505;NUMAO;Default;si;;TRAINING1;otros/training
+10;equipos auxiliares y selecciones ocultas (293);12;98472;JUNGUA;Default;si;;TRAINING1;otros/training
+10;equipos auxiliares y selecciones ocultas (293);13;103271;BEIBAI;Default;si;;TRAINING1;otros/training
+10;equipos auxiliares y selecciones ocultas (293);14;100216;MARCON;Default;si;;TRAINING1;otros/training
+10;equipos auxiliares y selecciones ocultas (293);15;98510;MARNOLO;Default;si;;TRAINING1;otros/training
+10;equipos auxiliares y selecciones ocultas (293);16;98498;ZE CALRAN;Default;si;;TRAINING1;otros/training
+10;equipos auxiliares y selecciones ocultas (293);17;98507;ERIGUAN;Default;si;;TRAINING1;otros/training
+10;equipos auxiliares y selecciones ocultas (293);18;103272;KELKYOLON;Default;si;;TRAINING2;otros/training
+10;equipos auxiliares y selecciones ocultas (293);19;68598;BALT;Default;si;base 3062 BALDE;TRAINING2;otros/training
+10;equipos auxiliares y selecciones ocultas (293);20;97934;KAWALAWALI;Default;si;;TRAINING2;otros/training
+10;equipos auxiliares y selecciones ocultas (293);21;69850;JORRI;Default;si;;TRAINING2;otros/training
+10;equipos auxiliares y selecciones ocultas (293);22;100391;AINCARINS;Default;si;;TRAINING2;otros/training
+10;equipos auxiliares y selecciones ocultas (293);23;103274;MOLSSAYBA;Default;si;;TRAINING2;otros/training
+10;equipos auxiliares y selecciones ocultas (293);24;103275;KALTONSING;Default;si;;TRAINING2;otros/training
+10;equipos auxiliares y selecciones ocultas (293);25;103276;COMUNE;Default;si;;TRAINING2;otros/training
+10;equipos auxiliares y selecciones ocultas (293);26;67618;FEILTURO;Default;si;base 2082 FEINDOUNO;TRAINING2;otros/training
+10;equipos auxiliares y selecciones ocultas (293);27;97668;I. BANGUA;Default;si;base 32132 BANGOURA;TRAINING2;otros/training
+10;equipos auxiliares y selecciones ocultas (293);28;97981;YOOCAN;Default;si;base 32445 YOULA;TRAINING2;otros/training
+10;equipos auxiliares y selecciones ocultas (293);29;103277;DERALCA;Default;si;;TRAINING2;otros/training
+10;equipos auxiliares y selecciones ocultas (293);30;98118;ZALOOM;Default;si;base 32582 ZAYATTE;TRAINING2;otros/training
+10;equipos auxiliares y selecciones ocultas (293);31;102604;MALMAGER;Default;si;;TRAINING2;otros/training
+10;equipos auxiliares y selecciones ocultas (293);32;103278;MORGSILAH;Default;si;;TRAINING2;otros/training
+10;equipos auxiliares y selecciones ocultas (293);33;103279;SRQUI;Default;si;;TRAINING2;otros/training
+10;equipos auxiliares y selecciones ocultas (293);34;73284;MAGIPOLE;Default;si;base 7748 MANSARE;TRAINING2;otros/training
+10;equipos auxiliares y selecciones ocultas (293);35;103280;KAMOLOSILAH;Default;si;base 37744 K. CISSE;TRAINING2;otros/training
+10;equipos auxiliares y selecciones ocultas (293);36;103281;MALMASITON;Default;si;;TRAINING3;otros/training
+10;equipos auxiliares y selecciones ocultas (293);37;69837;COUINAMI;Default;si;base 4301 COULIBALY;TRAINING3;otros/training
+10;equipos auxiliares y selecciones ocultas (293);38;73218;KASOUTA;Default;si;base 7682 KANTÉ;TRAINING3;otros/training
+10;equipos auxiliares y selecciones ocultas (293);39;71009;DELAZTEM;Default;si;base 5473 DIAMOUTENE;TRAINING3;otros/training
+10;equipos auxiliares y selecciones ocultas (293);40;103282;ARMOSITON;Default;si;base 37746 A. SIDIBE;TRAINING3;otros/training
+10;equipos auxiliares y selecciones ocultas (293);41;69840;KELSA;Default;si;base 4304 KEITA;TRAINING3;otros/training
+10;equipos auxiliares y selecciones ocultas (293);42;69822;DERROW;Default;si;base 4286 M. DIARRA;TRAINING3;otros/training
+10;equipos auxiliares y selecciones ocultas (293);43;103283;BALHATORE;Default;si;;TRAINING3;otros/training
+10;equipos auxiliares y selecciones ocultas (293);44;103284;SLOMDENGA;Default;si;;TRAINING3;otros/training
+10;equipos auxiliares y selecciones ocultas (293);45;101935;DOTOYRAN;Default;si;;TRAINING3;otros/training
+10;equipos auxiliares y selecciones ocultas (293);46;67477;KANON;Default;si;base 1941 KANOUTE;TRAINING3;otros/training
+10;equipos auxiliares y selecciones ocultas (293);47;103285;SMILADERANTE;Default;si;;TRAINING3;otros/training
+10;equipos auxiliares y selecciones ocultas (293);48;73147;TOBEHONE;Default;si;base 7611 SAMMY TRAORÉ;TRAINING3;otros/training
+10;equipos auxiliares y selecciones ocultas (293);49;100870;TUNDULIN;Default;si;;TRAINING3;otros/training
+10;equipos auxiliares y selecciones ocultas (293);50;74656;SITAVEN;Default;si;;TRAINING3;otros/training
+10;equipos auxiliares y selecciones ocultas (293);51;71057;SIROTTO;Default;si;base 5521 SISSOKO;TRAINING3;otros/training
+10;equipos auxiliares y selecciones ocultas (293);52;103286;MARCOSITON;Default;si;base 37750 M. SIDIBE;TRAINING3;otros/training
+10;equipos auxiliares y selecciones ocultas (293);53;95847;DIABLO;Default;si;base 30311 MAMADOU DIALLO;TRAINING3;otros/training
+10;equipos auxiliares y selecciones ocultas (293);54;66937;FLOMI;Default;si;;TRAINING4;otros/training
+10;equipos auxiliares y selecciones ocultas (293);55;68240;OURADO;Default;si;base 2704 OUADDOU;TRAINING4;otros/training
+10;equipos auxiliares y selecciones ocultas (293);56;103235;ERBEILL;Default;si;base 37699 ERBATI;TRAINING4;otros/training
+10;equipos auxiliares y selecciones ocultas (293);57;97564;CHRONTIN;Default;si;base 32028 CHRÉTIEN;TRAINING4;otros/training
+10;equipos auxiliares y selecciones ocultas (293);58;69517;KADEU;Default;si;base 3981 EL KADDOURI;TRAINING4;otros/training
+10;equipos auxiliares y selecciones ocultas (293);59;102929;KARAUI;Default;si;;TRAINING4;otros/training
+10;equipos auxiliares y selecciones ocultas (293);60;72424;RUNNA;Default;si;;TRAINING4;otros/training
+10;equipos auxiliares y selecciones ocultas (293);61;103236;AMOURI;Default;si;;TRAINING4;otros/training
+10;equipos auxiliares y selecciones ocultas (293);62;71760;SEBEBRATY;Default;si;base 6224 SEKTIOUI;TRAINING4;otros/training
+10;equipos auxiliares y selecciones ocultas (293);63;73240;J. LIGGI;Default;si;base 7704 HADJI;TRAINING4;otros/training
+10;equipos auxiliares y selecciones ocultas (293);64;71336;CHARACK;Default;si;base 5800 CHAMAKH;TRAINING4;otros/training
+10;equipos auxiliares y selecciones ocultas (293);65;71328;LAWAZURI;Default;si;;TRAINING4;otros/training
+10;equipos auxiliares y selecciones ocultas (293);66;70388;KIRUKI;Default;si;;TRAINING4;otros/training
+10;equipos auxiliares y selecciones ocultas (293);67;71334;KHASVA;Default;si;base 5798 KHARJA;TRAINING4;otros/training
+10;equipos auxiliares y selecciones ocultas (293);68;72425;MOKOMORI;Default;si;;TRAINING4;otros/training
+10;equipos auxiliares y selecciones ocultas (293);69;70390;ALOTIOMANE;Default;si;;TRAINING4;otros/training
+10;equipos auxiliares y selecciones ocultas (293);70;97573;ZEROI;Default;si;base 32037 ZERKA;TRAINING4;otros/training
+10;equipos auxiliares y selecciones ocultas (293);71;101830;ESMOUROQUI;Default;si;base 36294 EL MOUBARKI;TRAINING4;otros/training
+10;equipos auxiliares y selecciones ocultas (293);72;68493;BARANOREZ;Default;si;;TRAINING5;otros/training
+10;equipos auxiliares y selecciones ocultas (293);73;98979;BENTARCAZ;Default;si;base 33443 BERNÁRDEZ;TRAINING5;otros/training
+10;equipos auxiliares y selecciones ocultas (293);74;98967;MAYL FEDELA;Default;si;base 33431 MAYNOR FIGUEROA;TRAINING5;otros/training
+10;equipos auxiliares y selecciones ocultas (293);75;98969;SELS MENTELA;Default;si;;TRAINING5;otros/training
+10;equipos auxiliares y selecciones ocultas (293);76;103445;IZTORE;Default;si;;TRAINING5;otros/training
+10;equipos auxiliares y selecciones ocultas (293);77;103446;HORGU TOZRA;Default;si;;TRAINING5;otros/training
+10;equipos auxiliares y selecciones ocultas (293);78;95982;QUERNA;Default;si;;TRAINING5;otros/training
+10;equipos auxiliares y selecciones ocultas (293);79;74870;EL ARMONDO;Default;si;;TRAINING5;otros/training
+10;equipos auxiliares y selecciones ocultas (293);80;74410;LENAJO;Default;si;;TRAINING5;otros/training
+10;equipos auxiliares y selecciones ocultas (293);81;74251;DANI ESRO;Default;si;base 8715 DAVID SUAZO;TRAINING5;otros/training
+10;equipos auxiliares y selecciones ocultas (293);82;103447;CORTANI;Default;si;;TRAINING5;otros/training
+10;equipos auxiliares y selecciones ocultas (293);83;103448;BOQUARI;Default;si;;TRAINING5;otros/training
+10;equipos auxiliares y selecciones ocultas (293);84;103490;VARLLADAD;Default;si;;TRAINING5;otros/training
+10;equipos auxiliares y selecciones ocultas (293);85;103444;CHULITOZ;Default;si;;TRAINING5;otros/training
+10;equipos auxiliares y selecciones ocultas (293);86;99034;OS GAREIA;Default;si;;TRAINING5;otros/training
+10;equipos auxiliares y selecciones ocultas (293);87;103491;CLOSCO;Default;si;;TRAINING5;otros/training
+10;equipos auxiliares y selecciones ocultas (293);88;103492;MAUROGUEILA;Default;si;;TRAINING5;otros/training
+10;equipos auxiliares y selecciones ocultas (293);89;98980;WEL PALIONZ;Default;si;base 33444 WILSON PALACIOS;TRAINING5;otros/training
+10;equipos auxiliares y selecciones ocultas (293);90;98977;IL GUERITO;Default;si;;TRAINING5;otros/training
+10;equipos auxiliares y selecciones ocultas (293);91;98983;EL MARQUALEZ;Default;si;;TRAINING5;otros/training
+10;equipos auxiliares y selecciones ocultas (293);92;99037;RAO NUGRE;Default;si;;TRAINING5;otros/training
+10;equipos auxiliares y selecciones ocultas (293);93;98981;TORQUELEZ;Default;si;;TRAINING5;otros/training
+10;equipos auxiliares y selecciones ocultas (293);94;103449;WAIR MATELAN;Default;si;;TRAINING5;otros/training
+10;equipos auxiliares y selecciones ocultas (293);95;96564;IKMINCE;Default;si;;TRAINING6;otros/training
+10;equipos auxiliares y selecciones ocultas (293);96;103501;MIKEHILLTAP;Default;si;;TRAINING6;otros/training
+10;equipos auxiliares y selecciones ocultas (293);97;96560;DIS LAWNECE;Default;si;;TRAINING6;otros/training
+10;equipos auxiliares y selecciones ocultas (293);98;103469;CUTABON;Default;si;;TRAINING6;otros/training
+10;equipos auxiliares y selecciones ocultas (293);99;103502;FAYSEAR;Default;si;;TRAINING6;otros/training
+10;equipos auxiliares y selecciones ocultas (293);100;98437;AULZE WETTY;Default;si;;TRAINING6;otros/training
+10;equipos auxiliares y selecciones ocultas (293);101;103472;HUSRAUM;Default;si;;TRAINING6;otros/training
+10;equipos auxiliares y selecciones ocultas (293);102;96561;C. ELPAWA;Default;si;base 31025 CARLOS EDWARDS;TRAINING6;otros/training
+10;equipos auxiliares y selecciones ocultas (293);103;102272;KILYDANON;Default;si;;TRAINING6;otros/training
+10;equipos auxiliares y selecciones ocultas (293);104;74580;JILBOHOU;Default;si;base 9044 KENWYNE JONES;TRAINING6;otros/training
+10;equipos auxiliares y selecciones ocultas (293);105;73480;SUBBERO JAY;Default;si;;TRAINING6;otros/training
+10;equipos auxiliares y selecciones ocultas (293);106;102299;MARKFELER;Default;si;;TRAINING6;otros/training
+10;equipos auxiliares y selecciones ocultas (293);107;101147;TELLOFARD;Default;si;;TRAINING6;otros/training
+10;equipos auxiliares y selecciones ocultas (293);108;101146;PITOCE;Default;si;;TRAINING6;otros/training
+10;equipos auxiliares y selecciones ocultas (293);109;96571;THEGADEUT;Default;si;;TRAINING6;otros/training
+10;equipos auxiliares y selecciones ocultas (293);110;96556;SINPOA;Default;si;;TRAINING6;otros/training
+10;equipos auxiliares y selecciones ocultas (293);111;67418;YORB;Default;si;base 1882 YORKE;TRAINING6;otros/training
+10;equipos auxiliares y selecciones ocultas (293);112;101825;RONDEAU;Default;si;;TRAINING6;otros/training
+10;equipos auxiliares y selecciones ocultas (293);113;103425;GANZALZA;Default;si;;TRAINING7;otros/training
+10;equipos auxiliares y selecciones ocultas (293);114;98997;ROI RANGUEZ;Default;si;;TRAINING7;otros/training
+10;equipos auxiliares y selecciones ocultas (293);115;103426;MEIQUIZ;Default;si;;TRAINING7;otros/training
+10;equipos auxiliares y selecciones ocultas (293);116;103427;HOREN;Default;si;;TRAINING7;otros/training
+10;equipos auxiliares y selecciones ocultas (293);117;99007;ROB ADARVEZ;Default;si;;TRAINING7;otros/training
+10;equipos auxiliares y selecciones ocultas (293);118;103428;ROI GARSAN;Default;si;;TRAINING7;otros/training
+10;equipos auxiliares y selecciones ocultas (293);119;103429;MORZCA;Default;si;;TRAINING7;otros/training
+10;equipos auxiliares y selecciones ocultas (293);120;103430;CARLEZ;Default;si;;TRAINING7;otros/training
+10;equipos auxiliares y selecciones ocultas (293);121;99010;JORGE VAIRA;Default;si;;TRAINING7;otros/training
+10;equipos auxiliares y selecciones ocultas (293);122;102001;MORAEZ;Default;si;;TRAINING7;otros/training
+10;equipos auxiliares y selecciones ocultas (293);123;103431;CABAIL;Default;si;;TRAINING7;otros/training
+10;equipos auxiliares y selecciones ocultas (293);124;98995;CAIL ARREZ;Default;si;;TRAINING7;otros/training
+10;equipos auxiliares y selecciones ocultas (293);125;103432;AZMOUR;Default;si;;TRAINING7;otros/training
+10;equipos auxiliares y selecciones ocultas (293);126;103433;RIZARSO;Default;si;;TRAINING7;otros/training
+10;equipos auxiliares y selecciones ocultas (293);127;103434;LIZQUE;Default;si;;TRAINING7;otros/training
+10;equipos auxiliares y selecciones ocultas (293);128;99011;RINGUE GURFEZ;Default;si;;TRAINING7;otros/training
+10;equipos auxiliares y selecciones ocultas (293);129;99013;CARREZ ARRENE;Default;si;;TRAINING7;otros/training
+10;equipos auxiliares y selecciones ocultas (293);130;103435;MAVELA MOGELO;Default;si;base 37899 M. MORENO;TRAINING7;otros/training
+10;equipos auxiliares y selecciones ocultas (293);131;99999;REYS VENT;Default;si;;TRAINING8;otros/training
+10;equipos auxiliares y selecciones ocultas (293);132;95671;NE;Default;si;;TRAINING8;otros/training
+10;equipos auxiliares y selecciones ocultas (293);133;95672;CHICHERYO;Default;si;;TRAINING8;otros/training
+10;equipos auxiliares y selecciones ocultas (293);134;95670;GALLEMILLA;Default;si;;TRAINING8;otros/training
+10;equipos auxiliares y selecciones ocultas (293);135;100002;ROGATO;Default;si;;TRAINING8;otros/training
+10;equipos auxiliares y selecciones ocultas (293);136;74830;MEI VETOLI;Default;si;;TRAINING8;otros/training
+10;equipos auxiliares y selecciones ocultas (293);137;95673;JARA;Default;si;;TRAINING8;otros/training
+10;equipos auxiliares y selecciones ocultas (293);138;95714;RICANTO HALIZ;Default;si;;TRAINING8;otros/training
+10;equipos auxiliares y selecciones ocultas (293);139;95711;ROJAID;Default;si;;TRAINING8;otros/training
+10;equipos auxiliares y selecciones ocultas (293);140;74485;AROMGA;Default;si;base 8949 ARANGO;TRAINING8;otros/training
+10;equipos auxiliares y selecciones ocultas (293);141;98991;JOAN MALLORQUA;Default;si;;TRAINING8;otros/training
+10;equipos auxiliares y selecciones ocultas (293);142;103436;LEI MORANO;Default;si;;TRAINING8;otros/training
+10;equipos auxiliares y selecciones ocultas (293);143;95710;VILNSA;Default;si;;TRAINING8;otros/training
+10;equipos auxiliares y selecciones ocultas (293);144;98992;GAVI SILQUE;Default;si;;TRAINING8;otros/training
+10;equipos auxiliares y selecciones ocultas (293);145;103437;RIVEICO;Default;si;;TRAINING8;otros/training
+10;equipos auxiliares y selecciones ocultas (293);146;103438;SERTOZ;Default;si;;TRAINING8;otros/training
+10;equipos auxiliares y selecciones ocultas (293);147;103439;GUETOR;Default;si;;TRAINING8;otros/training
+10;equipos auxiliares y selecciones ocultas (293);148;100008;ARZOLENGUA;Default;si;;TRAINING8;otros/training
+10;equipos auxiliares y selecciones ocultas (293);149;99053;AMTOR KAREF;Default;si;;TRAINING9;otros/training
+10;equipos auxiliares y selecciones ocultas (293);150;96537;A. MASTIQI;Default;si;;TRAINING9;otros/training
+10;equipos auxiliares y selecciones ocultas (293);151;96536;ANIMAN;Default;si;;TRAINING9;otros/training
+10;equipos auxiliares y selecciones ocultas (293);152;103303;MKHAILO FURTO;Default;si;;TRAINING9;otros/training
+10;equipos auxiliares y selecciones ocultas (293);153;96543;DOOZRI;Default;si;;TRAINING9;otros/training
+10;equipos auxiliares y selecciones ocultas (293);154;96544;MOHMOD JAI;Default;si;;TRAINING9;otros/training
+10;equipos auxiliares y selecciones ocultas (293);155;96545;HUKONMER;Default;si;;TRAINING9;otros/training
+10;equipos auxiliares y selecciones ocultas (293);156;96542;SALIK IGZA;Default;si;;TRAINING9;otros/training
+10;equipos auxiliares y selecciones ocultas (293);157;96546;SANMEI;Default;si;;TRAINING9;otros/training
+10;equipos auxiliares y selecciones ocultas (293);158;103304;ALDARASIK;Default;si;;TRAINING9;otros/training
+10;equipos auxiliares y selecciones ocultas (293);159;95744;A. RUBAIH;Default;si;;TRAINING9;otros/training
+10;equipos auxiliares y selecciones ocultas (293);160;103305;ALETAIBI;Default;si;;TRAINING9;otros/training
+10;equipos auxiliares y selecciones ocultas (293);161;96535;HURES RAPA;Default;si;;TRAINING9;otros/training
+10;equipos auxiliares y selecciones ocultas (293);162;99062;FOR AIKE;Default;si;;TRAINING9;otros/training
+10;equipos auxiliares y selecciones ocultas (293);163;103306;ALDARABEN;Default;si;;TRAINING9;otros/training
+10;equipos auxiliares y selecciones ocultas (293);164;96549;TAU YAJIF;Default;si;;TRAINING9;otros/training
+10;equipos auxiliares y selecciones ocultas (293);165;96547;HURES SALIK;Default;si;;TRAINING9;otros/training
+10;equipos auxiliares y selecciones ocultas (293);166;103307;FURTO ALE;Default;si;;TRAINING9;otros/training
+10;equipos auxiliares y selecciones ocultas (293);167;96031;NUE OBSI;Default;si;;TRAINING10;otros/training
+10;equipos auxiliares y selecciones ocultas (293);168;99856;HOSSANREYNA;Default;si;;TRAINING10;otros/training
+10;equipos auxiliares y selecciones ocultas (293);169;103308;GHODORE;Default;si;;TRAINING10;otros/training
+10;equipos auxiliares y selecciones ocultas (293);170;96036;AMEIK;Default;si;;TRAINING10;otros/training
+10;equipos auxiliares y selecciones ocultas (293);171;96035;BAUN NADAS;Default;si;;TRAINING10;otros/training
+10;equipos auxiliares y selecciones ocultas (293);172;96044;QUEM AMER;Default;si;;TRAINING10;otros/training
+10;equipos auxiliares y selecciones ocultas (293);173;96047;HANGAL;Default;si;;TRAINING10;otros/training
+10;equipos auxiliares y selecciones ocultas (293);174;96045;AJIN MANDIK;Default;si;;TRAINING10;otros/training
+10;equipos auxiliares y selecciones ocultas (293);175;96043;HAUN MOHMAD;Default;si;;TRAINING10;otros/training
+10;equipos auxiliares y selecciones ocultas (293);176;101254;JOKLI;Default;si;;TRAINING10;otros/training
+10;equipos auxiliares y selecciones ocultas (293);177;96050;YOUNAHS;Default;si;;TRAINING10;otros/training
+10;equipos auxiliares y selecciones ocultas (293);178;96032;AHMAD AN;Default;si;;TRAINING10;otros/training
+10;equipos auxiliares y selecciones ocultas (293);179;96825;KHAINT IDIOM;Default;si;;TRAINING10;otros/training
+10;equipos auxiliares y selecciones ocultas (293);180;99883;AGTHORAYK;Default;si;;TRAINING10;otros/training
+10;equipos auxiliares y selecciones ocultas (293);181;96046;SAI EDIR;Default;si;;TRAINING10;otros/training
+10;equipos auxiliares y selecciones ocultas (293);182;96807;ALINEATAS;Default;si;;TRAINING10;otros/training
+10;equipos auxiliares y selecciones ocultas (293);183;96041;N. SAGREM;Default;si;;TRAINING10;otros/training
+10;equipos auxiliares y selecciones ocultas (293);184;96052;A. KEMEJID;Default;si;;TRAINING10;otros/training
+10;equipos auxiliares y selecciones ocultas (293);185;96143;AN GEOLI;Default;si;;TRAINING11;otros/training
+10;equipos auxiliares y selecciones ocultas (293);186;97399;YOUF AED;Default;si;;TRAINING11;otros/training
+10;equipos auxiliares y selecciones ocultas (293);187;96148;NOBESHAR;Default;si;;TRAINING11;otros/training
+10;equipos auxiliares y selecciones ocultas (293);188;96149;YAIB AGMALLAH;Default;si;;TRAINING11;otros/training
+10;equipos auxiliares y selecciones ocultas (293);189;103331;SIHOL;Default;si;;TRAINING11;otros/training
+10;equipos auxiliares y selecciones ocultas (293);190;99817;ANHERGHA;Default;si;;TRAINING11;otros/training
+10;equipos auxiliares y selecciones ocultas (293);191;96153;AN TEND;Default;si;;TRAINING11;otros/training
+10;equipos auxiliares y selecciones ocultas (293);192;96161;AN KEDOU;Default;si;;TRAINING11;otros/training
+10;equipos auxiliares y selecciones ocultas (293);193;96158;JESMAHN;Default;si;;TRAINING11;otros/training
+10;equipos auxiliares y selecciones ocultas (293);194;99095;JIGLLA;Default;si;;TRAINING11;otros/training
+10;equipos auxiliares y selecciones ocultas (293);195;96160;AN MEMUT;Default;si;;TRAINING11;otros/training
+10;equipos auxiliares y selecciones ocultas (293);196;96144;AN BANDOI;Default;si;;TRAINING11;otros/training
+10;equipos auxiliares y selecciones ocultas (293);197;97124;AN BUTADAN;Default;si;;TRAINING11;otros/training
+10;equipos auxiliares y selecciones ocultas (293);198;96147;KHANIS;Default;si;;TRAINING11;otros/training
+10;equipos auxiliares y selecciones ocultas (293);199;97398;SHORAYON;Default;si;;TRAINING11;otros/training
+10;equipos auxiliares y selecciones ocultas (293);200;99810;ALE SHERMA;Default;si;;TRAINING11;otros/training
+10;equipos auxiliares y selecciones ocultas (293);201;103332;ARAHMED;Default;si;;TRAINING11;otros/training
+10;equipos auxiliares y selecciones ocultas (293);202;99133;ALI AGOUNI;Default;si;;TRAINING11;otros/training
+10;equipos auxiliares y selecciones ocultas (293);203;103333;RIN MIKLAN;Default;si;;TRAINING12;otros/training
+10;equipos auxiliares y selecciones ocultas (293);204;99071;J H CHO;Default;si;;TRAINING12;otros/training
+10;equipos auxiliares y selecciones ocultas (293);205;103334;RIN JINYOO;Default;si;;TRAINING12;otros/training
+10;equipos auxiliares y selecciones ocultas (293);206;96357;C C SO;Default;si;;TRAINING12;otros/training
+10;equipos auxiliares y selecciones ocultas (293);207;96366;K S JI;Default;si;;TRAINING12;otros/training
+10;equipos auxiliares y selecciones ocultas (293);208;68994;D H AN;Default;si;;TRAINING12;otros/training
+10;equipos auxiliares y selecciones ocultas (293);209;96354;H C HAN;Default;si;;TRAINING12;otros/training
+10;equipos auxiliares y selecciones ocultas (293);210;96358;K H RI;Default;si;;TRAINING12;otros/training
+10;equipos auxiliares y selecciones ocultas (293);211;76626;RIK YOONBO;Default;si;;TRAINING12;otros/training
+10;equipos auxiliares y selecciones ocultas (293);212;80824;TIL TAIGA;Default;si;;TRAINING12;otros/training
+10;equipos auxiliares y selecciones ocultas (293);213;103336;KINU MUIL;Default;si;;TRAINING12;otros/training
+10;equipos auxiliares y selecciones ocultas (293);214;99069;M G KINU;Default;si;;TRAINING12;otros/training
+10;equipos auxiliares y selecciones ocultas (293);215;99070;C J PAL;Default;si;;TRAINING12;otros/training
+10;equipos auxiliares y selecciones ocultas (293);216;99077;S T KINU;Default;si;;TRAINING12;otros/training
+10;equipos auxiliares y selecciones ocultas (293);217;96359;U D PAK;Default;si;;TRAINING12;otros/training
+10;equipos auxiliares y selecciones ocultas (293);218;96363;Y J KIM;Default;si;;TRAINING12;otros/training
+10;equipos auxiliares y selecciones ocultas (293);219;96360;H S MUN;Default;si;;TRAINING12;otros/training
+10;equipos auxiliares y selecciones ocultas (293);220;103335;KINU MILTON;Default;si;;TRAINING12;otros/training
+10;equipos auxiliares y selecciones ocultas (293);221;96096;AN HEPOSI;Default;si;base 30560 AL HABSI;ANGOLA;seleccion oculta
+10;equipos auxiliares y selecciones ocultas (293);222;96099;RAGMEO;Default;si;;ANGOLA;seleccion oculta
+10;equipos auxiliares y selecciones ocultas (293);223;103310;ALEWATOILI;Default;si;;ANGOLA;seleccion oculta
+10;equipos auxiliares y selecciones ocultas (293);224;103314;FOKLA;Default;si;;ANGOLA;seleccion oculta
+10;equipos auxiliares y selecciones ocultas (293);225;96110;AN DEHOSJRI;Default;si;;ANGOLA;seleccion oculta
+10;equipos auxiliares y selecciones ocultas (293);226;96109;AUSAD DID;Default;si;;ANGOLA;seleccion oculta
+10;equipos auxiliares y selecciones ocultas (293);227;96116;AN SADY;Default;si;;ANGOLA;seleccion oculta
+10;equipos auxiliares y selecciones ocultas (293);228;96105;YOUNOMEF;Default;si;;ANGOLA;seleccion oculta
+10;equipos auxiliares y selecciones ocultas (293);229;96108;DOIRBAN;Default;si;;ANGOLA;seleccion oculta
+10;equipos auxiliares y selecciones ocultas (293);230;103311;ALEAMIE;Default;si;;ANGOLA;seleccion oculta
+10;equipos auxiliares y selecciones ocultas (293);231;96117;HAKAN MILEH;Default;si;;ANGOLA;seleccion oculta
+10;equipos auxiliares y selecciones ocultas (293);232;103312;ALEMAGUOLI;Default;si;;ANGOLA;seleccion oculta
+10;equipos auxiliares y selecciones ocultas (293);233;96101;AROOK;Default;si;;ANGOLA;seleccion oculta
+10;equipos auxiliares y selecciones ocultas (293);234;103313;MARLEH;Default;si;;ANGOLA;seleccion oculta
+10;equipos auxiliares y selecciones ocultas (293);235;103315;ALEGHALAM;Default;si;;ANGOLA;seleccion oculta
+10;equipos auxiliares y selecciones ocultas (293);236;103316;YULI MARNAK;Default;si;;ANGOLA;seleccion oculta
+10;equipos auxiliares y selecciones ocultas (293);237;96115;BAMEN ROBERK;Default;si;;ANGOLA;seleccion oculta
+10;equipos auxiliares y selecciones ocultas (293);238;96114;INBA AN;Default;si;;ANGOLA;seleccion oculta
+10;equipos auxiliares y selecciones ocultas (293);239;96119;SAGEMO;Default;si;;GUINEA;seleccion oculta
+10;equipos auxiliares y selecciones ocultas (293);240;96122;KODAN;Default;si;;GUINEA;seleccion oculta
+10;equipos auxiliares y selecciones ocultas (293);241;99834;AGHIQUELA;Default;si;;GUINEA;seleccion oculta
+10;equipos auxiliares y selecciones ocultas (293);242;96130;AN SOUNI;Default;si;;GUINEA;seleccion oculta
+10;equipos auxiliares y selecciones ocultas (293);243;103317;MEY MARNAK;Default;si;;GUINEA;seleccion oculta
+10;equipos auxiliares y selecciones ocultas (293);244;97363;AN ILTESHI;Default;si;;GUINEA;seleccion oculta
+10;equipos auxiliares y selecciones ocultas (293);245;96131;RIONBO;Default;si;;GUINEA;seleccion oculta
+10;equipos auxiliares y selecciones ocultas (293);246;97361;MAND ALAND;Default;si;;GUINEA;seleccion oculta
+10;equipos auxiliares y selecciones ocultas (293);247;96140;WAND JAIA;Default;si;;GUINEA;seleccion oculta
+10;equipos auxiliares y selecciones ocultas (293);248;97362;HASIN YAKKEO;Default;si;;GUINEA;seleccion oculta
+10;equipos auxiliares y selecciones ocultas (293);249;103086;SERLEAN;Default;si;;GUINEA;seleccion oculta
+10;equipos auxiliares y selecciones ocultas (293);250;103319;HALIW;Default;si;;GUINEA;seleccion oculta
+10;equipos auxiliares y selecciones ocultas (293);251;96129;AN GORIM;Default;si;;GUINEA;seleccion oculta
+10;equipos auxiliares y selecciones ocultas (293);252;97366;NASIR SALIH;Default;si;;GUINEA;seleccion oculta
+10;equipos auxiliares y selecciones ocultas (293);253;103320;SIQLA;Default;si;;GUINEA;seleccion oculta
+10;equipos auxiliares y selecciones ocultas (293);254;99364;MAGRO HANLAN;Default;si;;GUINEA;seleccion oculta
+10;equipos auxiliares y selecciones ocultas (293);255;97368;MONMAT DHOIM;Default;si;;GUINEA;seleccion oculta
+10;equipos auxiliares y selecciones ocultas (293);256;97067;LAIL;Default;si;;GUINEA;seleccion oculta
+10;equipos auxiliares y selecciones ocultas (293);257;99893;BANTHOS;Default;si;;MALI;seleccion oculta
+10;equipos auxiliares y selecciones ocultas (293);258;96488;DYARAWA;Default;si;;MALI;seleccion oculta
+10;equipos auxiliares y selecciones ocultas (293);259;99821;HERGHAN;Default;si;;MALI;seleccion oculta
+10;equipos auxiliares y selecciones ocultas (293);260;103328;DAKIM;Default;si;;MALI;seleccion oculta
+10;equipos auxiliares y selecciones ocultas (293);261;97230;AMEL AGMAR;Default;si;;MALI;seleccion oculta
+10;equipos auxiliares y selecciones ocultas (293);262;96490;ISIM;Default;si;;MALI;seleccion oculta
+10;equipos auxiliares y selecciones ocultas (293);263;99881;TAGTA;Default;si;;MALI;seleccion oculta
+10;equipos auxiliares y selecciones ocultas (293);264;96498;JEGMT;Default;si;;MALI;seleccion oculta
+10;equipos auxiliares y selecciones ocultas (293);265;96495;AN HOAUHEN;Default;si;;MALI;seleccion oculta
+10;equipos auxiliares y selecciones ocultas (293);266;96506;AN MADAB;Default;si;;MALI;seleccion oculta
+10;equipos auxiliares y selecciones ocultas (293);267;97239;CHIDASEBO;Default;si;;MALI;seleccion oculta
+10;equipos auxiliares y selecciones ocultas (293);268;97215;REDANAZHAR;Default;si;;MALI;seleccion oculta
+10;equipos auxiliares y selecciones ocultas (293);269;103327;AHMEDOHMA;Default;si;;MALI;seleccion oculta
+10;equipos auxiliares y selecciones ocultas (293);270;103330;SALMINI;Default;si;;MALI;seleccion oculta
+10;equipos auxiliares y selecciones ocultas (293);271;103329;SWYLON;Default;si;;MALI;seleccion oculta
+10;equipos auxiliares y selecciones ocultas (293);272;96504;MAKEU AID;Default;si;;MALI;seleccion oculta
+10;equipos auxiliares y selecciones ocultas (293);273;96505;RAIGE;Default;si;;MALI;seleccion oculta
+10;equipos auxiliares y selecciones ocultas (293);274;97237;AN HEMA;Default;si;;MALI;seleccion oculta
+10;equipos auxiliares y selecciones ocultas (293);275;96095;NENMANOV;Default;si;;MOROCCO;seleccion oculta
+10;equipos auxiliares y selecciones ocultas (293);276;99595;KAMLEV;Default;si;;MOROCCO;seleccion oculta
+10;equipos auxiliares y selecciones ocultas (293);277;96081;NISEMGEV;Default;si;;MOROCCO;seleccion oculta
+10;equipos auxiliares y selecciones ocultas (293);278;96088;ISANAV;Default;si;;MOROCCO;seleccion oculta
+10;equipos auxiliares y selecciones ocultas (293);279;99605;KAMKAV;Default;si;;MOROCCO;seleccion oculta
+10;equipos auxiliares y selecciones ocultas (293);280;103323;HALGHALOV;Default;si;;MOROCCO;seleccion oculta
+10;equipos auxiliares y selecciones ocultas (293);281;96092;KATETESE;Default;si;;MOROCCO;seleccion oculta
+10;equipos auxiliares y selecciones ocultas (293);282;99606;IKRADAEV;Default;si;;MOROCCO;seleccion oculta
+10;equipos auxiliares y selecciones ocultas (293);283;103322;DEKLAV;Default;si;;MOROCCO;seleccion oculta
+10;equipos auxiliares y selecciones ocultas (293);284;96083;DJEMSAV;Default;si;;MOROCCO;seleccion oculta
+10;equipos auxiliares y selecciones ocultas (293);285;68562;SHALNIV;Default;si;base 3026 SHATSKIKH;MOROCCO;seleccion oculta
+10;equipos auxiliares y selecciones ocultas (293);286;103321;BUITE;Default;si;;MOROCCO;seleccion oculta
+10;equipos auxiliares y selecciones ocultas (293);287;99594;GALEMAV;Default;si;;MOROCCO;seleccion oculta
+10;equipos auxiliares y selecciones ocultas (293);288;103325;KHOGLEV;Default;si;;MOROCCO;seleccion oculta
+10;equipos auxiliares y selecciones ocultas (293);289;96089;MAITAMEV;Default;si;;MOROCCO;seleccion oculta
+10;equipos auxiliares y selecciones ocultas (293);290;103324;SOTOLAN;Default;si;;MOROCCO;seleccion oculta
+10;equipos auxiliares y selecciones ocultas (293);291;96093;GEORUKH;Default;si;;MOROCCO;seleccion oculta
+10;equipos auxiliares y selecciones ocultas (293);292;103326;BASLOV;Default;si;;MOROCCO;seleccion oculta
+11;equipos auxiliares (32);0;50003;COOPER;Default;no;;BABILAYNA CF;otros/training
+11;equipos auxiliares (32);1;50074;PALMIERI;Default;no;;BABILAYNA CF;otros/training
+11;equipos auxiliares (32);2;50056;SCHMIDT;Default;no;;BABILAYNA CF;otros/training
+11;equipos auxiliares (32);3;51477;KIM JONG YEOL;Default;no;;BABILAYNA CF;otros/training
+11;equipos auxiliares (32);4;51061;DUFFY;Default;no;;BABILAYNA CF;otros/training
+11;equipos auxiliares (32);5;50088;KOOISTRA;Default;no;;BABILAYNA CF;otros/training
+11;equipos auxiliares (32);6;50892;OSCAR;Default;no;;BABILAYNA CF;otros/training
+11;equipos auxiliares (32);7;51469;SHIMIZU;Default;no;;BABILAYNA CF;otros/training
+11;equipos auxiliares (32);8;50109;PELAEZ;Default;no;;BABILAYNA CF;otros/training
+11;equipos auxiliares (32);9;50179;ZARATE;Default;no;;BABILAYNA CF;otros/training
+11;equipos auxiliares (32);10;50186;RIBEIRO;Default;no;;BABILAYNA CF;otros/training
+11;equipos auxiliares (32);11;50190;FATECHA;Default;no;;BABILAYNA CF;otros/training
+11;equipos auxiliares (32);12;50153;MATTSSON;Default;no;;BABILAYNA CF;otros/training
+11;equipos auxiliares (32);13;50170;CERVANTES;Default;no;;BABILAYNA CF;otros/training
+11;equipos auxiliares (32);14;50188;COCIO;Default;no;;BABILAYNA CF;otros/training
+11;equipos auxiliares (32);15;50197;SAHAFI;Default;no;;BABILAYNA CF;otros/training
+11;equipos auxiliares (32);16;50154;AHMET;Default;no;;ATHLETIC CLUB SALSABIE;otros/training
+11;equipos auxiliares (32);17;50137;JASINSKI;Default;no;;ATHLETIC CLUB SALSABIE;otros/training
+11;equipos auxiliares (32);18;50131;SZALAI;Default;no;;ATHLETIC CLUB SALSABIE;otros/training
+11;equipos auxiliares (32);19;50121;BILIC;Default;no;;ATHLETIC CLUB SALSABIE;otros/training
+11;equipos auxiliares (32);20;50120;NIKOLOV;Default;no;;ATHLETIC CLUB SALSABIE;otros/training
+11;equipos auxiliares (32);21;50147;MCKENZIE;Default;no;;ATHLETIC CLUB SALSABIE;otros/training
+11;equipos auxiliares (32);22;50140;SOUSA;Default;no;;ATHLETIC CLUB SALSABIE;otros/training
+11;equipos auxiliares (32);23;50142;ALEXEEV;Default;no;;ATHLETIC CLUB SALSABIE;otros/training
+11;equipos auxiliares (32);24;50096;CAMACHO;Default;no;;ATHLETIC CLUB SALSABIE;otros/training
+11;equipos auxiliares (32);25;50119;THIJS;Default;no;;ATHLETIC CLUB SALSABIE;otros/training
+11;equipos auxiliares (32);26;50150;NIKOLIC;Default;no;;ATHLETIC CLUB SALSABIE;otros/training
+11;equipos auxiliares (32);27;50086;JACOBS;Default;no;;ATHLETIC CLUB SALSABIE;otros/training
+11;equipos auxiliares (32);28;50029;GUEGAN;Default;no;;ATHLETIC CLUB SALSABIE;otros/training
+11;equipos auxiliares (32);29;50011;REEVES;Default;no;;ATHLETIC CLUB SALSABIE;otros/training
+11;equipos auxiliares (32);30;50168;CHACON;Default;no;;ATHLETIC CLUB SALSABIE;otros/training
+11;equipos auxiliares (32);31;50057;SCHWARZ;Default;no;;ATHLETIC CLUB SALSABIE;otros/training
+12;sin equipo, jugadores libres (592);0;8760;ROUTLEDGE;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);1;1918;FOWLER;Special;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);2;35152;FIELDING;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);3;33908;EDDIE NOLAN;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);4;33256;PETER;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);5;38595;JUDGE;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);6;32381;HELGUSON;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);7;34010;SINCLAIR;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);8;38356;KISSOCK;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);9;32386;RUDDY;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);10;33051;TEYMOURIAN;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);11;38080;DAVID STOCKDALE;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);12;38097;WAYNE BROWN;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);13;38093;WINDASS;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);14;35146;LINDFIELD;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);15;34018;HINES;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);16;38601;R. WILLIAMS;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);17;35188;GRAEME OWENS;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);18;34804;CRADDOCK;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);19;38712;DANQUAH;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);20;38602;CHRISTOPHE;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);21;38113;DICKINSON;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);22;9052;BUXTON;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);23;8762;SOARES;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);24;38108;DE LAET;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);25;38536;D. MEYLER;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);26;9614;KAVANAGH;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);27;4544;MACDONALDO;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);28;38360;ŚLUSARSKI;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);29;9321;DAVENPORT;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);30;30331;WALKER;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);31;1924;BOWYER;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);32;38604;SPENCE;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);33;7197;QUASHIE;Special;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);34;33918;REID;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);35;35156;MONTROSE;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);36;34605;ALAIN TRAORÉ;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);37;38429;HUYGHEBAERT;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);38;34999;AKAKPO;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);39;8649;IBRAHIM THIAM;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);40;8705;COMPAN;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);41;38213;KAMISSOKO;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);42;7886;DJADJEDJE;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);43;38208;ALPHANT;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);44;7672;FAURÉ;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);45;38232;SOUMARÉ;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);46;38226;NIKEZIĆ;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);47;38231;BOUADLA;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);48;36987;A. KEITA;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);49;37189;EL BAHRI;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);50;37001;TARAVEL;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);51;36997;BENZERGA;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);52;38426;SALIBUR;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);53;38174;OBINO;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);54;37417;JACOBSON;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);55;38197;BURON;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);56;38198;SOPHIE;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);57;34990;FÁBIO SANTOS;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);58;37699;ERBATI;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);59;37055;GRANDIN;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);60;37027;M'BOW;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);61;37413;KRSTIC;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);62;3600;CUFRE;Special;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);63;2572;BERNARDI;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);64;32922;KAITA;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);65;38430;LEGATI;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);66;38180;JONELEIT;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);67;34840;CAMERLING;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);68;3003;HEINZ;Special;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);69;2570;CUBILIER;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);70;38626;M. COUREUR;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);71;34854;GACE;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);72;37020;NGOYI;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);73;37021;SANKHARE;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);74;7677;SORLIN;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);75;38424;NIRLO;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);76;37402;KATONGO;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);77;2082;FEINDOUNO;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);78;37034;NIVALDO;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);79;32559;MOULIN;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);80;8700;HOURI;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);81;5078;MÉZAGUE;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);82;38439;PERISIĆ;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);83;38623;SOUKOUNA;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);84;7872;KHITER;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);85;7744;BEZZAZ;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);86;38366;BONAVENTURA;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);87;31978;A. D'AGOSTINO;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);88;33790;MANZONI;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);89;38367;MARCONI;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);90;37744;K. CISSE;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);91;8880;CARRUS;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);92;38069;CONFALONE;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);93;34943;BURRAI;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);94;33089;PANI;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);95;7038;P. ALVAREZ;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);96;8718;SABATO;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);97;38390;CATELLANI;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);98;34752;POLITO;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);99;8962;EDUSEI;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);100;38475;ANTENUCCI;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);101;6740;CESAR;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);102;38386;E. D'ANNA;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);103;38067;IUNCO;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);104;38532;PATRASCU;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);105;36629;GRIPPO;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);106;37127;HABLE;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);107;37298;MORELLI;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);108;33887;BRIVIO;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);109;38691;LEO;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);110;38053;LANZAFAME;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);111;8615;CIARAMITARO;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);112;37128;CARBONARO;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);113;8891;RIZZO;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);114;34934;TOGNOZZI;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);115;8985;COSENZA;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);116;37133;JOELSON;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);117;31381;OKAKA;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);118;38578;BOTTINELLI;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);119;38572;DE LAZZARI;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);120;37334;RÉ;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);121;37163;FORESTIERI;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);122;35492;JAAKKOLA;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);123;38374;SANSONE;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);124;37170;MALONGA;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);125;38686;MORENO;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);126;6206;TEIXEIRA;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);127;6267;BOSSCHAART;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);128;6283;VAN DE HAAR;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);129;38031;EL KADI;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);130;38033;STOFFELS;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);131;38034;H. MERIÇ;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);132;38030;G. FERNANDEZ;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);133;35068;LENSKY;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);134;38506;ERASMUS;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);135;37434;SCHET;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);136;6272;DE GROOT;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);137;30120;CAHAIS;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);138;34123;JOHNSON;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);139;35077;ROBIN DE JONG;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);140;38496;HOUTKOOP;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);141;37463;DEEKMAN;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);142;37253;ARMENTEROS;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);143;38633;BURGZORG;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);144;38635;CILLESSEN;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);145;38639;SKVERER;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);146;38634;CARMELIA;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);147;38632;BLACK;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);148;38637;GODERIE;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);149;38638;KLARE;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);150;36946;JONATHAN;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);151;6975;DE MAN;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);152;6043;SAEIJS;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);153;36933;MARDULIER;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);154;6019;HUYSEGEMS;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);155;37455;MAAROUFI;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);156;38550;KUIPERS;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);157;36425;MEGRELISHVILI;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);158;5881;SCHREUDER;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);159;36955;KEIZER;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);160;8074;LOPES;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);161;30349;GRÉGOIRE;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);162;34884;SENGIER;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);163;8450;VALENCIA;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);164;36916;NATALIO;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);165;9227;CASAS;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);166;2160;JOSÉ MARÍ;Special;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);167;35096;JULIÁN;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);168;7339;SOUSA;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);169;38144;DE LUCAS;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);170;38631;POPO;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);171;38651;M. CRESPÍ;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);172;9223;JORDI F.;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);173;38652;D. CASTELLANO;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);174;38460;R. PLATERO;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);175;7305;TOCHÉ;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);176;38705;J. ESPARZA;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);177;36710;ISMODES;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);178;33213;JUANJO;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);179;6261;DE MUL;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);180;5980;HILDEBRAND;Special;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);181;867;IVÁN HELGUERA;Special;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);182;8279;ALEXIS;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);183;32468;CIFU;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);184;3151;EDMILSON;Special;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);185;37922;ALTIDORE;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);186;30196;PROTO;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);187;38259;KANU;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);188;7499;LEKO;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);189;36385;DJOKIC;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);190;34794;SALOU IBRAHIM;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);191;7814;DANTE;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);192;8676;DUFER;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);193;37995;FRED;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);194;38000;PHIBEL;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);195;38001;S. DEMBÉLÉ;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);196;38002;PAPASSARANTIS;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);197;38003;VILLANO;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);198;38005;KABAMBA;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);199;37994;SOUBRY;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);200;36366;CARLOS;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);201;36365;DRPIC;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);202;38015;TAVARES;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);203;33911;LATKA;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);204;38013;GEBRE SELASSIE;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);205;36217;NECID;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);206;36214;VÁCHA;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);207;38328;M. ERICSSON;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);208;30301;MARK HOWARD;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);209;38327;DAUGAARD;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);210;38335;SPELMANN;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);211;38330;KATONGO;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);212;38334;PEGUERO;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);213;31173;RETOV;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);214;34778;HANSEN;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);215;36808;LAUDRUP;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);216;36742;AHO;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);217;38166;HUUHTANEN;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);218;32849;MULTAHARJU;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);219;32854;MÄKELÄ;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);220;38160;SAJDAK;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);221;1266;KOVACEVIC;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);222;36663;KATSIKOGIANNIS;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);223;36856;MALARZ;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);224;37498;DADAMIS;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);225;32423;DARLAS;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);226;34797;ROMERO;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);227;36259;BOUTZIKOS;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);228;36859;DIMOUTSOS;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);229;36806;EDSON RAMOS;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);230;32023;STORFLOR;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);231;4244;KVARME;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);232;1054;BASMA;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);233;7106;LÉO;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);234;30380;EDCARLOS;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);235;37222;LUÍS FILIPE;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);236;38521;CANDEIAS;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);237;38520;TENGARRINHA;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);238;36771;LINO;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);239;2026;PONTUS FARNERUD;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);240;36327;BADEA;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);241;38277;SURDU;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);242;9506;NEAGA;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);243;38279;PEPE MORENO;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);244;38271;VÂTCA;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);245;38276;NEAGOE;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);246;38278;IONESCU;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);247;37972;TRICA;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);248;37980;TURCAS;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);249;35311;SANDBERG;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);250;37977;FREDY;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);251;37986;MINTEUAN;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);252;37978;FABBIANI;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);253;37971;ANCA;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);254;37973;I. OGBONNA;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);255;37485;FILIPENKO;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);256;36257;IVANOV;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);257;38523;SOVETKIN;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);258;37489;GRIGORIEV;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);259;37490;GUBIN;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);260;37483;KOMISSAROV;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);261;37484;GULTYAYEV;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);262;36255;LUGACHEV;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);263;37959;LAPIN;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);264;5771;GORSHKOV;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);265;12281;LEE HO;Special;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);266;5784;RADIMOV;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);267;2886;RICKSEN;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);268;37475;CADDIS;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);269;36851;KILLEN;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);270;38674;MCGOWAN;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);271;38673;CONROY;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);272;35874;SHERIDAN;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);273;9347;ADAM;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);274;4952;BURKE;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);275;36389;BAJKOVIĆ;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);276;36380;GUEYE;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);277;32495;MARKOVIĆ;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);278;37245;BURZANOVIĆ;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);279;35941;SUBASIĆ;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);280;36775;EDGAR;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);281;38408;DEVIĆ;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);282;38409;VUKOBRATOVIĆ;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);283;38406;MIJAILOVIĆ;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);284;31171;TRAJKOVIĆ;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);285;38410;MAKSIMOVIĆ;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);286;38679;PEKARIĆ;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);287;38680;N. PETKOVIĆ;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);288;38311;JORGE ANCHÉN;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);289;35330;DANIEL MENDES;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);290;35328;MATS RUBARTH;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);291;38319;D. STENMAN;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);292;38321;O. GUSTAFSSON;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);293;35398;KARISIK;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);294;35402;JONATAN BERG;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);295;35375;PAULINHO;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);296;35370;DAHLIN;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);297;2757;SAARENPÄÄ;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);298;35381;MALKE;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);299;38315;GUTERSTAM;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);300;35376;SOSSEH;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);301;38317;C. GUSTAFSSON;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);302;35383;OLSSON;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);303;38464;C. DADOMO;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);304;36626;CRAYTON;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);305;36849;CABRAL;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);306;7183;RICARDINHO;Special;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);307;34859;AYDIN KARABULUT;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);308;38250;TUNA ÜZÜMCÜ;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);309;36814;SCHILDENFELD;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);310;3822;SERIC;Special;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);311;37947;ETHEM YILMAZ;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);312;32446;ALI TANDOGAN;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);313;37948;BÜLENT UZUN;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);314;33738;MEHMET SEDEF;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);315;37249;BATUHAN;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);316;7045;N. CARDOZO;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);317;33957;MIGLIORE;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);318;34025;MAIDANA;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);319;2752;CASTROMAN;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);320;38513;D. DÍAZ;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);321;2744;TUZZIO;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);322;1739;ORTEGA;Special;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);323;7066;NASUTI;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);324;36308;MARTÍNEZ;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);325;7065;SAMBUEZA;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);326;34899;DANIEL CARVALHO;Special;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);327;37241;RAMON;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);328;37516;JONAS;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);329;35263;WELLINGTON M.;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);330;35278;JI PARANÁ;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);331;38665;LUIZ CARLOS;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);332;38664;RICARDO;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);333;38294;RICARDO LOPES;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);334;37517;DERLEY;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);335;37243;R. PAULISTA;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);336;37520;GUTO;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);337;69992;EGLOAD;Default;si;base 4456 ERNST;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);338;70653;GHAURI;Default;si;base 5117 GHALY;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);339;70138;BENNIE;Default;si;base 4602 BEATTIE;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);340;70031;RICHA ROSSA;Default;si;base 4495 RICARDO ROCHA;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);341;68610;ANDRAZELO;Default;si;base 3074 ANDRADE;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);342;71979;SASVAROLONES;Default;si;base 6443 SVERKOS;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);343;69148;ORONDOR;Default;si;base 3612 ODONKOR;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);344;67284;GAYARO;Default;si;base 1748 GALLARDO;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);345;68143;CETARI;Default;si;base 2607 CÉSAR;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);346;71059;RIK OIDERA;Default;si;base 5523 R. OLIVEIRA;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);347;6248;RIGTERS;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);348;37279;WINNARD;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);349;37280;O'KEEFE;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);350;7933;GALLAGHER;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);351;1653;PIZARRO;Special;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);352;38355;LEE MOLYNEUX;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);353;1094;NIEMI;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);354;3736;STEFANOVIC;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);355;4866;VOLZ;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);356;1383;SMERTIN;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);357;34647;BOUAZZA;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);358;37080;COOK;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);359;9457;EDDIE JOHNSON;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);360;1932;BRIDGES;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);361;9219;MATTHEW MILLS;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);362;9426;TOM HEATON;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);363;7171;EAGLES;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);364;10576;DONG;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);365;37290;GROUNDS;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);366;33264;SONGO'O;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);367;8794;HOULT;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);368;38109;PULIS;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);369;38105;PARKIN;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);370;38364;A. ROONEY;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);371;4652;ANDERSON;Special;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);372;5681;WALLACE;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);373;37204;O'DONOVAN;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);374;35193;HALFORD;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);375;5117;GHALY;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);376;4463;STALTERI;Special;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);377;32354;K. P. BOATENG;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);378;38085;TININHO;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);379;38114;WORRALL;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);380;38359;DANEK;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);381;38087;DANIELS;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);382;2539;WRIGHT;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);383;32808;COTTERILL;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);384;34606;BAYSSE;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);385;32574;TED LAVIE;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);386;7894;FRANCIA;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);387;37059;N'DIAYE;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);388;7805;JUAN;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);389;7859;GLOMBARD;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);390;32455;BASA;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);391;32445;YOULA;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);392;34486;YÁNEZ;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);393;35026;KAMULETE MAKISE;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);394;4270;MARIN;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);395;33676;BEYNIE;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);396;8947;LEYTI N'DIAYE;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);397;3571;FIORÈSE;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);398;7773;ARRACHE;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);399;33642;BEGEORGI;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);400;34590;MARTIN;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);401;34988;JOHAN LAPEYRE;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);402;7598;SHERENI;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);403;35007;BRIANT;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);404;5009;YAHIA;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);405;37410;ÉVERTON SANTOS;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);406;35022;BORNE;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);407;30316;POUPLIN;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);408;37033;M. FAYE;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);409;35461;KANDIA TRAORÉ;Special;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);410;32566;DRAMÉ;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);411;32481;JOSSE;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);412;32484;SÉNE;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);413;4269;MATHIS;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);414;38191;PREVITALI;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);415;37038;DUPUIS;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);416;34526;RIPPERT;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);417;37323;RADOVANOVIC;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);418;33100;MUSLIMOVIC;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);419;34969;TIBONI;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);420;6672;BONETTO;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);421;38387;M. CODA;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);422;4400;SOTTIL;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);423;34866;MINELLI;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);424;37124;GAZZOLA;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);425;9261;BABU;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);426;32758;MARCHESE;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);427;33886;RICKLER;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);428;38385;DI CECCO;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);429;6677;GASPARETTO;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);430;38382;MENGONI;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);431;34700;OLIVIERI;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);432;37198;PEGOLO;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);433;37196;R. GARIBALDI;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);434;37177;G. GRECO;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);435;37342;WILSON;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);436;38483;POLENTA;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);437;38484;PINAU;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);438;35487;BIABIANY;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);439;2167;BARONIO;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);440;32527;COTTAFAVA;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);441;38074;F. FRANCESCHINI;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);442;6733;DIARRA;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);443;38486;M. GUERREIRO;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);444;33086;AGNELLI;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);445;38077;LOVRECIC;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);446;33805;VASCAK;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);447;38485;BORDON;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);448;4061;ODDO;Special;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);449;37268;PALOSCHI;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);450;32494;RUBEN MALDONADO;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);451;34760;DE ZERBI;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);452;35480;NOVAKOVIC;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);453;6699;FABIANO;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);454;9331;MISSIROLI;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);455;6629;DEGANO;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);456;34936;NIELSEN;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);457;32794;MONTIEL;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);458;37303;TULLBERG;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);459;32062;ANDREOLLI;Special;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);460;37157;J. ROSSINI;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);461;37158;VOLTA;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);462;37159;POLI;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);463;35879;KOMAN;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);464;8959;PADELLI;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);465;38480;ERAMO;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);466;37167;GUADALUPI;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);467;6743;CORVIA;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);468;37164;CAETANO P.;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);469;37331;PORTA;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);470;8607;MELARA;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);471;37168;BOTTONE;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);472;4377;BJELANOVIC;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);473;37193;GOMIS;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);474;38378;DE STEFANO;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);475;9249;DE SOUSA;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);476;33952;G. SIQUEIRA;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);477;8967;DE MARTINO;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);478;32647;S. MASIELLO;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);479;9104;AGUSTIEN;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);480;32299;EKRAMY;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);481;3168;LEE CHUN SOO;Special;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);482;37436;MATAVZ;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);483;33866;BRADLEY;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);484;33900;JAKOB POULSEN;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);485;5646;ALCIDES;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);486;5747;SANMARTEAN;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);487;32867;VANDENBERGH;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);488;6276;KRUYS;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);489;35051;VAN MOURIK;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);490;8071;GOMMANS;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);491;9245;PULIDO;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);492;9198;ZUBIAURRE;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);493;3742;TIKO;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);494;34900;RAFAEL SÓBIS;Special;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);495;35130;CAFFA;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);496;33216;ISIDORO;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);497;33196;TABORDA;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);498;2583;EDUARDO COSTA;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);499;35111;PALLARDÓ;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);500;38138;JONI LÓPEZ;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);501;33219;JORGE PINA;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);502;38155;A. ÁLVAREZ;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);503;38141;LANDEIRA;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);504;38156;C. HIDALGO;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);505;8355;LUQUE;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);506;3230;EWERTHON;Special;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);507;38125;SILVA;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);508;7492;VALCARCE;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);509;35875;ERICE;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);510;38131;PELÁEZ;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);511;34870;PAULO JORGE;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);512;38130;GERARDO;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);513;7452;BALLESTEROS;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);514;8318;DORADO;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);515;9014;MOLINERO;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);516;37358;EMILIO NSUÉ;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);517;9243;TUNI;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);518;37357;I. PUGA;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);519;38420;OSCAR DIAZ;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);520;38462;D. RODRÍGUEZ;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);521;38471;ASTIZ;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);522;36881;MEDINA;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);523;5512;JORGE LÓPEZ;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);524;32470;VITOLO;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);525;33214;C. PORTILLA;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);526;7273;JONATHAN;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);527;37365;IVÁN BOLADO;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);528;34001;COBEÑO;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);529;7304;ARIZMENDI;Special;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);530;36908;CAPDEVILA;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);531;36682;ASIER;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);532;38417;CARLOS LÁZARO;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);533;38344;MALES;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);534;36820;GUELA;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);535;2300;LEDESMA;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);536;37492;LAMBROPOULOS;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);537;7341;JULIO CESAR;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);538;37493;VASILOGIANNIS;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);539;37494;SOILEDIS;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);540;1966;LUALUA;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);541;36790;L. NÚÑEZ;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);542;7448;ARRUABARRENA;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);543;36356;KONE;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);544;1628;RIVALDO;Special;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);545;30146;NUNO ASSIS;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);546;37117;CASTRO;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);547;36812;KAZMIERCZAK;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);548;36772;LEANDRO LIMA;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);549;33881;HÉLDER BARBOSA;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);550;1388;TITOV;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);551;1029;GRAVESEN;Special;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);552;9430;QUINN;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);553;32057;RIORDAN;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);554;33716;MCMILLAN;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);555;33709;LOWING;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);556;35213;FURMAN;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);557;37476;LOY;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);558;36778;A. GOW;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);559;33723;SHINNIE;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);560;38415;DIAKITÉ;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);561;38414;TESSER;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);562;35332;DULEE JOHNSON;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);563;35319;D. ARNEFJORD;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);564;35325;K. STEPHENSON;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);565;37227;L. VALDEMARÍN;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);566;36838;FIRAT K.;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);567;4612;SHUTKOV;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);568;4664;VUKIC;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);569;9549;BELIK;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);570;7432;VERPAKOVSKIS;Special;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);571;9610;OROZCO;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);572;38515;TALES;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);573;37513;LUIZ CARLOS;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);574;38293;AGENOR;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);575;36782;TITI;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);576;38296;ÂNGELO;Default;no;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);577;71171;MIKINORIC;Default;si;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);578;67643;KADEU;Default;si;base 2107 KALOU;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);579;71110;ARAME;Default;si;base 5574 AKALÉ;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);580;100149;SHOTRAGE;Default;si;base 34613 SHOREY;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);581;73662;MURTOKE;Default;si;base 8126 MUSTAPHA;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);582;67668;FEMARRI;Default;si;base 2132 FERRARI;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);583;67732;MOITEO;Default;si;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);584;74814;DOREGEN;Default;si;base 9278 DUDU;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);585;74927;ZARTOQUE;Default;si;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);586;100684;FRAUMARINO;Default;si;;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);587;67446;GUDBONSEN;Default;si;base 1910 GUDJOHNSEN;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);588;67593;LUETIN;Default;si;base 2057 LUCCIN;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);589;70043;MAINIE;Default;si;base 4507 MANICHE;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);590;72308;DELMILANO;Default;si;base 6772 D. MILITO;SIN EQUIPO;sin equipo
+12;sin equipo, jugadores libres (592);591;67137;YEPEL;Default;si;base 1601 YÉPES;SIN EQUIPO;sin equipo
