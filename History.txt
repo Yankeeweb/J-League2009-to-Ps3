@@ -1,0 +1,174 @@
+                 
+             ******  PRO-EVO EDITING STUDIO 2009  ******
+
+              	     http://www.pro-evo.xooit.fr/
+
+
+************************************************************************
+		          RELEASE NOTES
+************************************************************************
+
+Current Version : 1.4.0.0 beta (23/07/2009)
+---------------------------------------------------
+
+1. Add Banners Relink Tool 1.00
+2. Add PRO-EVO Audio Player/Converter 1.00
+         a. play audio files : .mp3, .adx, .wav, .wma and .aix
+         b. convert .mp3/.wav <-> .adx
+         c. convert .adx <-> .aix
+3. Add Zlib Editor 1.00 (Compress/Decompress zlib files (.bin))
+4. Add Clubs with ID 226-259 and National teams with ID 260-275 in "Export OF to *.csv" function
+5. Add FM09 to PES09 Converter Stat Pack by Steven McCutcheon (Converts up to 5000 players at one time using Microsoft Excel 2007)
+6. Add Image Viewer 1.00 (support *.BMP;*.CUT;*.DCX;*.DDS;*.ICO;*.GIF;*.JPG;*.LBM;*. LIF;*.MDL;*.PCD;*.PCX;*.PIC;*.PNG;*.PNM;*.PSD;*.PS P;*.RAW;*.SGI;*.TGA;*.TIF;*.WAL;*.ACT;*.PAL;|*.BMP ;*.CUT;*.DCX;*.DDS;*.ICO;*.GIF;*.JPG;*.LBM;*.LIF;* .MDL;*.PCD;*.PCX;*.PIC;*.PNG;*.PNM;*.PSD;*.PSP;*.R AW;*.SGI;*.TGA;*.TIF;*.WAL;*.ACT;*.PAL)
+7. Add Option to save OF in which version you want (from 1.00 to 1.40)
+8. Add Master League Editor 1.00 : support name / kits / money
+9. Modify STR Editor 1.10 interface
+10. Modify BAL Editor 1.20 interface and fix bugs
+11. Update FM to PES Converter Tool 1.10 with huge Database 9.0.3 (over 250 000 players - support prefered moves too !) and fix some bugs
+12. Improved find duplicates players by choose between name, nationality, age, height, weight or position
+13. Improved search function
+         a. case sensitive
+         b. search by "contains"
+         c. search by "start with"
+         d. search by "match exact"
+         e. search by enter name directly
+14. Improved Players Tab :
+         a. Fixed bug with player nationality (some "error" nationality)
+         b. Add Skin color in player profil tab
+         c. Add Support for callname in player profil tab (Allow to assign or not callname)
+         d. Add Support for growth type in player profil tab (Allow to modify growth type) - Thx to Wild@
+         e. Add Support for new specials dribbles (tricks) : Cruyff Turn, Roulette Marseillaise (1 and 2), special curling shot, special step-over and chip ball
+         f. Add View face and hair corresponding .bin file from cv06.img in kitserver (face_Pavlyuchenko_2027.bin for example) in Face/Accessories/Motion Tab
+         g. Add View for corresponding scan face file from save folder (PES2009_FACE001.bin for example) in Face/Accessories/Motion Tab
+         h. Add Support for player skin color and texture in Face/Accessories/Motion Tab
+         i. Add Radar chart (comparison attack-defence-stamina-power-technique-speed)
+         j. Add Overall and positions rating
+         K. Improve individual stats adjust
+15. Improved Faces and hairs Relink Tool 1.20 :
+         a. Add choose to assign "face and hair" or "only face"
+         b. Add choose to assign a imported face or hair :
+            * choose a face .bin in a folder and the tool import it in cv06.img kitserver folder
+            * and rename it with player name and face slot - face_Pavlyuchenko_2027.bin for example (idem for hair)
+         c. Add check linked faces (the tool verify if your faces .bin files in kitserver folder are relinked to a player)
+16. Improved Teams Tab :
+         a. Add Banner infos (banner preview, banner slot) in Team Card Tab
+         b. Add Banner Relink option
+         c. Add Display option in Formation Tab (choose between players names or numbers in formation window)
+         d. Improved change players numbers (clic in number textbox - change number - press enter - and the next number is automatically selected)
+         e. Add function to verify duplicate players numbers
+         f. Add "Fill selected Team with xx free rosters" (Right click on Team list and xx is the number of free players you want want to have !)
+         g. Add support for kits (allow you to relink kits in cv06.img or cv0f.img)
+17. Improved Chants Relink Tool 1.10 :
+         a. Change listview appearance
+         b. Fixed bug chants Relink (pattern chants)
+         c. Add chants manager (Allow to import five .adx chants files in your cs0d.img profil folder and rename name and slot of adx)
+18. Improved Transfers Tab :
+         a. Improved listviews and compare window (add colors)
+         b. Add function to verify duplicate players numbers
+         c. Add "Remove player from this team" in listview 1 and 2 context menu (Right clic in listwiew 1 or 2)
+         d. Add Drag and Drop function in own listview (Allow to order players)
+         e. Add "Save players order as rosters here" (Right clic in listwiew 1)
+19. Improved Global Editing Tab :
+         a. Add Function for injury "A=>B", "A=>C","B=>A", "B=>C","C=>B", "C=>A"
+         b. Add Players overview table (capacities)
+         c. Add Function for assign Boots (with assign boots randomly)
+         d. Add Function for assign Nationality
+         e. Add Special function for verify errors in Players Shirt Names like DJIUTALEFF or ZIROM)
+         f. Add Check for Duplicate players (find players in double like BALLACK and KRUGER)
+         g. Add Check for Fake players (find players with wrong names in game)
+20. Improved Import OF2 Tab
+         a. Add Import Team Datas manager :
+            * Choose import all teams, one team or x teams (put teams slots - for example Teams 127 to 144)
+            * Choose datas to import (name, short name, fans colors, chants, home stadiums, formation, rosters and numbers)
+         b. Add Import Players Datas manager :
+            * Choose import all players, one players or x players (put players ID - for example ??)
+            * Choose datas to import (all datas, Basics infos, Positions, Accessories, Motion, Spec. Drib., Abilities, Special Abilities, Name, Shirt Name, Special Face and Hair slot, Callname)
+         c. Add Import Stadiums Names from OF2
+         d. Add Import Leagues/Cups Names from OF2
+21. Improved Import .csv Tab
+         a. Add filters by Team and nationality
+         b. Add CSV Team import (Team name, numbers, players)
+         c. Add support for import .csv file PES6/PES2008/PES2009 generated by wild@ PES Editor or Compulsion PS2 PES Editor
+22. Improved IMG Explorer 1.10
+         a. Improve interface
+         b. Add right clic function (decompress/export file, open with Zlib Editor/STR file Editor/Audio Player
+         c. Fix bug when open very big files
+         d. Add AFS Map
+23. Improved Database Manager Tab :
+         a. Improved Locked players Tab with automatic unlocked players functions
+         b. Improved Teams Manager Tab with automatic function : "Others B in Others A"
+         c. Add "Add Players" function (now you can improve the number of players in OF and in game !) Thx zioborgo !
+24. Improved General Graphic Interface
+
+
+Version 1.3.0.0 beta (30/12/2008)
+---------------------------------
+
+- Improved Import Team from OF2
+- Improved Swap Teams
+- Fixed bug inversed columns in Import .csv file in OF (Automatically replace all items/columns from .csv file)
+- Add Relink Teams Logos
+- Add Teams Manager (Add, replace Teams in unnamed_1166.bin)
+- Add Edit unnamed_1163.bin
+- Add FM09 to PES2009 Stats converter
+- Improved Become A Legend Editor 
+- Updated FM to PES Converter : 4.5 (by SMcCutcheon)
+
+
+Version 1.2.0.0 beta (24/11/2008)
+---------------------------------
+
+- Fixed bug Import Team from OF2 (game crash)
+- Add Import .csv file in OF (Automatically replace all items/columns from .csv file)
+- Add Find Duplicate Players function 
+- Updated FM to PES Converter : 3.01 (by SMcCutcheon)
+
+
+Version 1.1.0.0 beta (21/11/2008)
+---------------------------------
+
+- Improved Import Team from OF2
+- Improved Formation settings
+- Improve Faces relink
+- Export csv : add an option in "configuration" to export in csv with "," or ";"
+- Import csv support "," or ";" separators
+- Drag & Drop player from csv : Nationality, age and weight fixed
+- Fixed favoured side bug
+- Fixed boots bug
+- Fixed Leagues rename bug
+- Updated FM to PES Converter : 3.0 (by SMcCutcheon)
+- Improved STR Editor 2009
+- Add Become A Legend Editor 
+
+
+Version 1.0.0.0 beta First release (11/11/2008)
+-----------------------------------------------
+
+- Editing Players : names / basic settings / positions / abilities / special abilities / motion / accessories / faces relink / capitalize
+- Editing Teams : names / basic settings / home stadiums / chants relink / capitalize
+- Editing Teams : formation / basic settings / Game plan / Strategy
+- Kits view from kitserver 
+- Transfer players (drag & drop) / change squad numbers
+- Editing stadiums names
+- Editing leagues/cups ingame names
+- Global Editing (Stats Adjust) : Teams / Positions / 1-99 Abilities / 1-8 stats / Age / Specials Abilities / Dribbling Style / Injury
+- Global Editing (Method Adjust) : - / + / = / +% / -% / Maximum value / Minimum value
+- Import Teams/Players from another PES 2009 option file (OF2)
+- Export OF in .csv format
+- Export Teams rosters in .csv format
+- Export/Import Players datas in .player09 format
+- Editing balls names
+- Editing songs names for menus
+- Filter List players by ID / Alpha / Nationality / Team / Position / Free / Capacities / Specials Capacities
+- String Files editor 
+- FM to PES stats Converter 2.0 (by SMcCutcheon) 
+- Lite Kitserver manager
+- Profiles Manager
+- Backups Manager  
+
+
+***********************************************************************
+
+Copyright © 2006-2009
+The Team PRO-EVO
+GoLDoRaKiLLeR©

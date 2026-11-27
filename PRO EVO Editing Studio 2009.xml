@@ -1,0 +1,49 @@
+﻿<?xml version="1.0"?>
+<doc>
+<assembly>
+<name>
+PROEVOEditingStudio2009
+</name>
+</assembly>
+<members>
+<member name="M:PROEVOEditeur2009.Module1.excelToTable(System.String,System.String)">
+	<summary>
+ Fonction qui lit un tableau dans un fichier xls et retourne une Datatable
+ </summary>
+	<param name="xlsFile">Chemin du fichier XLS</param>
+	<param name="xlsSheet">Nom de la feuille</param>
+	<returns>Retourne une DataTable</returns>
+</member><member name="P:PROEVOEditeur2009.My.Resources.Resources.ResourceManager">
+	<summary>
+  Retourne l'instance ResourceManager mise en cache utilisée par cette classe.
+</summary>
+</member><member name="P:PROEVOEditeur2009.My.Resources.Resources.Culture">
+	<summary>
+  Remplace la propriété CurrentUICulture du thread actuel pour toutes
+  les recherches de ressources à l'aide de cette classe de ressource fortement typée.
+</summary>
+</member><member name="P:PROEVOEditeur2009.My.Resources.Resources.Readme">
+	<summary>
+  Recherche une chaîne localisée semblable à                  
+                   ******  PRO-EVO EDITOR 2008  ******
+
+              	     http://www.forum-foot-videos.fr/
+
+************************************************************************
+				DESCRIPTION 
+************************************************************************
+
+This tool allow you to modify the Option File of PES2008 (for PC only).
+
+
+************************************************************************
+                               INSTALLATION 
+************** [le reste de la chaîne a été tronqué]";.
+</summary>
+</member><member name="T:PROEVOEditeur2009.My.Resources.Resources">
+	<summary>
+  Une classe de ressource fortement typée destinée, entre autres, à la consultation des chaînes localisées.
+</summary>
+</member>
+</members>
+</doc>
