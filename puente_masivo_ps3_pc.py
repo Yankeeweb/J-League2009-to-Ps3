@@ -807,6 +807,9 @@ def run_self_tests():
     put_record(asym_ps3, PS3_PLAYERS_OFFSET, "big", 20, 900, b"Gamma", b"GAMMA")
     put_record(asym_pc, PC_PLAYERS_OFFSET, "little", 20, 900, b"Gamma", b"GAMMA")
     put_record(asym_pc, PC_PLAYERS_OFFSET, "little", 21, 900, b"Delta", b"DELTA")
+    put_record(asym_ps3, PS3_PLAYERS_OFFSET, "big", 30, 1000, b"Epsilon", b"EPSILON")
+    put_record(asym_pc, PC_PLAYERS_OFFSET, "little", 35, 1000, b"Epsilon", b"EPSILON")
+    put_record(asym_pc, PC_PLAYERS_OFFSET, "little", 36, 1000, b"Zeta", b"ZETA")
     asym_ps3[0x04:0x08] = (len(asym_ps3) - 0x20).to_bytes(4, "big")
     asym_ps3[0x08:0x0C] = compute_ps3_crc32(asym_ps3).to_bytes(4, "big")
     asym_pc = bytearray(write_pc_crc32(bytes(asym_pc)))
@@ -825,7 +828,11 @@ def run_self_tests():
         slot_map=asym_slot_map,
     )
     validate_manifest_strict(asym_manifest, bytes(asym_ps3), bytes(asym_pc), bytes(asym_pc))
-    if len(asym_pairs) != 2 or any(p["match_rule"] != "duplicate_slot_and_identity" for p in asym_pairs):
+    asym_rules = {p["pid"]: p["match_rule"] for p in asym_pairs}
+    if (len(asym_pairs) != 3
+            or asym_rules.get(800) != "duplicate_slot_and_identity"
+            or asym_rules.get(900) != "duplicate_slot_and_identity"
+            or asym_rules.get(1000) != "duplicate_unique_identity"):
         raise AssertionError("Fallo en duplicados asimétricos.")
     bad_manifest = dict(manifest, version=True)
     try:
