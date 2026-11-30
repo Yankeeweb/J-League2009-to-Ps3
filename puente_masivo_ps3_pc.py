@@ -436,10 +436,10 @@ def validate_manifest_strict(manifest: dict, ps3_orig: bytes, pc_base: bytes, pc
             if len(p3_list) != 1 or len(pc_list) != 1:
                 raise ValueError(f"[BLOQUEO MANIFIESTO] Regla unique_id inválida para ID {pid}.")
         elif rule == "duplicate_slot_and_identity":
-            if len(p3_list) <= 1 or len(pc_list) <= 1 or s3 != sp or not identity_matches(p3_info, pc_info):
+            if (len(p3_list) <= 1 and len(pc_list) <= 1) or s3 != sp or not identity_matches(p3_info, pc_info):
                 raise ValueError(f"[BLOQUEO MANIFIESTO] Regla duplicate_slot_and_identity incumplida en ID {pid}.")
         elif rule == "duplicate_unique_identity":
-            if len(p3_list) <= 1 or len(pc_list) <= 1 or s3 == sp or not identity_matches(p3_info, pc_info):
+            if (len(p3_list) <= 1 and len(pc_list) <= 1) or s3 == sp or not identity_matches(p3_info, pc_info):
                 raise ValueError(f"[BLOQUEO MANIFIESTO] Regla duplicate_unique_identity incumplida en ID {pid}.")
             p3_same = [x for x in p3_list if identity_matches(x, pc_info)]
             pc_same = [x for x in pc_list if identity_matches(p3_info, x)]
@@ -797,6 +797,36 @@ def run_self_tests():
     auth = validate_manifest_strict(manifest, bytes(f_ps3), bytes(f_pc), bytes(f_pc))
     if auth["physical_enabled"] is not False:
         raise AssertionError("Fallo en manifiesto válido.")
+
+    # Caso asimétrico: el ID está duplicado solo en uno de los dos archivos.
+    asym_ps3 = bytearray(PS3_EXPECTED_SIZE)
+    asym_pc = bytearray(PC_EXPECTED_SIZE)
+    put_record(asym_ps3, PS3_PLAYERS_OFFSET, "big", 10, 800, b"Alpha", b"ALPHA")
+    put_record(asym_ps3, PS3_PLAYERS_OFFSET, "big", 11, 800, b"Beta", b"BETA")
+    put_record(asym_pc, PC_PLAYERS_OFFSET, "little", 10, 800, b"Alpha", b"ALPHA")
+    put_record(asym_ps3, PS3_PLAYERS_OFFSET, "big", 20, 900, b"Gamma", b"GAMMA")
+    put_record(asym_pc, PC_PLAYERS_OFFSET, "little", 20, 900, b"Gamma", b"GAMMA")
+    put_record(asym_pc, PC_PLAYERS_OFFSET, "little", 21, 900, b"Delta", b"DELTA")
+    asym_ps3[0x04:0x08] = (len(asym_ps3) - 0x20).to_bytes(4, "big")
+    asym_ps3[0x08:0x0C] = compute_ps3_crc32(asym_ps3).to_bytes(4, "big")
+    asym_pc = bytearray(write_pc_crc32(bytes(asym_pc)))
+    _, asym_ps3_by_id, _, _ = index_records_with_duplicates(bytes(asym_ps3), PS3_PLAYERS_OFFSET, "big", "ASYM_PS3")
+    _, asym_pc_by_id, _, _ = index_records_with_duplicates(bytes(asym_pc), PC_PLAYERS_OFFSET, "little", "ASYM_PC")
+    asym_pairs, _, _, _ = resolve_player_correspondence(asym_ps3_by_id, asym_pc_by_id)
+    asym_slot_map = [{
+        "pid": p["pid"], "ps3_occ": p["ps3_occ"], "pc_occ": p["pc_occ"],
+        "ps3_slot": p["ps3_slot"], "pc_slot": p["pc_slot"], "match_rule": p["match_rule"],
+    } for p in asym_pairs]
+    asym_manifest = dict(
+        manifest,
+        ps3_original_sha256=sha256_bytes(bytes(asym_ps3)),
+        pc_template_sha256=sha256_bytes(bytes(asym_pc)),
+        baseline_sha256=sha256_bytes(bytes(asym_pc)),
+        slot_map=asym_slot_map,
+    )
+    validate_manifest_strict(asym_manifest, bytes(asym_ps3), bytes(asym_pc), bytes(asym_pc))
+    if len(asym_pairs) != 2 or any(p["match_rule"] != "duplicate_slot_and_identity" for p in asym_pairs):
+        raise AssertionError("Fallo en duplicados asimétricos.")
     bad_manifest = dict(manifest, version=True)
     try:
         validate_manifest_strict(bad_manifest, bytes(f_ps3), bytes(f_pc))
