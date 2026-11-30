@@ -1,0 +1,302 @@
+{
+  "archivos": {
+    "unnamed_1160": {
+      "archivo": "unnamed_1160.bin",
+      "bytes": 591248,
+      "sha256": "7c0d92850d0808cbc7daadc9a1c0edbad612bc6c863a20a1bfe8da66a3419bb6",
+      "cabecera": "00 01 01 57 45 53 59 53 00 09 05 72 00 16 a2 e0",
+      "flag_compresion": 1,
+      "tam_comprimido_declarado": 591218,
+      "tam_descomprimido_declarado": 1483488,
+      "bytes_finales_fuera_del_payload": 14,
+      "relleno_final_cero": true,
+      "bytes_sin_usar_dentro_payload": 0,
+      "relleno_zlib_cero": true,
+      "tam_descomprimido_real": 1483488,
+      "tamano_descomprimido_coincide": true,
+      "cantidad_bloques": 4,
+      "directorio_offset": 8,
+      "bloques": [
+        {
+          "bloque": 0,
+          "offset": 64,
+          "longitud": 1362744,
+          "marca": "FFFFFFF0",
+          "alineado_16": true
+        },
+        {
+          "bloque": 1,
+          "offset": 1362816,
+          "longitud": 35968,
+          "marca": "FFFFFFF0",
+          "alineado_16": true
+        },
+        {
+          "bloque": 2,
+          "offset": 1398784,
+          "longitud": 8992,
+          "marca": "FFFFFFF0",
+          "alineado_16": true
+        },
+        {
+          "bloque": 3,
+          "offset": 1407776,
+          "longitud": 75708,
+          "marca": "FFFFFFF0",
+          "alineado_16": true
+        }
+      ]
+    },
+    "edit01_base": {
+      "archivo": "DATA_base.BIN",
+      "bytes": 3747344,
+      "sha256": "d35cadfffed16b475b127ca15742b916f76a431d16286c589674aa84dfefd760",
+      "longitud_declarada": 3747312,
+      "longitud_esperada": 3747312,
+      "longitud_ok": true,
+      "crc_declarado": "3746A5D1",
+      "crc_calculado": "3746A5D1",
+      "crc_ok": true,
+      "jugadores_unicos": 5949,
+      "registros_con_id": 5949,
+      "ranuras_vacias": 551,
+      "plantillas_libres": 160,
+      "ids_duplicados": [],
+      "orden_creciente": true,
+      "bytes_adicionales": 2272784
+    },
+    "edit01_prueba": {
+      "archivo": "DATA_Ortega.BIN",
+      "bytes": 3747344,
+      "sha256": "db8c180546c75b39750569f5ceb87ceb20742068cdb4e7f701a3e38d25ed496e",
+      "longitud_declarada": 3747312,
+      "longitud_esperada": 3747312,
+      "longitud_ok": true,
+      "crc_declarado": "482BB8A1",
+      "crc_calculado": "482BB8A1",
+      "crc_ok": true,
+      "jugadores_unicos": 6308,
+      "registros_con_id": 6308,
+      "ranuras_vacias": 192,
+      "plantillas_libres": 160,
+      "ids_duplicados": [],
+      "orden_creciente": true,
+      "bytes_adicionales": 2272784
+    },
+    "unnamed_1163": {
+      "archivo": "unnamed_1163.bin",
+      "bytes": 5120,
+      "sha256": "24018dd5108e93cf1e7f0091a3050c447ec9d86cdbf700bb4337f25053ab1637",
+      "cabecera": "00 01 01 57 45 53 59 53 00 00 13 e6 00 00 21 e0",
+      "flag_compresion": 1,
+      "tam_comprimido_declarado": 5094,
+      "tam_descomprimido_declarado": 8672,
+      "bytes_finales_fuera_del_payload": 10,
+      "relleno_final_cero": true,
+      "bytes_sin_usar_dentro_payload": 0,
+      "relleno_zlib_cero": true,
+      "tam_descomprimido_real": 8672,
+      "tamano_descomprimido_coincide": true,
+      "cantidad_bloques": 13,
+      "directorio_offset": 8,
+      "bloques": [
+        {
+          "bloque": 0,
+          "offset": 176,
+          "longitud": 116,
+          "marca": "FFFFFFF0",
+          "alineado_16": true
+        },
+        {
+          "bloque": 1,
+          "offset": 304,
+          "longitud": 44,
+          "marca": "FFFFFFF0",
+          "alineado_16": true
+        },
+        {
+          "bloque": 2,
+          "offset": 352,
+          "longitud": 648,
+          "marca": "FFFFFFF0",
+          "alineado_16": true
+        },
+        {
+          "bloque": 3,
+          "offset": 1008,
+          "longitud": 644,
+          "marca": "FFFFFFF0",
+          "alineado_16": true
+        },
+        {
+          "bloque": 4,
+          "offset": 1664,
+          "longitud": 564,
+          "marca": "FFFFFFF0",
+          "alineado_16": true
+        },
+        {
+          "bloque": 5,
+          "offset": 2240,
+          "longitud": 296,
+          "marca": "FFFFFFF0",
+          "alineado_16": true
+        },
+        {
+          "bloque": 6,
+          "offset": 2544,
+          "longitud": 296,
+          "marca": "FFFFFFF0",
+          "alineado_16": true
+        },
+        {
+          "bloque": 7,
+          "offset": 2848,
+          "longitud": 296,
+          "marca": "FFFFFFF0",
+          "alineado_16": true
+        },
+        {
+          "bloque": 8,
+          "offset": 3152,
+          "longitud": 1664,
+          "marca": "FFFFFFF0",
+          "alineado_16": true
+        },
+        {
+          "bloque": 9,
+          "offset": 4816,
+          "longitud": 144,
+          "marca": "FFFFFFF0",
+          "alineado_16": true
+        },
+        {
+          "bloque": 10,
+          "offset": 4960,
+          "longitud": 1176,
+          "marca": "FFFFFFF0",
+          "alineado_16": true
+        },
+        {
+          "bloque": 11,
+          "offset": 6144,
+          "longitud": 132,
+          "marca": "FFFFFFF0",
+          "alineado_16": true
+        },
+        {
+          "bloque": 12,
+          "offset": 6288,
+          "longitud": 2372,
+          "marca": "FFFFFFF0",
+          "alineado_16": true
+        }
+      ]
+    }
+  },
+  "advertencias": [
+    "Hay registros distintos entre 1160 y EDIT01 prueba"
+  ],
+  "unnamed_1160_dimensiones": [
+    {
+      "bloque": 0,
+      "offset": 64,
+      "longitud": 1362744,
+      "unidad_esperada": 216,
+      "registros": 6309,
+      "resto": 0
+    },
+    {
+      "bloque": 1,
+      "offset": 1362816,
+      "longitud": 35968,
+      "unidad_esperada": 128,
+      "registros": 281,
+      "resto": 0
+    },
+    {
+      "bloque": 2,
+      "offset": 1398784,
+      "longitud": 8992,
+      "unidad_esperada": 32,
+      "registros": 281,
+      "resto": 0
+    },
+    {
+      "bloque": 3,
+      "offset": 1407776,
+      "longitud": 75708,
+      "unidad_esperada": 12,
+      "registros": 6309,
+      "resto": 0
+    }
+  ],
+  "unnamed_1160_resumen": {
+    "jugadores_registros": 6308,
+    "jugadores_ids_unicos": 6308,
+    "ids_duplicados": 0,
+    "plantillas": 281,
+    "ids_referenciados": 5566,
+    "ids_sin_registro": 0,
+    "repeticiones_plantillas": 0,
+    "bloque3_ids_alineados": 0,
+    "bloque3_registros": 6309
+  },
+  "unnamed_1163": {
+    "cantidad_bloques": 13,
+    "valores_por_bloque": {
+      "0": 28,
+      "1": 10,
+      "2": 161,
+      "3": 160,
+      "4": 140,
+      "5": 73,
+      "6": 73,
+      "7": 73,
+      "8": 415,
+      "9": 35,
+      "10": 293,
+      "11": 32,
+      "12": 592
+    },
+    "jugadores_sin_plantilla": 742,
+    "union_bloques_1_4_7_12": 742,
+    "union_igual_jugadores_sin_plantilla": true,
+    "b5_menos_65536_igual_b6": true
+  },
+  "comparacion_edit01": {
+    "1160_vs_prueba": {
+      "identicos": 6284,
+      "distintos": 24,
+      "solo_1160": 0,
+      "solo_prueba": 0,
+      "misma_ranura": 6308
+    },
+    "1160_vs_base": {
+      "identicos": 3634,
+      "distintos": 2315,
+      "solo_1160": 359,
+      "solo_base": 0
+    },
+    "plantillas_identicas": {
+      "prueba": 280,
+      "base": 145
+    }
+  },
+  "ausentes_edit01_base": {
+    "total": 359,
+    "presentes_en_prueba": 359,
+    "referenciados_en_plantillas": 359,
+    "sin_referencia": 0
+  },
+  "conclusiones": {
+    "1160_registros": 6308,
+    "1160_ids_unicos": 6308,
+    "1160_sin_ids_duplicados": true,
+    "bloque0_completo_en_registros": true,
+    "plantillas_sin_ids_desconocidos": true,
+    "EDIT01_prueba_mismos_ids_que_1160": true,
+    "EDIT01_prueba_registros_identicos_1160": false,
+    "359_ausentes_confirmados": 359
+  }
+}

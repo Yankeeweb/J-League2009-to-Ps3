@@ -1,0 +1,95 @@
+========================================
+UNNAMED_1160
+========================================
+Archivo: unnamed_1160.bin
+Bytes: 591248
+SHA-256: 7c0d92850d0808cbc7daadc9a1c0edbad612bc6c863a20a1bfe8da66a3419bb6
+Bloques: 4
+Descomprimido: 1483488 bytes
+Bloque 0: offset 0x40 | 1362744 bytes | unidad 216 | registros 6309 | resto 0
+Bloque 1: offset 0x14CB80 | 35968 bytes | unidad 128 | registros 281 | resto 0
+Bloque 2: offset 0x155800 | 8992 bytes | unidad 32 | registros 281 | resto 0
+Bloque 3: offset 0x157B20 | 75708 bytes | unidad 12 | registros 6309 | resto 0
+
+Jugadores en bloque 0: 6308
+IDs unicos: 6308
+IDs duplicados: 0
+Plantillas: 281
+IDs distintos referenciados: 5566
+IDs de plantilla sin registro en bloque 0: 0
+Repeticiones dentro de plantillas: 0
+Bloque 3: IDs alineados con bloque 0: 0 de 6308
+
+========================================
+EDIT01
+========================================
+BASE: 3747344 bytes | jugadores 5949 | vacias 551 | marcadores 160 | CRC OK
+SHA-256: d35cadfffed16b475b127ca15742b916f76a431d16286c589674aa84dfefd760
+PRUEBA: 3747344 bytes | jugadores 6308 | vacias 192 | marcadores 160 | CRC OK
+SHA-256: db8c180546c75b39750569f5ceb87ceb20742068cdb4e7f701a3e38d25ed496e
+
+1160 VS EDIT01 PRUEBA
+Registros identicos: 6284
+Registros distintos: 24
+Solo en 1160: 0
+Solo en prueba: 0
+Misma ranura: 6308
+
+1160 VS EDIT01 BASE
+Registros identicos: 3634
+Registros distintos: 2315
+Solo en 1160: 359
+Solo en base: 0
+
+Plantillas identicas: prueba 280/281 | base 145/281
+
+========================================
+JUGADORES AUSENTES DEL EDIT01 BASE
+========================================
+Total: 359
+Presentes en EDIT01 prueba: 359
+Referenciados por plantillas: 359
+Ausentes sin referencia de plantilla: 0
+
+========================================
+UNNAMED_1163
+========================================
+Bloques: 13
+SHA-256: 24018dd5108e93cf1e7f0091a3050c447ec9d86cdbf700bb4337f25053ab1637
+B00: 28 valores | 28 unicos | en 1160 28 | >=65536 0 | en plantillas 28
+B01: 10 valores | 10 unicos | en 1160 10 | >=65536 0 | en plantillas 0
+B02: 161 valores | 161 unicos | en 1160 161 | >=65536 161 | en plantillas 161
+B03: 160 valores | 160 unicos | en 1160 160 | >=65536 160 | en plantillas 160
+B04: 140 valores | 140 unicos | en 1160 140 | >=65536 0 | en plantillas 0
+B05: 73 valores | 73 unicos | en 1160 73 | >=65536 73 | en plantillas 73
+B06: 73 valores | 73 unicos | en 1160 73 | >=65536 0 | en plantillas 73
+B07: 73 valores | 73 unicos | en 1160 73 | >=65536 0 | en plantillas 0
+B08: 415 valores | 415 unicos | en 1160 415 | >=65536 0 | en plantillas 415
+B09: 35 valores | 35 unicos | en 1160 35 | >=65536 0 | en plantillas 35
+B10: 293 valores | 293 unicos | en 1160 293 | >=65536 293 | en plantillas 293
+B11: 32 valores | 32 unicos | en 1160 32 | >=65536 0 | en plantillas 32
+B12: 592 valores | 592 unicos | en 1160 592 | >=65536 25 | en plantillas 0
+
+Jugadores 1160 sin plantilla: 742
+Union de bloques 1,4,7,12: 742
+Coincidencia exacta entre ambos conjuntos: True
+Relacion B5[i]-65536 == B6[i]: True
+
+NOTA: los bloques de unnamed_1163 se informan sin atribuirles funcion de bloqueo o eliminacion.
+
+========================================
+ADVERTENCIAS
+========================================
+- Hay registros distintos entre 1160 y EDIT01 prueba
+
+========================================
+CONCLUSIONES ESTRUCTURALES
+========================================
+1160_registros: 6308
+1160_ids_unicos: 6308
+1160_sin_ids_duplicados: True
+bloque0_completo_en_registros: True
+plantillas_sin_ids_desconocidos: True
+EDIT01_prueba_mismos_ids_que_1160: True
+EDIT01_prueba_registros_identicos_1160: False
+359_ausentes_confirmados: 359
