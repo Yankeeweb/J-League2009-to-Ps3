@@ -1,0 +1,10 @@
+Objetivo PS3 -> BE: 0x42B72566 | LE: 0x6625B742
+
+0x00 -> EOF (con 0x08..0x0B = 0x00)                  | std=0x42B72566 | jam=0xBD48DA99 | init0=0x78775256  <--- ¡COINCIDENCIA EXACTA!
+0x00 -> EOF (con 0x08..0x0B = 0xFF)                  | std=0x39081E61 | jam=0xC6F7E19E | init0=0x03C86951
+0x0C -> EOF                                          | std=0x45A0AD1C | jam=0xBA5F52E3 | init0=0x2ED08409
+0x10 -> EOF                                          | std=0xAF44C5D9 | jam=0x50BB3A26 | init0=0x834C7A06
+0x20 -> EOF                                          | std=0x16D4E0C6 | jam=0xE92B1F39 | init0=0x834C7A06
+0x20 -> 0x15F380 (solo 6660 jugadores)               | std=0x1273161B | jam=0xED8CE9E4 | init0=0xC9C6A03B
+0x20 -> 0x168000 (jugadores + plantillas)            | std=0x2479AD44 | jam=0xDB8652BB | init0=0x5735465B
+0x20 -> 0x16A320 (jugadores + plantillas + dorsales) | std=0x6683B95C | jam=0x997C46A3 | init0=0xD7CABA04

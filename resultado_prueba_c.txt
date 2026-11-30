@@ -1,0 +1,33 @@
+
+================================================================================
+COMPARACIÓN COMPLETA: PASO 1: LAB INICIAL vs GUARDADO SIN CAMBIOS
+Archivo A: LAB_PES2009_EDIT01.bin (3747600 bytes)
+Archivo B: LAB_GUARDADO_SIN_CAMBIOS.bin (3747600 bytes)
+================================================================================
+Total de bytes diferentes (en rango común): 4
+  Offset 0x000108: 0x02 -> 0xE3 | Cabecera PC
+  Offset 0x000109: 0x05 -> 0xD8 | Cabecera PC
+  Offset 0x00010A: 0xF6 -> 0xEB | Cabecera PC
+  Offset 0x00010B: 0xC2 -> 0x9B | Cabecera PC
+
+================================================================================
+COMPARACIÓN COMPLETA: PASO 2: GUARDADO SIN CAMBIOS vs ATTACK 74
+Archivo A: LAB_GUARDADO_SIN_CAMBIOS.bin (3747600 bytes)
+Archivo B: LAB_ATTACK_74.bin (3747600 bytes)
+================================================================================
+Total de bytes diferentes (en rango común): 8
+  Offset 0x000108: 0xE3 -> 0x7F | Cabecera PC
+  Offset 0x000109: 0xD8 -> 0xBD | Cabecera PC
+  Offset 0x00010A: 0xEB -> 0x45 | Cabecera PC
+  Offset 0x00010B: 0x9B -> 0xF3 | Cabecera PC
+  Offset 0x000268: 0x00 -> 0xFF | Jugadores (Slot 1, +0x70)
+  Offset 0x000269: 0x00 -> 0xFF | Jugadores (Slot 1, +0x71)
+  Offset 0x00026E: 0x49 -> 0x4A | Jugadores (Slot 1, +0x76)
+  Offset 0x00028E: 0x44 -> 0x33 | Jugadores (Slot 1, +0x96)
+
+================================================================================
+PASO 3: VERIFICACIÓN DE RETORNO PC -> PS3 (YAMASE +0x76 Attack)
+================================================================================
+  Byte PC (+0x76)           : 0x4A (stat=74, MSB=0)
+  Byte PS3 (ROL 1)          : 0x94 (stat=74, LSB=0)
+  Coincide con hipótesis 0x4A -> 0x94: True
