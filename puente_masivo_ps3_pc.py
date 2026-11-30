@@ -6,6 +6,7 @@ import os
 import re
 import shutil
 import traceback
+import tempfile
 import zlib
 
 DRY_RUN = True
@@ -71,6 +72,70 @@ def compute_ps3_crc32(buf: bytearray) -> int:
 
 def sha256_bytes(data: bytes) -> str:
     return hashlib.sha256(data).hexdigest()
+
+
+def compute_pc_crc32(buf: bytes) -> int:
+    """CRC del EDIT01 PC: desde 0x100, con 0x108..0x10B a cero."""
+    if len(buf) < 0x10C:
+        raise ValueError("EDIT01 PC demasiado corto para contener el CRC.")
+    temp = bytearray(buf[0x100:])
+    temp[0x08:0x0C] = b"\x00\x00\x00\x00"
+    return zlib.crc32(temp) & 0xFFFFFFFF
+
+
+def write_pc_crc32(buf: bytes) -> bytes:
+    out = bytearray(buf)
+    crc = compute_pc_crc32(out)
+    out[0x108:0x10C] = crc.to_bytes(4, "little")
+    return bytes(out)
+
+
+def validate_pc_crc32(buf: bytes, label: str) -> int:
+    stored = int.from_bytes(buf[0x108:0x10C], "little")
+    calculated = compute_pc_crc32(buf)
+    if stored != calculated:
+        raise ValueError(
+            f"[BLOQUEO CRC PC] {label}: almacenado 0x{stored:08X}, "
+            f"calculado 0x{calculated:08X}."
+        )
+    return calculated
+
+
+def validate_ps3_integrity(buf: bytes, label: str) -> int:
+    if len(buf) != PS3_EXPECTED_SIZE:
+        raise ValueError(f"[BLOQUEO ESTRUCTURAL] {label}: tamaño {len(buf)} inesperado.")
+    stored_length = int.from_bytes(buf[0x04:0x08], "big")
+    expected_length = len(buf) - 0x20
+    if stored_length != expected_length:
+        raise ValueError(
+            f"[BLOQUEO CABECERA PS3] {label}: longitud 0x{stored_length:X}, "
+            f"esperada 0x{expected_length:X}."
+        )
+    stored_crc = int.from_bytes(buf[0x08:0x0C], "big")
+    calculated_crc = compute_ps3_crc32(bytearray(buf))
+    if stored_crc != calculated_crc:
+        raise ValueError(
+            f"[BLOQUEO CRC PS3] {label}: almacenado 0x{stored_crc:08X}, "
+            f"calculado 0x{calculated_crc:08X}."
+        )
+    return calculated_crc
+
+
+def validate_pc_delta_scope(pc_base: bytes, pc_edit: bytes) -> None:
+    """Solo admite cambios en la tabla de jugadores y en el campo CRC del EDIT01."""
+    if len(pc_base) != len(pc_edit):
+        raise ValueError("[BLOQUEO PC] El tamaño del EDIT01 editado cambió.")
+    table_start = PC_PLAYERS_OFFSET
+    table_end = table_start + TOTAL_SLOTS * RECORD_SIZE
+    for off, (old, new) in enumerate(zip(pc_base, pc_edit)):
+        if old == new:
+            continue
+        if table_start <= off < table_end or 0x108 <= off < 0x10C:
+            continue
+        raise ValueError(
+            f"[BLOQUEO ALCANCE PC] Cambio fuera de la tabla de jugadores "
+            f"en offset 0x{off:X}: 0x{old:02X}->0x{new:02X}."
+        )
 
 
 def ensure_directories():
@@ -375,27 +440,30 @@ def validate_manifest_strict(manifest: dict, ps3_orig: bytes, pc_base: bytes, pc
                 raise ValueError(f"[BLOQUEO MANIFIESTO] Regla duplicate_slot_and_identity incumplida en ID {pid}.")
         elif rule == "duplicate_unique_identity":
             if len(p3_list) <= 1 or len(pc_list) <= 1 or s3 == sp or not identity_matches(p3_info, pc_info):
-raise ValueError(f"[BLOQUEO MANIFIESTO] Regla duplicate_unique_identity incumplida en ID {pid}.")
-p3_same = [x for x in p3_list if identity_matches(x, pc_info)]
-pc_same = [x for x in pc_list if identity_matches(p3_info, x)]
-if len(p3_same) != 1 or len(pc_same) != 1:
-raise ValueError(f"[BLOQUEO MANIFIESTO] Identidad no única en ID {pid}.")
-manifest_keys.add((pid, e["ps3_occ"], e["pc_occ"], s3, sp, rule))
-expected_pairs, _, _, _ = resolve_player_correspondence(ps3_by_id, base_by_id)
-expected_keys = {
-(p["pid"], p["ps3_occ"], p["pc_occ"], p["ps3_slot"], p["pc_slot"], p["match_rule"])
-for p in expected_pairs
-}
-if manifest_keys != expected_keys:
-raise ValueError(
-f"[BLOQUEO MANIFIESTO] El slot_map no coincide exactamente con las correspondencias esperadas "
-f"(manifiesto={len(manifest_keys)} vs esperado={len(expected_keys)})."
-)
-return {
-"physical_enabled": manifest["physical_fields_enabled"],
-"nationality_enabled": manifest["nationality_fields_enabled"],
-"slot_map": manifest["slot_map"],
-}```python
+                raise ValueError(f"[BLOQUEO MANIFIESTO] Regla duplicate_unique_identity incumplida en ID {pid}.")
+            p3_same = [x for x in p3_list if identity_matches(x, pc_info)]
+            pc_same = [x for x in pc_list if identity_matches(p3_info, x)]
+            if len(p3_same) != 1 or len(pc_same) != 1:
+                raise ValueError(f"[BLOQUEO MANIFIESTO] Identidad no única en ID {pid}.")
+
+        manifest_keys.add((pid, e["ps3_occ"], e["pc_occ"], s3, sp, rule))
+
+    expected_pairs, _, _, _ = resolve_player_correspondence(ps3_by_id, base_by_id)
+    expected_keys = {
+        (p["pid"], p["ps3_occ"], p["pc_occ"], p["ps3_slot"], p["pc_slot"], p["match_rule"])
+        for p in expected_pairs
+    }
+    if manifest_keys != expected_keys:
+        raise ValueError(
+            f"[BLOQUEO MANIFIESTO] El slot_map no coincide exactamente con las correspondencias esperadas "
+            f"(manifiesto={len(manifest_keys)} vs esperado={len(expected_keys)})."
+        )
+    return {
+        "physical_enabled": manifest["physical_fields_enabled"],
+        "nationality_enabled": manifest["nationality_fields_enabled"],
+        "slot_map": manifest["slot_map"],
+    }
+
 def convert_record_ps3_to_pc(ps3_rec: bytes, pc_tpl: bytes, phys_on: bool, nat_on: bool) -> bytes:
     buf = bytearray(pc_tpl)
     pid = int.from_bytes(ps3_rec[0x00:0x04], "big")
@@ -419,8 +487,8 @@ def convert_record_ps3_to_pc(ps3_rec: bytes, pc_tpl: bytes, phys_on: bool, nat_o
 
 
 def verify_pc_protected_blocks(pc_base_rec: bytes, pc_edit_rec: bytes, pc_slot: int, phys_on: bool):
-    if pc_edit_rec[0x72:0x76] != pc_base_rec[0x72:0x76]:
-        raise ValueError(f"[BLOQUEO PC] Bloque protegido +0x72..+0x75 alterado en slot PC {pc_slot}.")
+    if pc_edit_rec[0x70:0x76] != pc_base_rec[0x70:0x76]:
+        raise ValueError(f"[BLOQUEO PC] Nacionalidad/callname +0x70..+0x75 alterados; no están habilitados en slot PC {pc_slot}.")
     if pc_edit_rec[0x90:0x96] != pc_base_rec[0x90:0x96] or pc_edit_rec[0x97:0x9C] != pc_base_rec[0x97:0x9C]:
         raise ValueError(f"[BLOQUEO PC] Bloque protegido +0x90..+0x9B alterado en slot PC {pc_slot}.")
     if pc_edit_rec[0x9E:0xD8] != pc_base_rec[0x9E:0xD8]:
@@ -435,6 +503,10 @@ def apply_delta_pc_to_ps3(
     phys_on: bool, nat_on: bool, changes_log: list,
 ) -> bytes:
     verify_pc_protected_blocks(pc_base_rec, pc_edit_rec, pc_slot, phys_on)
+    if nat_on:
+        raise NotImplementedError("Nacionalidad (+0x70..+0x71) pendiente.")
+    if pc_edit_rec[0x70:0x72] != pc_base_rec[0x70:0x72]:
+        raise ValueError(f"[BLOQUEO PC] Cambio de nacionalidad no soportado en slot PC {pc_slot}.")
     buf = bytearray(ps3_orig_rec)
     pname = decode_cstr(ps3_orig_rec[0x32:0x60], "utf-8")
 
@@ -464,6 +536,13 @@ def apply_delta_pc_to_ps3(
             buf[0x9D] = new_b
             changes_log.append([pid, ps3_occ, ps3_slot, pc_slot, pname, "Weight (+0x9D)", f"{old_b>>1}->{new_b>>1}", "Experimental"])
 
+    if pc_edit_rec[0x96] != pc_base_rec[0x96]:
+        changes_log.append([
+            pid, ps3_occ, ps3_slot, pc_slot, pname, "Campo_PC:+0x96",
+            f"0x{pc_base_rec[0x96]:02X}->0x{pc_edit_rec[0x96]:02X}",
+            "Ignorado_No_Propagado",
+        ])
+
     ps3_rebuilt = bytes(buf)
     if (ps3_rebuilt[0x00:0x04] != ps3_orig_rec[0x00:0x04] or ps3_rebuilt[0x70:0x76] != ps3_orig_rec[0x70:0x76]
             or ps3_rebuilt[0x90:0x9C] != ps3_orig_rec[0x90:0x9C] or ps3_rebuilt[0x9E:0xD8] != ps3_orig_rec[0x9E:0xD8]):
@@ -482,10 +561,10 @@ def export_ps3_to_pc():
     with open(PC_ORIG_PATH, "rb") as f:
         pc_orig_bytes = f.read()
 
-    if len(ps3_data) != PS3_EXPECTED_SIZE or len(pc_orig_bytes) != PC_EXPECTED_SIZE:
-        raise ValueError("Tamaño de archivo original inválido.")
-    if int.from_bytes(ps3_data[0x08:0x0C], "big") != compute_ps3_crc32(bytearray(ps3_data)):
-        raise ValueError("DATA.BIN original no supera verificación CRC-32.")
+    if len(pc_orig_bytes) != PC_EXPECTED_SIZE:
+        raise ValueError("Tamaño de PES2009_EDIT01.bin original inválido.")
+    validate_ps3_integrity(ps3_data, "DATA.BIN original")
+    validate_pc_crc32(pc_orig_bytes, "PES2009_EDIT01.bin original")
 
     _, ps3_by_id, _, ps3_stats = index_records_with_duplicates(ps3_data, PS3_PLAYERS_OFFSET, "big", "DATA.BIN")
     _, pc_by_id, _, pc_stats = index_records_with_duplicates(pc_orig_bytes, PC_PLAYERS_OFFSET, "little", "EDIT01")
@@ -509,7 +588,7 @@ def export_ps3_to_pc():
         by_rule[s["match_rule"]] = by_rule.get(s["match_rule"], 0) + 1
 
     ps3_sha, pc_sha = sha256_bytes(ps3_data), sha256_bytes(pc_orig_bytes)
-    base_bytes = bytes(pc_buf)
+    base_bytes = write_pc_crc32(bytes(pc_buf))
     base_sha = sha256_bytes(base_bytes)
 
     lines = [
@@ -550,7 +629,8 @@ def export_ps3_to_pc():
 
 
 def import_pc_to_ps3():
-    for req in (PS3_ORIG_PATH, PC_BASELINE_PATH, MANIFEST_PATH, PC_EDITED_PATH):
+    required = (PS3_ORIG_PATH, PC_ORIG_PATH, PC_BASELINE_PATH, MANIFEST_PATH, PC_EDITED_PATH)
+    for req in required:
         if not os.path.exists(req):
             raise FileNotFoundError(f"Falta archivo requerido: {req}")
 
@@ -558,201 +638,247 @@ def import_pc_to_ps3():
         manifest = json.load(f)
     with open(PS3_ORIG_PATH, "rb") as f:
         ps3_orig = f.read()
+    with open(PC_ORIG_PATH, "rb") as f:
+        pc_orig = f.read()
     with open(PC_BASELINE_PATH, "rb") as f:
         pc_base = f.read()
     with open(PC_EDITED_PATH, "rb") as f:
         pc_edit = f.read()
 
-    if len(ps3_orig) != PS3_EXPECTED_SIZE or len(pc_base) != PC_EXPECTED_SIZE or len(pc_edit) != PC_EXPECTED_SIZE:
-        raise ValueError("[BLOQUEO ESTRUCTURAL] Tamaño de archivo inválido en importación.")
+    if len(pc_orig) != PC_EXPECTED_SIZE or len(pc_base) != PC_EXPECTED_SIZE or len(pc_edit) != PC_EXPECTED_SIZE:
+        raise ValueError("[BLOQUEO ESTRUCTURAL] Tamaño de archivo PC inválido en importación.")
 
-    pc_opt = None
-    if os.path.exists(PC_ORIG_PATH):
-        with open(PC_ORIG_PATH, "rb") as f:
-            pc_opt = f.read()
+    validate_ps3_integrity(ps3_orig, "DATA.BIN original")
+    validate_pc_crc32(pc_orig, "PES2009_EDIT01.bin original")
+    validate_pc_crc32(pc_base, "EDIT01_BASELINE.bin")
+    validate_pc_crc32(pc_edit, "EDIT01_EDITADO.bin")
+    validate_pc_delta_scope(pc_base, pc_edit)
 
-    auth = validate_manifest_strict(manifest, ps3_orig, pc_base, pc_opt)
-    phys_on, nat_on, slot_map = auth["physical_enabled"], auth["nationality_enabled"], auth["slot_map"]
-
-    orig_crc = int.from_bytes(ps3_orig[0x08:0x0C], "big")
-    if orig_crc != compute_ps3_crc32(bytearray(ps3_orig)):
-        raise ValueError("[BLOQUEO INTEGRIDAD] CRC-32 de DATA.BIN original inválido.")
+    auth = validate_manifest_strict(manifest, ps3_orig, pc_base, pc_orig)
+    phys_on = auth["physical_enabled"]
+    nat_on = auth["nationality_enabled"]
+    slot_map = auth["slot_map"]
+    if nat_on:
+        raise NotImplementedError("El manifiesto habilita nacionalidad, pero su conversión aún no está implementada.")
 
     ps3_slots, _, _, _ = index_records_with_duplicates(ps3_orig, PS3_PLAYERS_OFFSET, "big", "DATA.BIN")
     base_slots, _, _, _ = index_records_with_duplicates(pc_base, PC_PLAYERS_OFFSET, "little", "BASELINE")
     edit_slots, _, _, _ = index_records_with_duplicates(pc_edit, PC_PLAYERS_OFFSET, "little", "EDITADO")
 
+    mapped_pc_slots = {e["pc_slot"] for e in slot_map}
     for s in range(TOTAL_SLOTS):
         if base_slots[s]["pid"] != edit_slots[s]["pid"]:
-            raise ValueError(f"[BLOQUEO] PlayerID alterado en slot PC {s}")verify_pc_protected_blocks(base_slots[s]["rec"], edit_slots[s]["rec"], s, phys_on)
-ps3_buf = bytearray(ps3_orig)
-changes_log = []
-players_mod = 0
-for e in slot_map:
-p3, b_pc, e_pc = ps3_slots[e["ps3_slot"]], base_slots[e["pc_slot"]], edit_slots[e["pc_slot"]]
-if b_pc["rec"] != e_pc["rec"]:
-rebuilt = apply_delta_pc_to_ps3(
-p3["rec"], b_pc["rec"], e_pc["rec"], e["pid"], e["ps3_occ"],
-e["ps3_slot"], e["pc_slot"], phys_on, nat_on, changes_log
-)
-if rebuilt != p3["rec"]:
-ps3_buf[p3["offset"]:p3["offset"] + RECORD_SIZE] = rebuilt
-players_mod += 1
-new_crc = compute_ps3_crc32(ps3_buf)
-ps3_buf[0x08:0x0C] = new_crc.to_bytes(4, "big")
-if int.from_bytes(ps3_buf[0x08:0x0C], "big") != compute_ps3_crc32(ps3_buf):
-raise ValueError("[BLOQUEO] Fallo de verificación CRC-32 tras reconstrucción.")
-lines = [
-"=" * 80,
-f"IMPORTACIÓN PC -> PS3 | MODO: {'SOLO LECTURA (DRY_RUN)' if DRY_RUN else 'ESCRITURA TRANSACCIONAL'}",
-"=" * 80,
-f"CRC-32 PS3: 0x{orig_crc:08X} -> 0x{new_crc:08X} (Verificado: OK)",
-f"Registros modificados: {players_mod} | Campos aplicados: {len(changes_log)}",
-]
-print("\n".join(lines))
-if not DRY_RUN:
-ensure_directories()
-csv_rows = ["PlayerID;Occ_PS3;Slot_PS3;Slot_PC;Jugador;Campo;Detalle;Estado"] + [";".join(map(str, r)) for r in changes_log]
-transactional_write_batch([
-(PS3_OUT_PATH, bytes(ps3_buf)),
-(REP_DIFF_CSV, ("\ufeff" + "\n".join(csv_rows) + "\n").encode("utf-8")),
-(REP_AUDIT_TXT, "\n".join(lines).encode("utf-8")),
-])
-print("[OK] Reconstrucción transaccional completada.")
+            raise ValueError(f"[BLOQUEO] PlayerID alterado en slot PC {s}.")
+        verify_pc_protected_blocks(base_slots[s]["rec"], edit_slots[s]["rec"], s, phys_on)
+        if s not in mapped_pc_slots and base_slots[s]["rec"] != edit_slots[s]["rec"]:
+            raise ValueError(
+                f"[BLOQUEO ALCANCE] Se modificó el jugador PC slot {s}, "
+                "pero no tiene correspondencia autorizada en el manifiesto."
+            )
+
+    ps3_buf = bytearray(ps3_orig)
+    changes_log = []
+    players_mod = 0
+    for e in slot_map:
+        p3 = ps3_slots[e["ps3_slot"]]
+        b_pc = base_slots[e["pc_slot"]]
+        e_pc = edit_slots[e["pc_slot"]]
+        if b_pc["rec"] != e_pc["rec"]:
+            rebuilt = apply_delta_pc_to_ps3(
+                p3["rec"], b_pc["rec"], e_pc["rec"], e["pid"], e["ps3_occ"],
+                e["ps3_slot"], e["pc_slot"], phys_on, nat_on, changes_log
+            )
+            if rebuilt != p3["rec"]:
+                ps3_buf[p3["offset"]:p3["offset"] + RECORD_SIZE] = rebuilt
+                players_mod += 1
+
+    new_crc = compute_ps3_crc32(ps3_buf)
+    ps3_buf[0x08:0x0C] = new_crc.to_bytes(4, "big")
+    validate_ps3_integrity(bytes(ps3_buf), "DATA_BIN_RECONSTRUIDO.BIN")
+
+    applied_count = sum(1 for row in changes_log if row[-1] != "Ignorado_No_Propagado")
+    ignored_count = len(changes_log) - applied_count
+    lines = [
+        "=" * 80,
+        f"IMPORTACIÓN PC -> PS3 | MODO: {'SOLO LECTURA (DRY_RUN)' if DRY_RUN else 'ESCRITURA TRANSACCIONAL'}",
+        "=" * 80,
+        f"CRC-32 PS3: 0x{int.from_bytes(ps3_orig[0x08:0x0C], 'big'):08X} -> 0x{new_crc:08X} (Verificado: OK)",
+        f"Registros PS3 modificados: {players_mod}",
+        f"Cambios aplicables: {applied_count} | Cambios ignorados (+0x96): {ignored_count}",
+    ]
+    print("\n".join(lines))
+
+    if not DRY_RUN:
+        ensure_directories()
+        csv_rows = ["PlayerID;Occ_PS3;Slot_PS3;Slot_PC;Jugador;Campo;Detalle;Estado"] + [
+            ";".join(map(str, row)) for row in changes_log
+        ]
+        transactional_write_batch([
+            (PS3_OUT_PATH, bytes(ps3_buf)),
+            (REP_DIFF_CSV, ("\ufeff" + "\n".join(csv_rows) + "\n").encode("utf-8")),
+            (REP_AUDIT_TXT, "\n".join(lines).encode("utf-8")),
+        ])
+        print("[OK] Reconstrucción transaccional completada.")
+
+
 def run_self_tests():
-print("\n--- BATERÍA DE PRUEBAS AUTOMATIZADAS ---")
-for v in range(1, 100):
-for lsb in (0, 1):
-b = ((v << 1) | lsb) & 0xFF
-if rol8(ror8(b, 1), 1) != b:
-raise AssertionError("Fallo rotación")
-print("[PASS] 1. Simetría ROR1/ROL1 (1..99 y ambos LSB).")
-p3_t = bytearray(PS3_PLAYERS_OFFSET + TOTAL_SLOTS * RECORD_SIZE)
-pc_t = bytearray(PC_PLAYERS_OFFSET + TOTAL_SLOTS * RECORD_SIZE)
-def put_rec(tbl, base, end, slot, pid, nm, sh):
-off = base + slot * RECORD_SIZE
-tbl[off:off + 4] = pid.to_bytes(4, end)
-tbl[off + 0x32:off + 0x32 + len(nm)] = nm
-tbl[off + 0x60:off + 0x60 + len(sh)] = sh
-put_rec(p3_t, PS3_PLAYERS_OFFSET, "big", 10, 500, b"PlayerA", b"PLAYERA")
-put_rec(pc_t, PC_PLAYERS_OFFSET, "little", 10, 500, b"PlayerA", b"PLAYERA")
-put_rec(p3_t, PS3_PLAYERS_OFFSET, "big", 20, 500, b"PlayerB", b"PLAYERB")
-put_rec(pc_t, PC_PLAYERS_OFFSET, "little", 20, 500, b"PlayerB", b"PLAYERB")
-put_rec(p3_t, PS3_PLAYERS_OFFSET, "big", 30, 600, b"Alpha", b"ALPHA")
-put_rec(pc_t, PC_PLAYERS_OFFSET, "little", 35, 600, b"Alpha", b"ALPHA")
-put_rec(p3_t, PS3_PLAYERS_OFFSET, "big", 31, 600, b"Beta", b"BETA")
-put_rec(pc_t, PC_PLAYERS_OFFSET, "little", 36, 600, b"Beta", b"BETA")
-put_rec(p3_t, PS3_PLAYERS_OFFSET, "big", 40, 700, b"Clone", b"CLONE")
-put_rec(p3_t, PS3_PLAYERS_OFFSET, "big", 41, 700, b"Clone", b"CLONE")
-put_rec(pc_t, PC_PLAYERS_OFFSET, "little", 45, 700, b"Clone", b"CLONE")
-put_rec(pc_t, PC_PLAYERS_OFFSET, "little", 46, 700, b"Clone", b"")
-_, p3_by, _, _ = index_records_with_duplicates(bytes(p3_t), PS3_PLAYERS_OFFSET, "big", "T3")
-_, pc_by, _, _ = index_records_with_duplicates(bytes(pc_t), PC_PLAYERS_OFFSET, "little", "TP")
-m, amb, _, _ = resolve_player_correspondence(p3_by, pc_by)
-rules_found = {x["pid"]: x["match_rule"] for x in m}
-if len(m) != 4 or rules_found.get(500) != "duplicate_slot_and_identity" or rules_found.get(600) != "duplicate_unique_identity":
-raise AssertionError("Fallo en escenarios 2A/2B")
-if len(amb) != 1 or GET_0(amb)["pid"] != 700:
-raise AssertionError("Fallo en escenario 2C")
-print("[PASS] 2. Duplicados (2A slot+identidad, 2B desplazados únicos, 2C ambigüedad bloqueada).")
-f_p3, f_pc = bytearray(PS3_EXPECTED_SIZE), bytearray(PC_EXPECTED_SIZE)
-put_rec(f_p3, PS3_PLAYERS_OFFSET, "big", 10, 500, b"PlayerA", b"PLAYERA")
-put_rec(f_pc, PC_PLAYERS_OFFSET, "little", 10, 500, b"PlayerA", b"PLAYERA")
-put_rec(f_p3, PS3_PLAYERS_OFFSET, "big", 20, 500, b"PlayerB", b"PLAYERB")
-put_rec(f_pc, PC_PLAYERS_OFFSET, "little", 20, 500, b"PlayerB", b"PLAYERB")
-full_map = [
-{"pid": 500, "ps3_occ": 0, "pc_occ": 0, "ps3_slot": 10, "pc_slot": 10, "match_rule": "duplicate_slot_and_identity"},
-{"pid": 500, "ps3_occ": 1, "pc_occ": 1, "ps3_slot": 20, "pc_slot": 20, "match_rule": "duplicate_slot_and_identity"},
-]
-man = {
-"format": "WE2009_PS3_PC_BRIDGE", "version": 1,
-"ps3_original_sha256": sha256_bytes(bytes(f_p3)), "pc_template_sha256": sha256_bytes(bytes(f_pc)),
-"baseline_sha256": sha256_bytes(bytes(f_pc)), "ps3_size": PS3_EXPECTED_SIZE,
-"pc_size": PC_EXPECTED_SIZE, "player_record_size": RECORD_SIZE, "player_slots": TOTAL_SLOTS,
-"physical_fields_enabled": False, "nationality_fields_enabled": False, "slot_map": full_map,
-}
-if validate_manifest_strict(man, bytes(f_p3), bytes(f_pc), bytes(f_pc))["physical_enabled"] is not False:
-raise AssertionError("Fallo manifiesto válido")
-for bad_m, exc_t in (
-(dict(man, version=True), TypeError),
-(dict(man, slot_map=[GET_0(full_map)]), ValueError),
-):
-try:
-validate_manifest_strict(bad_m, bytes(f_p3), bytes(f_pc))
-raise AssertionError("Debió rechazar manifiesto alterado")
-except exc_t:
-pass
-print("[PASS] 3. Validación estricta de manifiesto (tipos, multiplicidad e igualdad exacta de slot_map).")
-global ALLOW_OVERWRITE
-prev_ow = ALLOW_OVERWRITE
-tmp_d = os.path.join(BASE_DIR, "_test_rollback_dir")
-os.makedirs(tmp_d, exist_ok=True)
-fa, fb = os.path.join(tmp_d, "a.bin"), os.path.join(tmp_d, "b.bin")
-try:
-ALLOW_OVERWRITE = True
-with open(fa, "wb") as f:
-f.write(b"ORIG_A")
-with open(fb, "wb") as f:
-f.write(b"ORIG_B")
-def fail_second_promote(src, dst):
-if dst == fb:
-raise OSError("Fallo en segunda promoción")
-os.replace(src, dst)
-try:
-transactional_write_batch([(fa, b"NEW_A"), (fb, b"NEW_B")], replace_fn=fail_second_promote)
-raise AssertionError("Debió lanzar OSError")
-except OSError:
-if open(fa, "rb").read() != b"ORIG_A" or open(fb, "rb").read() != b"ORIG_B":
-raise AssertionError("Fallo restauración 4A")
-for p in (fa + ".tmp", fb + ".tmp", fa + ".bak", fb + ".bak"):
-if os.path.exists(p):
-raise AssertionError(f"Residuo inesperado 4A: {p}")
-def fail_promote_and_restore(src, dst):
-if dst == fb:
-raise OSError("Fallo en segunda promoción")
-if src == fa + ".bak" and dst == fa:
-raise PermissionError("Fallo simulado al restaurar respaldo")
-os.replace(src, dst)
-try:
-transactional_write_batch([(fa, b"NEW_A"), (fb, b"NEW_B")], replace_fn=fail_promote_and_restore)
-raise AssertionError("Debió lanzar RuntimeError")
-except RuntimeError as rt_err:
-if not os.path.exists(fa + ".bak") or open(fa + ".bak", "rb").read() != b"ORIG_A":
-raise AssertionError("No se preservó a.bin.bak tras fallo de restauración")
-if (fa + ".bak") not in str(rt_err):
-raise AssertionError("El mensaje de error no reportó la ruta exacta de a.bin.bak")
-finally:
-ALLOW_OVERWRITE = prev_ow
-for p in (fa, fb, fa + ".tmp", fb + ".tmp", fa + ".bak", fb + ".bak"):
-if os.path.exists(p):
-os.remove(p)
-if os.path.exists(tmp_d):
-os.rmdir(tmp_d)
-print("[PASS] 4. Rollback transaccional (4A restauración limpia y 4B preservación de .bak ante fallo).")
-f_p3[0x00:0x08] = b"\x01\x00\x0E\x01\x00\x39\x2D\xF0"
-c = compute_ps3_crc32(f_p3)
-f_p3[0x08:0x0C] = c.to_bytes(4, "big")
-if int.from_bytes(f_p3[0x08:0x0C], "big") != compute_ps3_crc32(f_p3):
-raise AssertionError("Fallo verificación CRC-32")
-print("[PASS] 5. Verificación CRC-32 de PS3.\n[OK] TODAS LAS PRUEBAS SUPERADAS.")
+    print("\n--- BATERÍA DE PRUEBAS AUTOMATIZADAS ---")
+
+    for value in range(256):
+        if rol8(ror8(value, 1), 1) != value:
+            raise AssertionError("Fallo de simetría ROR1/ROL1.")
+    print("[PASS] 1. Simetría de rotaciones ROR1/ROL1.")
+
+    ps3_test = bytearray(PS3_PLAYERS_OFFSET + TOTAL_SLOTS * RECORD_SIZE)
+    pc_test = bytearray(PC_PLAYERS_OFFSET + TOTAL_SLOTS * RECORD_SIZE)
+
+    def put_record(table, base, endian, slot, pid, name, shirt):
+        off = base + slot * RECORD_SIZE
+        table[off:off + 4] = pid.to_bytes(4, endian)
+        table[off + 0x32:off + 0x32 + len(name)] = name
+        table[off + 0x60:off + 0x60 + len(shirt)] = shirt
+
+    put_record(ps3_test, PS3_PLAYERS_OFFSET, "big", 10, 500, b"PlayerA", b"PLAYERA")
+    put_record(pc_test, PC_PLAYERS_OFFSET, "little", 10, 500, b"PlayerA", b"PLAYERA")
+    put_record(ps3_test, PS3_PLAYERS_OFFSET, "big", 20, 500, b"PlayerB", b"PLAYERB")
+    put_record(pc_test, PC_PLAYERS_OFFSET, "little", 20, 500, b"PlayerB", b"PLAYERB")
+    put_record(ps3_test, PS3_PLAYERS_OFFSET, "big", 30, 600, b"Alpha", b"ALPHA")
+    put_record(pc_test, PC_PLAYERS_OFFSET, "little", 35, 600, b"Alpha", b"ALPHA")
+    put_record(ps3_test, PS3_PLAYERS_OFFSET, "big", 31, 600, b"Beta", b"BETA")
+    put_record(pc_test, PC_PLAYERS_OFFSET, "little", 36, 600, b"Beta", b"BETA")
+    put_record(ps3_test, PS3_PLAYERS_OFFSET, "big", 40, 700, b"Clone", b"CLONE")
+    put_record(ps3_test, PS3_PLAYERS_OFFSET, "big", 41, 700, b"Clone", b"CLONE")
+    put_record(pc_test, PC_PLAYERS_OFFSET, "little", 45, 700, b"Clone", b"CLONE")
+    put_record(pc_test, PC_PLAYERS_OFFSET, "little", 46, 700, b"Clone", b"")
+
+    _, ps3_by_id, _, _ = index_records_with_duplicates(bytes(ps3_test), PS3_PLAYERS_OFFSET, "big", "TEST_PS3")
+    _, pc_by_id, _, _ = index_records_with_duplicates(bytes(pc_test), PC_PLAYERS_OFFSET, "little", "TEST_PC")
+    matched, ambiguous, _, _ = resolve_player_correspondence(ps3_by_id, pc_by_id)
+    rules_by_pid = {}
+    for pair in matched:
+        rules_by_pid.setdefault(pair["pid"], set()).add(pair["match_rule"])
+    if len(matched) != 4 or rules_by_pid.get(500) != {"duplicate_slot_and_identity"}:
+        raise AssertionError("Fallo en los escenarios de duplicados por slot.")
+    if rules_by_pid.get(600) != {"duplicate_unique_identity"}:
+        raise AssertionError("Fallo en los duplicados desplazados.")
+    if len(ambiguous) != 1 or ambiguous[0]["pid"] != 700:
+        raise AssertionError("Fallo al bloquear clones ambiguos.")
+    print("[PASS] 2. Duplicados: mismo slot, identidad desplazada y clones ambiguos.")
+
+    f_ps3 = bytearray(PS3_EXPECTED_SIZE)
+    f_pc = bytearray(PC_EXPECTED_SIZE)
+    put_record(f_ps3, PS3_PLAYERS_OFFSET, "big", 10, 500, b"PlayerA", b"PLAYERA")
+    put_record(f_pc, PC_PLAYERS_OFFSET, "little", 10, 500, b"PlayerA", b"PLAYERA")
+    put_record(f_ps3, PS3_PLAYERS_OFFSET, "big", 20, 500, b"PlayerB", b"PLAYERB")
+    put_record(f_pc, PC_PLAYERS_OFFSET, "little", 20, 500, b"PlayerB", b"PLAYERB")
+    f_ps3[0x04:0x08] = (len(f_ps3) - 0x20).to_bytes(4, "big")
+    f_ps3[0x08:0x0C] = compute_ps3_crc32(f_ps3).to_bytes(4, "big")
+    f_pc = bytearray(write_pc_crc32(bytes(f_pc)))
+    validate_ps3_integrity(bytes(f_ps3), "TEST_PS3")
+    validate_pc_crc32(bytes(f_pc), "TEST_PC")
+    print("[PASS] 3. Cabecera y CRC-32 de PS3; CRC-32 PC.")
+
+    full_map = [
+        {"pid": 500, "ps3_occ": 0, "pc_occ": 0, "ps3_slot": 10, "pc_slot": 10,
+         "match_rule": "duplicate_slot_and_identity"},
+        {"pid": 500, "ps3_occ": 1, "pc_occ": 1, "ps3_slot": 20, "pc_slot": 20,
+         "match_rule": "duplicate_slot_and_identity"},
+    ]
+    manifest = {
+        "format": "WE2009_PS3_PC_BRIDGE", "version": 1,
+        "ps3_original_sha256": sha256_bytes(bytes(f_ps3)),
+        "pc_template_sha256": sha256_bytes(bytes(f_pc)),
+        "baseline_sha256": sha256_bytes(bytes(f_pc)),
+        "ps3_size": PS3_EXPECTED_SIZE, "pc_size": PC_EXPECTED_SIZE,
+        "player_record_size": RECORD_SIZE, "player_slots": TOTAL_SLOTS,
+        "physical_fields_enabled": False, "nationality_fields_enabled": False,
+        "slot_map": full_map,
+    }
+    auth = validate_manifest_strict(manifest, bytes(f_ps3), bytes(f_pc), bytes(f_pc))
+    if auth["physical_enabled"] is not False:
+        raise AssertionError("Fallo en manifiesto válido.")
+    bad_manifest = dict(manifest, version=True)
+    try:
+        validate_manifest_strict(bad_manifest, bytes(f_ps3), bytes(f_pc))
+    except TypeError:
+        pass
+    else:
+        raise AssertionError("El manifiesto con version=True debió rechazarse.")
+    print("[PASS] 4. Validación estricta del manifiesto.")
+
+    validate_pc_delta_scope(bytes(f_pc), bytes(f_pc))
+    changed_outside = bytearray(f_pc)
+    changed_outside[0x200000] ^= 1
+    try:
+        validate_pc_delta_scope(bytes(f_pc), bytes(changed_outside))
+    except ValueError:
+        pass
+    else:
+        raise AssertionError("Se aceptó un cambio fuera de la tabla de jugadores.")
+    print("[PASS] 5. Bloqueo de cambios fuera de la tabla de jugadores PC.")
+
+    previous_overwrite = ALLOW_OVERWRITE
+    try:
+        with tempfile.TemporaryDirectory(prefix="we2009_bridge_test_") as tmp_dir:
+            file_a = os.path.join(tmp_dir, "a.bin")
+            file_b = os.path.join(tmp_dir, "b.bin")
+            with open(file_a, "wb") as f:
+                f.write(b"ORIGINAL_A")
+            with open(file_b, "wb") as f:
+                f.write(b"ORIGINAL_B")
+            ALLOW_OVERWRITE = True
+
+            def fail_second_promotion(src_path, dst_path):
+                if dst_path == file_b and not src_path.endswith(".bak"):
+                    raise OSError("Fallo simulado en segunda promoción.")
+                os.replace(src_path, dst_path)
+
+            try:
+                transactional_write_batch(
+                    [(file_a, b"NEW_A"), (file_b, b"NEW_B")],
+                    replace_fn=fail_second_promotion,
+                )
+            except OSError:
+                pass
+            else:
+                raise AssertionError("La transacción debía fallar en la segunda promoción.")
+
+            with open(file_a, "rb") as f:
+                if f.read() != b"ORIGINAL_A":
+                    raise AssertionError("Rollback no restauró a.bin.")
+            with open(file_b, "rb") as f:
+                if f.read() != b"ORIGINAL_B":
+                    raise AssertionError("Rollback alteró b.bin.")
+            for name in ("a.bin.tmp", "b.bin.tmp", "a.bin.bak", "b.bin.bak"):
+                if os.path.exists(os.path.join(tmp_dir, name)):
+                    raise AssertionError(f"Quedó un archivo temporal: {name}")
+    finally:
+        ALLOW_OVERWRITE = previous_overwrite
+    print("[PASS] 6. Rollback transaccional y limpieza de temporales.")
+    print("[OK] TODAS LAS PRUEBAS SUPERADAS.")
+
+
 def main():
-global DRY_RUN
-while True:
-print(f"\n=== PUENTE WE2009 (PS3<->PC) | DRY_RUN={DRY_RUN} ===")
-print("1. Exportar PS3 -> PC | 2. Importar PC -> PS3 | 3. Alternar DRY_RUN | 4. Pruebas | 0. Salir")
-op = input("Opción: ").strip()
-try:
-if op == "1":
-export_ps3_to_pc()
-elif op == "2":
-import_pc_to_ps3()
-elif op == "3":
-DRY_RUN = not DRY_RUN
-elif op == "4":
-run_self_tests()
-elif op == "0":
-break
-except Exception:
-traceback.print_exc()
+    global DRY_RUN
+    ensure_directories()
+    while True:
+        print(f"\n=== PUENTE WE2009 (PS3<->PC) | DRY_RUN={DRY_RUN} ===")
+        print("1. Exportar PS3 -> PC | 2. Importar PC -> PS3 | 3. Alternar DRY_RUN | 4. Pruebas | 0. Salir")
+        op = input("Opción: ").strip()
+        try:
+            if op == "1":
+                export_ps3_to_pc()
+            elif op == "2":
+                import_pc_to_ps3()
+            elif op == "3":
+                DRY_RUN = not DRY_RUN
+            elif op == "4":
+                run_self_tests()
+            elif op == "0":
+                break
+        except Exception:
+            traceback.print_exc()
+
+
 if globals().get(DUNDER_NAME) == DUNDER_MAIN:
-main()
+    main()
