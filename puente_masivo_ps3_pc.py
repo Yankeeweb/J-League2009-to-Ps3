@@ -737,6 +737,7 @@ def import_pc_to_ps3():
 
 
 def run_self_tests():
+    global ALLOW_OVERWRITE
     print("\n--- BATERÍA DE PRUEBAS AUTOMATIZADAS ---")
 
     for value in range(256):
