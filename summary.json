@@ -1,0 +1,32 @@
+{
+  "ps3_file_size": 3747344,
+  "pc_file_size": 3747600,
+  "ps3_sha256": "d35cadfffed16b475b127ca15742b916f76a431d16286c589674aa84dfefd760",
+  "pc_sha256": "9c7d40cf454ab3439abc832e9ef43850d69b035bfc9cdb1793eb21f268e33c9e",
+  "ps3_crc32": "0x3746A5D1",
+  "pc_crc32": "0xA52E135D",
+  "ps3_inventory": {
+    "total_read": 6660,
+    "active_records": 6109,
+    "unique_ids": 6109,
+    "empty_slots": 551,
+    "duplicate_id_count": 0,
+    "duplicate_total_records": 0
+  },
+  "pc_inventory": {
+    "total_read": 6660,
+    "active_records": 5807,
+    "unique_ids": 5806,
+    "empty_slots": 853,
+    "duplicate_id_count": 1,
+    "duplicate_total_records": 2
+  },
+  "matched_pairs": 5805,
+  "ambiguous_ids": 1,
+  "ps3_only_records": 303,
+  "pc_only_records": 0,
+  "ps3_only_unique_ids": 303,
+  "pc_duplicate_id_groups": 1,
+  "ps3_duplicate_id_groups": 0,
+  "note": "Read-only inventory. Name matches and +/-65536 candidates are leads only, not automatic identity matches."
+}

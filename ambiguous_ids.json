@@ -1,0 +1,27 @@
+[
+  {
+    "pid": 95744,
+    "ps3": [
+      {
+        "slot": 5473,
+        "name": "A. RUBAIH",
+        "shirt": "A. RUBAIH",
+        "stats_hex": "984A9298A6A2A2A09A9C7E8B848A9A969C7E78969A7E9CA77A64"
+      }
+    ],
+    "pc": [
+      {
+        "slot": 5173,
+        "name": "A. Rubaih",
+        "shirt": "A. RUBAIH",
+        "stats_hex": "4C25494C535151504D4E3FC542454D4B4E3F3C4B4D3F4ED33D32"
+      },
+      {
+        "slot": 5174,
+        "name": "A. Rubaih",
+        "shirt": "A. RUBAIH",
+        "stats_hex": "4C25494C535151504D4E3FC542454D4B4E3F3C4B4D3F4ED33D32"
+      }
+    ]
+  }
+]
