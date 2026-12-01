@@ -493,6 +493,7 @@ def verify_pc_protected_blocks(pc_base_rec: bytes, pc_edit_rec: bytes, pc_slot: 
     known_side_effect = (
         pc_base_rec[0x70:0x72] == b"\x00\x00"
         and pc_edit_rec[0x70:0x72] == b"\xFF\xFF"
+        and pc_edit_rec[0x76] != pc_base_rec[0x76]
     )
     if pc_edit_rec[0x70:0x72] != pc_base_rec[0x70:0x72] and not known_side_effect:
         raise ValueError(f"[BLOQUEO PC] Cambio no reconocido en efecto lateral +0x70..+0x71, slot PC {pc_slot}.")
@@ -718,7 +719,7 @@ def import_pc_to_ps3():
         "=" * 80,
         f"CRC-32 PS3: 0x{int.from_bytes(ps3_orig[0x08:0x0C], 'big'):08X} -> 0x{new_crc:08X} (Verificado: OK)",
         f"Registros PS3 modificados: {players_mod}",
-        f"Cambios aplicables: {applied_count} | Cambios ignorados (+0x96): {ignored_count}",
+        f"Cambios aplicables: {applied_count} | Cambios ignorados (campos auxiliares): {ignored_count}",
     ]
     print("\n".join(lines))
 
@@ -872,20 +873,36 @@ def run_self_tests():
     # Efecto lateral observado al guardar ATTACK_74: solo se admite 00 00 -> FF FF
     # en +0x70..+0x71; el dato se registra, pero no se copia a PS3.
     side_base = bytearray(RECORD_SIZE)
+    side_base[0x76] = 73
     side_edit = bytearray(side_base)
+    side_edit[0x76] = 74
     side_edit[0x70:0x72] = b"\xFF\xFF"
     side_log = []
-    side_ps3 = bytes(RECORD_SIZE)
+    side_ps3_buf = bytearray(RECORD_SIZE)
+    side_ps3_buf[0x76] = rol8(side_base[0x76], 1)
+    side_ps3 = bytes(side_ps3_buf)
     side_result = apply_delta_pc_to_ps3(
         side_ps3, bytes(side_base), bytes(side_edit), 999, 0, 10, 10,
         False, False, side_log
     )
-    if side_result != side_ps3 or not any(
+    expected_side_result = bytearray(side_ps3)
+    expected_side_result[0x76] = rol8(74, 1)
+    if side_result != bytes(expected_side_result) or not any(
         row[5] == "Efecto_lateral_PC:+0x70..+0x71" and row[-1] == "Ignorado_No_Propagado"
         for row in side_log
     ):
-        raise AssertionError("El efecto lateral +0x70..+0x71 no se ignoró correctamente.")
-    unexpected_side = bytearray(side_base)
+        raise AssertionError("Attack no se propagó o el efecto lateral no se ignoró correctamente.")
+
+    side_without_attack = bytearray(side_base)
+    side_without_attack[0x70:0x72] = b"\xFF\xFF"
+    try:
+        verify_pc_protected_blocks(bytes(side_base), bytes(side_without_attack), 10, False)
+    except ValueError:
+        pass
+    else:
+        raise AssertionError("Se aceptó el efecto lateral sin un cambio de Attack.")
+
+    unexpected_side = bytearray(side_edit)
     unexpected_side[0x70] = 0x01
     try:
         verify_pc_protected_blocks(bytes(side_base), bytes(unexpected_side), 10, False)
@@ -893,7 +910,7 @@ def run_self_tests():
         pass
     else:
         raise AssertionError("Se aceptó un patrón no reconocido en +0x70..+0x71.")
-    print("[PASS] 6. Efecto lateral conocido +0x70..+0x71: FF FF ignorado; otros cambios bloqueados.")
+    print("[PASS] 6. Efecto lateral FF FF condicionado a cambio de Attack; se ignora y Attack se propaga.")
 
     previous_overwrite = ALLOW_OVERWRITE
     try:
