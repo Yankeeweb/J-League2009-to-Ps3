@@ -874,9 +874,11 @@ def run_self_tests():
     # en +0x70..+0x71; el dato se registra, pero no se copia a PS3.
     side_base = bytearray(RECORD_SIZE)
     side_base[0x76] = 73
+    side_base[0x96] = 0x44
     side_edit = bytearray(side_base)
     side_edit[0x76] = 74
     side_edit[0x70:0x72] = b"\xFF\xFF"
+    side_edit[0x96] = 0x33
     side_log = []
     side_ps3_buf = bytearray(RECORD_SIZE)
     side_ps3_buf[0x76] = rol8(side_base[0x76], 1)
@@ -890,8 +892,11 @@ def run_self_tests():
     if side_result != bytes(expected_side_result) or not any(
         row[5] == "Efecto_lateral_PC:+0x70..+0x71" and row[-1] == "Ignorado_No_Propagado"
         for row in side_log
+    ) or not any(
+        row[5] == "Campo_PC:+0x96" and row[-1] == "Ignorado_No_Propagado"
+        for row in side_log
     ):
-        raise AssertionError("Attack no se propagó o el efecto lateral no se ignoró correctamente.")
+        raise AssertionError("Attack no se propagó o los efectos laterales +0x70/+0x71 y +0x96 no se ignoraron.")
 
     side_without_attack = bytearray(side_base)
     side_without_attack[0x70:0x72] = b"\xFF\xFF"
