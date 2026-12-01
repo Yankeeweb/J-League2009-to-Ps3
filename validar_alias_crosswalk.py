@@ -25,6 +25,12 @@ RECORD_SIZE = 216
 TOTAL_SLOTS = 6660
 RESERVED = set(range(1048576, 1048736))
 EXPECTED_1163 = [116, 44, 648, 644, 564, 296, 296, 296, 1664, 144, 1176, 132, 2372]
+PS3_ROSTER_OFFSET = 0x15F380
+PS3_SHIRT_OFFSET = 0x168000
+PC_ROSTER_OFFSET = 0x15F480
+PC_SHIRT_OFFSET = 0x168100
+TEAM_COUNT = 281
+SQUAD_SIZE = 32
 
 
 def ror8(value):
@@ -132,6 +138,26 @@ def parse_1160(path):
                 })
     return player_records, roster_refs
 
+def parse_edit01_rosters(data, roster_offset, shirt_offset, endian):
+    if roster_offset + TEAM_COUNT * SQUAD_SIZE * 4 > len(data):
+        raise ValueError("EDIT01: roster table outside file")
+    if shirt_offset + TEAM_COUNT * SQUAD_SIZE > len(data):
+        raise ValueError("EDIT01: shirt table outside file")
+    refs = defaultdict(list)
+    for team in range(TEAM_COUNT):
+        for position in range(SQUAD_SIZE):
+            pid_off = roster_offset + team * SQUAD_SIZE * 4 + position * 4
+            pid = int.from_bytes(data[pid_off:pid_off + 4], endian)
+            if pid:
+                shirt = data[shirt_offset + team * SQUAD_SIZE + position]
+                refs[pid].append({
+                    "team_index": team,
+                    "position_zero_based": position,
+                    "shirt_number": shirt,
+                })
+    return refs
+
+
 def stats_equal_ps3_records(left, right):
     return left[0x76:0x90] == right[0x76:0x90]
 
@@ -156,6 +182,10 @@ def main():
 
     ps3_by_id = parse_records(ps3, PS3_OFF, "big")
     pc_by_id = parse_records(pc, PC_OFF, "little")
+    ps3_edit_rosters = parse_edit01_rosters(ps3, PS3_ROSTER_OFFSET, PS3_SHIRT_OFFSET, "big")
+    pc_edit_rosters = parse_edit01_rosters(pc, PC_ROSTER_OFFSET, PC_SHIRT_OFFSET, "little")
+    ps3_roster_ids_without_player = sorted(set(ps3_edit_rosters) - set(ps3_by_id) - RESERVED)
+    pc_roster_ids_without_player = sorted(set(pc_edit_rosters) - set(pc_by_id) - RESERVED)
     fake_ids = read_fake_ids(FAKE_PATH)
     blocks = parse_1163_blocks(IDS1163_PATH)
     player_records_1160, roster_refs_1160 = parse_1160(IDS1160_PATH)
@@ -192,6 +222,9 @@ def main():
         primary_1160 = player_records_1160.get(ps3_pid)
         alias_1160 = player_records_1160.get(pc_pid)
         alias_ps3_entries = ps3_by_id.get(pc_pid, [])
+        ps3_primary_refs_edit = ps3_edit_rosters.get(ps3_pid, [])
+        ps3_alias_refs_edit = ps3_edit_rosters.get(pc_pid, [])
+        pc_alias_refs_edit = pc_edit_rosters.get(pc_pid, [])
         pair_stats_match_ps3 = (
             len(ps3_entries) == 1 and len(alias_ps3_entries) == 1
             and stats_equal_ps3_records(ps3_entries[0]["record"], alias_ps3_entries[0]["record"])
@@ -334,6 +367,9 @@ def main():
             "alias_in_1160": alias_1160 is not None,
             "primary_alias_stats_match_1160": pair_stats_match_1160,
             "primary_alias_stats_match_edit01_ps3": pair_stats_match_ps3,
+            "ps3_primary_roster_refs_edit01": ps3_primary_refs_edit,
+            "ps3_alias_roster_refs_edit01": ps3_alias_refs_edit,
+            "pc_alias_roster_refs_edit01": pc_alias_refs_edit,
             "primary_1160_record_matches_edit01_ps3": (
                 primary_1160 is not None and len(ps3_entries) == 1
                 and primary_1160["record"] == ps3_entries[0]["record"]
@@ -377,6 +413,11 @@ def main():
         "pairs_present_both_ids_in_1160": sum(x["primary_in_1160"] and x["alias_in_1160"] for x in results),
         "pairs_with_1160_stats_match_26_of_26": sum(x["primary_alias_stats_match_1160"] for x in results),
         "pairs_with_edit01_ps3_stats_match_26_of_26": sum(x["primary_alias_stats_match_edit01_ps3"] for x in results),
+        "pc_alias_ids_with_edit01_roster_refs": sum(bool(x["pc_alias_roster_refs_edit01"]) for x in results),
+        "ps3_primary_ids_with_edit01_roster_refs": sum(bool(x["ps3_primary_roster_refs_edit01"]) for x in results),
+        "ps3_alias_ids_with_edit01_roster_refs": sum(bool(x["ps3_alias_roster_refs_edit01"]) for x in results),
+        "ps3_edit01_roster_ids_without_player_record_nonreserved": len(ps3_roster_ids_without_player),
+        "pc_edit01_roster_ids_without_player_record_nonreserved": len(pc_roster_ids_without_player),
         "primary_1160_records_byte_identical_to_edit01_ps3": sum(x["primary_1160_record_matches_edit01_ps3"] for x in results),
         "alias_1160_records_byte_identical_to_edit01_ps3": sum(x["alias_1160_record_matches_edit01_ps3"] for x in results),
         "internal_manifest_collisions": len(ps3_seen) != len(rows) or len(pc_seen) != len(rows),
@@ -386,6 +427,8 @@ def main():
             "ps3_candidate_ids_found_in_pc": ps3_id_collisions_in_pc,
             "warning": "These overlaps must never be resolved by treating PC and PS3 IDs as one shared namespace.",
             "unnamed_1160_roster_ids_without_player_record_sample": roster_ids_without_player_record[:100],
+            "ps3_edit01_roster_ids_without_player_record_sample": ps3_roster_ids_without_player[:100],
+            "pc_edit01_roster_ids_without_player_record_sample": pc_roster_ids_without_player[:100],
         },
         "pairs": results,
         "source_hashes": {
