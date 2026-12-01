@@ -115,10 +115,10 @@ jobs:
           ps3_offset = yamase["ps3_offset"]
           pc_edit_buf = bytearray(pc_base)
           base_rec = pc_base[pc_offset:pc_offset + bridge.RECORD_SIZE]
-          assert base_rec[0x70:0x72] == b"\\x00\\x00"
+          assert base_rec[0x70:0x72] == b"\x00\x00"
           assert base_rec[0x76] == 0x49
           assert base_rec[0x96] == 0x44
-          pc_edit_buf[pc_offset + 0x70:pc_offset + 0x72] = b"\\xFF\\xFF"
+          pc_edit_buf[pc_offset + 0x70:pc_offset + 0x72] = b"\xFF\xFF"
           pc_edit_buf[pc_offset + 0x76] = 0x4A
           pc_edit_buf[pc_offset + 0x96] = 0x33
           pc_edit = bridge.write_pc_crc32(bytes(pc_edit_buf))
