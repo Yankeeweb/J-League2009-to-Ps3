@@ -173,6 +173,10 @@ def main():
     pc_seen = set()
     results = []
     failures = []
+    if roster_ids_without_player_record:
+        failures.append(
+            f"unnamed_1160: {len(roster_ids_without_player_record)} IDs de plantilla no reservados sin registro"
+        )
     # IDs PC and PS3 are separate namespaces. A numeric overlap across editions
     # is diagnostic only; the future alias importer must use an explicit
     # (PC PID -> PS3 PID, PC slot -> PS3 slot) mapping, never a shared-PID lookup.
@@ -187,6 +191,11 @@ def main():
         pc_entries = pc_by_id.get(pc_pid, [])
         primary_1160 = player_records_1160.get(ps3_pid)
         alias_1160 = player_records_1160.get(pc_pid)
+        alias_ps3_entries = ps3_by_id.get(pc_pid, [])
+        pair_stats_match_ps3 = (
+            len(ps3_entries) == 1 and len(alias_ps3_entries) == 1
+            and stats_equal_ps3_records(ps3_entries[0]["record"], alias_ps3_entries[0]["record"])
+        )
 
         if ps3_pid in ps3_seen:
             failures.append(f"PS3 PID duplicado en manifiesto: {ps3_pid}")
@@ -324,6 +333,7 @@ def main():
             "primary_in_1160": primary_1160 is not None,
             "alias_in_1160": alias_1160 is not None,
             "primary_alias_stats_match_1160": pair_stats_match_1160,
+            "primary_alias_stats_match_edit01_ps3": pair_stats_match_ps3,
             "primary_1160_record_matches_edit01_ps3": (
                 primary_1160 is not None and len(ps3_entries) == 1
                 and primary_1160["record"] == ps3_entries[0]["record"]
@@ -366,6 +376,7 @@ def main():
         "alias_stats_equal_1160_vs_edit01": sum(x["alias_stats_equal_1160_vs_edit01"] for x in results),
         "pairs_present_both_ids_in_1160": sum(x["primary_in_1160"] and x["alias_in_1160"] for x in results),
         "pairs_with_1160_stats_match_26_of_26": sum(x["primary_alias_stats_match_1160"] for x in results),
+        "pairs_with_edit01_ps3_stats_match_26_of_26": sum(x["primary_alias_stats_match_edit01_ps3"] for x in results),
         "primary_1160_records_byte_identical_to_edit01_ps3": sum(x["primary_1160_record_matches_edit01_ps3"] for x in results),
         "alias_1160_records_byte_identical_to_edit01_ps3": sum(x["alias_1160_record_matches_edit01_ps3"] for x in results),
         "internal_manifest_collisions": len(ps3_seen) != len(rows) or len(pc_seen) != len(rows),
