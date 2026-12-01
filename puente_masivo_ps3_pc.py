@@ -910,6 +910,39 @@ def run_self_tests():
         raise AssertionError("Se aceptó un cambio fuera de la tabla de jugadores.")
     print("[PASS] 5. Bloqueo de cambios fuera de la tabla de jugadores PC.")
 
+    # Firewall exhaustivo: cada byte protegido debe bloquearse individualmente.
+    protected_offsets = (
+        list(range(0x70, 0x76))
+        + list(range(0x90, 0x96))
+        + list(range(0x97, 0x9C))
+        + list(range(0x9E, 0xD8))
+    )
+    for protected_off in protected_offsets:
+        guard_base = bytearray(RECORD_SIZE)
+        guard_edit = bytearray(guard_base)
+        guard_edit[protected_off] = 0x01
+        try:
+            verify_pc_protected_blocks(bytes(guard_base), bytes(guard_edit), 77, False)
+        except ValueError:
+            pass
+        else:
+            raise AssertionError(
+                f"El firewall aceptó un cambio protegido en +0x{protected_off:02X}."
+            )
+    for physical_off in (0x9C, 0x9D):
+        guard_base = bytearray(RECORD_SIZE)
+        guard_edit = bytearray(guard_base)
+        guard_edit[physical_off] = 0x01
+        try:
+            verify_pc_protected_blocks(bytes(guard_base), bytes(guard_edit), 77, False)
+        except ValueError:
+            pass
+        else:
+            raise AssertionError(
+                f"El firewall aceptó un cambio físico deshabilitado en +0x{physical_off:02X}."
+            )
+    print("[PASS] 5b. Firewall byte a byte de bloques protegidos y físicos deshabilitados.")
+
     # Efecto lateral observado al guardar ATTACK_74: solo se admite 00 00 -> FF FF
     # en +0x70..+0x71; el dato se registra, pero no se copia a PS3.
     side_base = bytearray(RECORD_SIZE)
