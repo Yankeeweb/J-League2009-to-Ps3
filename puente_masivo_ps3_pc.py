@@ -745,6 +745,45 @@ def run_self_tests():
             raise AssertionError("Fallo de simetría ROR1/ROL1.")
     print("[PASS] 1. Simetría de rotaciones ROR1/ROL1.")
 
+    # Regresión de los 26 offsets: verifica orden, transformación y etiquetas.
+    expected_stats_order = [
+        "Attack", "Defence", "BodyBalance", "Stamina", "Top Speed", "Acceleration",
+        "Response", "Agility", "Dribble Acc", "Dribble Speed", "S Pass Acc", "S Pass Speed",
+        "L Pass Acc", "L Pass Speed", "Shot Acc", "Shot Power", "Shot Technique", "FK Acc",
+        "Swerve", "Heading", "Jump", "Technique", "Aggression", "Mentality", "GK Skills", "Teamwork",
+    ]
+    if STATS_PS3_ORDER != expected_stats_order or len(STATS_PS3_ORDER) != 26:
+        raise AssertionError("El orden de etiquetas no coincide con los 26 offsets PS3 auditados.")
+
+    stat_base = bytearray(RECORD_SIZE)
+    stat_ps3 = bytearray(RECORD_SIZE)
+    for i in range(26):
+        pc_value = 20 + i
+        stat_base[0x76 + i] = pc_value
+        stat_ps3[0x76 + i] = rol8(pc_value, 1)
+    stat_edit = bytearray(stat_base)
+    for i in range(26):
+        stat_edit[0x76 + i] += 1
+    stat_log = []
+    stat_result = apply_delta_pc_to_ps3(
+        bytes(stat_ps3), bytes(stat_base), bytes(stat_edit),
+        123456, 0, 100, 100, False, False, stat_log
+    )
+    for i, stat_name in enumerate(expected_stats_order):
+        off = 0x76 + i
+        expected_byte = rol8(stat_edit[off], 1)
+        if stat_result[off] != expected_byte:
+            raise AssertionError(f"Conversión incorrecta en {stat_name}, offset 0x{off:02X}.")
+        rows = [row for row in stat_log if row[5] == f"Stat:{stat_name}"]
+        if len(rows) != 1:
+            raise AssertionError(f"Etiqueta ausente o duplicada para {stat_name}.")
+        expected_state = "Validado_Consola" if stat_name == "Attack" else "Pendiente_Consola"
+        if rows[0][-1] != expected_state:
+            raise AssertionError(f"Estado de validación incorrecto para {stat_name}.")
+    if len(stat_log) != 26:
+        raise AssertionError(f"Se esperaban 26 cambios de atributos, se registraron {len(stat_log)}.")
+    print("[PASS] 1b. Mapeo individual de 26 offsets, etiquetas y estados de validación.")
+
     ps3_test = bytearray(PS3_PLAYERS_OFFSET + TOTAL_SLOTS * RECORD_SIZE)
     pc_test = bytearray(PC_PLAYERS_OFFSET + TOTAL_SLOTS * RECORD_SIZE)
 
