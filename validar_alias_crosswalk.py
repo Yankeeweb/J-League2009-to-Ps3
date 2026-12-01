@@ -111,11 +111,14 @@ def parse_1160(path):
         blocks.append(dec[offset:offset + size])
     # Block 0 starts at absolute decompressed offset 0x40.
     # Each 216-byte record begins with its big-endian player PID.
-    player_ids = {
-        int.from_bytes(blocks[0][i:i + 4], "big")
-        for i in range(0, len(blocks[0]), RECORD_SIZE)
-        if int.from_bytes(blocks[0][i:i + 4], "big")
-    }
+    player_records = {}
+    for slot in range(len(blocks[0]) // RECORD_SIZE):
+        rec = blocks[0][slot * RECORD_SIZE:(slot + 1) * RECORD_SIZE]
+        pid = int.from_bytes(rec[:4], "big")
+        if pid:
+            if pid in player_records:
+                raise ValueError(f"unnamed_1160: PID duplicado {pid}")
+            player_records[pid] = {"slot": slot, "record": rec}
     roster_refs = defaultdict(list)
     for team in range(281):
         for position in range(32):
@@ -127,7 +130,11 @@ def parse_1160(path):
                     "position_zero_based": position,
                     "shirt_number": blocks[2][team * 32 + position],
                 })
-    return player_ids, roster_refs
+    return player_records, roster_refs
+
+def stats_equal_ps3_records(left, right):
+    return left[0x76:0x90] == right[0x76:0x90]
+
 
 def read_fake_ids(path):
     text = path.read_text(encoding="utf-8-sig", errors="replace")
@@ -151,7 +158,10 @@ def main():
     pc_by_id = parse_records(pc, PC_OFF, "little")
     fake_ids = read_fake_ids(FAKE_PATH)
     blocks = parse_1163_blocks(IDS1163_PATH)
-    player_ids_1160, roster_refs_1160 = parse_1160(IDS1160_PATH)
+    player_records_1160, roster_refs_1160 = parse_1160(IDS1160_PATH)
+    player_ids_1160 = set(player_records_1160)
+    roster_ids_1160 = set(roster_refs_1160)
+    roster_ids_without_player_record = sorted(roster_ids_1160 - player_ids_1160)
 
     with CSV_PATH.open("r", encoding="utf-8-sig", newline="") as handle:
         rows = list(csv.DictReader(handle))
@@ -174,6 +184,8 @@ def main():
         expected_delta = int(row["pc_minus_ps3"])
         ps3_entries = ps3_by_id.get(ps3_pid, [])
         pc_entries = pc_by_id.get(pc_pid, [])
+        primary_1160 = player_records_1160.get(ps3_pid)
+        alias_1160 = player_records_1160.get(pc_pid)
 
         if ps3_pid in ps3_seen:
             failures.append(f"PS3 PID duplicado en manifiesto: {ps3_pid}")
@@ -241,7 +253,19 @@ def main():
             pc_rec = pc_entries[0]["record"]
             stats_match = stats_match_pc_to_ps3(pc_rec, ps3_rec)
         if not stats_match:
-            failures.append(f"PID {ps3_pid}->{pc_pid}: atributos no coinciden 26/26")
+            failures.append(f"PID {ps3_pid}->{pc_pid}: atributos PC/PS3 no coinciden 26/26")
+
+        pair_stats_match_1160 = (
+            primary_1160 is not None
+            and alias_1160 is not None
+            and stats_equal_ps3_records(primary_1160["record"], alias_1160["record"])
+        )
+        if primary_1160 is None:
+            failures.append(f"PID PS3 {ps3_pid}: no aparece en bloque 0 de unnamed_1160")
+        if alias_1160 is None:
+            failures.append(f"PID alternativo {pc_pid}: no aparece en bloque 0 de unnamed_1160")
+        if primary_1160 is not None and alias_1160 is not None and not pair_stats_match_1160:
+            failures.append(f"PID {ps3_pid}->{pc_pid}: stats PS3/PS3 de unnamed_1160 no coinciden")
 
         fake_actual = pc_pid in fake_ids
         fake_expected = row["pc_fake_list"].strip().lower() == "true"
@@ -269,6 +293,18 @@ def main():
             "stats_match_26_of_26": stats_match,
             "pc_in_fake_players": fake_actual,
             "blocks_1163": actual_blocks,
+            "primary_in_1160": primary_1160 is not None,
+            "alias_in_1160": alias_1160 is not None,
+            "primary_alias_stats_match_1160": pair_stats_match_1160,
+            "primary_1160_record_matches_edit01_ps3": (
+                primary_1160 is not None and len(ps3_entries) == 1
+                and primary_1160["record"] == ps3_entries[0]["record"]
+            ),
+            "alias_1160_record_matches_edit01_ps3": (
+                alias_1160 is not None and pc_pid in ps3_by_id
+                and len(ps3_by_id[pc_pid]) == 1
+                and alias_1160["record"] == ps3_by_id[pc_pid][0]["record"]
+            ),
             "pc_candidate_id_already_in_ps3": pc_pid in ps3_by_id,
             "ps3_candidate_id_already_in_pc": ps3_pid in pc_by_id,
         })
@@ -290,12 +326,18 @@ def main():
         "pc_id_collision_records_in_1160_player_base": sum(int(row["pc_pid"]) in player_ids_1160 for row in rows),
         "ps3_candidate_ids_in_1160_player_base": sum(int(row["ps3_pid"]) in player_ids_1160 for row in rows),
         "unnamed_1160_player_ids_nonzero": len(player_ids_1160),
+        "unnamed_1160_roster_ids_without_player_record": len(roster_ids_without_player_record),
+        "pairs_present_both_ids_in_1160": sum(x["primary_in_1160"] and x["alias_in_1160"] for x in results),
+        "pairs_with_1160_stats_match_26_of_26": sum(x["primary_alias_stats_match_1160"] for x in results),
+        "primary_1160_records_byte_identical_to_edit01_ps3": sum(x["primary_1160_record_matches_edit01_ps3"] for x in results),
+        "alias_1160_records_byte_identical_to_edit01_ps3": sum(x["alias_1160_record_matches_edit01_ps3"] for x in results),
         "internal_manifest_collisions": len(ps3_seen) != len(rows) or len(pc_seen) != len(rows),
         "failures": failures,
         "collision_details": {
             "pc_candidate_ids_found_in_ps3": pc_id_collisions_in_ps3,
             "ps3_candidate_ids_found_in_pc": ps3_id_collisions_in_pc,
             "warning": "These overlaps must never be resolved by treating PC and PS3 IDs as one shared namespace.",
+            "unnamed_1160_roster_ids_without_player_record_sample": roster_ids_without_player_record[:100],
         },
         "pairs": results,
         "source_hashes": {
