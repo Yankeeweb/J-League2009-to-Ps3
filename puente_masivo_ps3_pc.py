@@ -490,8 +490,11 @@ def verify_pc_protected_blocks(pc_base_rec: bytes, pc_edit_rec: bytes, pc_slot: 
     # En la prueba real ATTACK_74, PRO-EVO Editing Studio 2009 V1.4.0.0
     # cambió +0x70..+0x71 de 00 00 a FF FF al guardar YAMASE.
     # Se tolera exclusivamente ese patrón observado y nunca se propaga a PS3.
-    if (pc_edit_rec[0x70:0x72] != pc_base_rec[0x70:0x72]
-            and pc_edit_rec[0x70:0x72] != b"\xFF\xFF"):
+    known_side_effect = (
+        pc_base_rec[0x70:0x72] == b"\x00\x00"
+        and pc_edit_rec[0x70:0x72] == b"\xFF\xFF"
+    )
+    if pc_edit_rec[0x70:0x72] != pc_base_rec[0x70:0x72] and not known_side_effect:
         raise ValueError(f"[BLOQUEO PC] Cambio no reconocido en efecto lateral +0x70..+0x71, slot PC {pc_slot}.")
     if pc_edit_rec[0x72:0x76] != pc_base_rec[0x72:0x76]:
         raise ValueError(f"[BLOQUEO PC] Bloque protegido +0x72..+0x75 alterado en slot PC {pc_slot}.")
