@@ -130,3 +130,6 @@ Esto separa dos escenarios de correspondencia: 21 casos en los que la plantilla 
 Validación automatizada de plantillas: https://github.com/Yankeeweb/J-League2009-to-Ps3/actions/runs/46655607750. Los offsets PC se derivan del inicio de jugadores 0x120 y el final de la tabla de 6.660 registros; los offsets PS3 ya estaban identificados. En ambas bases, cero referencias de plantilla no reservadas quedan sin registro.
 
 No se copian plantillas entre plataformas ni se activa propagación espejo. El importador sigue intacto.
+
+
+Diseño de la siguiente versión del crosswalk (sin implementación): [DISENO_MANIFIESTO_V2_ALIAS.md](DISENO_MANIFIESTO_V2_ALIAS.md). Define IDs y slots separados por edición, destino primario y candidato espejo opcional para los nueve casos con referencia de plantilla coincidente.
