@@ -161,7 +161,8 @@ def main():
     player_records_1160, roster_refs_1160 = parse_1160(IDS1160_PATH)
     player_ids_1160 = set(player_records_1160)
     roster_ids_1160 = set(roster_refs_1160)
-    roster_ids_without_player_record = sorted(roster_ids_1160 - player_ids_1160)
+    roster_ids_without_player_record = sorted(roster_ids_1160 - player_ids_1160 - RESERVED)
+    reserved_ids_in_rosters = sorted(roster_ids_1160 & RESERVED)
 
     with CSV_PATH.open("r", encoding="utf-8-sig", newline="") as handle:
         rows = list(csv.DictReader(handle))
@@ -260,6 +261,33 @@ def main():
             and alias_1160 is not None
             and stats_equal_ps3_records(primary_1160["record"], alias_1160["record"])
         )
+        primary_1160_vs_edit01 = (
+            primary_1160["record"] if primary_1160 is not None else None
+        )
+        primary_edit01 = ps3_entries[0]["record"] if len(ps3_entries) == 1 else None
+        alias_1160_vs_edit01 = (
+            alias_1160["record"] if alias_1160 is not None else None
+        )
+        alias_edit01 = (
+            ps3_by_id[pc_pid][0]["record"]
+            if len(ps3_by_id.get(pc_pid, [])) == 1 else None
+        )
+        primary_diff_offsets = (
+            [i for i, (a, b) in enumerate(zip(primary_1160_vs_edit01, primary_edit01)) if a != b]
+            if primary_1160_vs_edit01 is not None and primary_edit01 is not None else []
+        )
+        alias_diff_offsets = (
+            [i for i, (a, b) in enumerate(zip(alias_1160_vs_edit01, alias_edit01)) if a != b]
+            if alias_1160_vs_edit01 is not None and alias_edit01 is not None else []
+        )
+        primary_stats_equal_edit01 = (
+            primary_1160_vs_edit01 is not None and primary_edit01 is not None
+            and stats_equal_ps3_records(primary_1160_vs_edit01, primary_edit01)
+        )
+        alias_stats_equal_edit01 = (
+            alias_1160_vs_edit01 is not None and alias_edit01 is not None
+            and stats_equal_ps3_records(alias_1160_vs_edit01, alias_edit01)
+        )
         if primary_1160 is None:
             failures.append(f"PID PS3 {ps3_pid}: no aparece en bloque 0 de unnamed_1160")
         if alias_1160 is None:
@@ -305,6 +333,12 @@ def main():
                 and len(ps3_by_id[pc_pid]) == 1
                 and alias_1160["record"] == ps3_by_id[pc_pid][0]["record"]
             ),
+            "primary_1160_vs_edit01_diff_byte_count": len(primary_diff_offsets),
+            "primary_1160_vs_edit01_diff_offsets": primary_diff_offsets,
+            "alias_1160_vs_edit01_diff_byte_count": len(alias_diff_offsets),
+            "alias_1160_vs_edit01_diff_offsets": alias_diff_offsets,
+            "primary_stats_equal_1160_vs_edit01": primary_stats_equal_edit01,
+            "alias_stats_equal_1160_vs_edit01": alias_stats_equal_edit01,
             "pc_candidate_id_already_in_ps3": pc_pid in ps3_by_id,
             "ps3_candidate_id_already_in_pc": ps3_pid in pc_by_id,
         })
@@ -327,6 +361,9 @@ def main():
         "ps3_candidate_ids_in_1160_player_base": sum(int(row["ps3_pid"]) in player_ids_1160 for row in rows),
         "unnamed_1160_player_ids_nonzero": len(player_ids_1160),
         "unnamed_1160_roster_ids_without_player_record": len(roster_ids_without_player_record),
+        "reserved_create_player_ids_referenced_by_rosters": len(reserved_ids_in_rosters),
+        "primary_stats_equal_1160_vs_edit01": sum(x["primary_stats_equal_1160_vs_edit01"] for x in results),
+        "alias_stats_equal_1160_vs_edit01": sum(x["alias_stats_equal_1160_vs_edit01"] for x in results),
         "pairs_present_both_ids_in_1160": sum(x["primary_in_1160"] and x["alias_in_1160"] for x in results),
         "pairs_with_1160_stats_match_26_of_26": sum(x["primary_alias_stats_match_1160"] for x in results),
         "primary_1160_records_byte_identical_to_edit01_ps3": sum(x["primary_1160_record_matches_edit01_ps3"] for x in results),
