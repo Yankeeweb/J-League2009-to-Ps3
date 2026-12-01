@@ -109,12 +109,12 @@ def parse_1160(path):
         if marker != 0xFFFFFFF0 or size != expected_size or offset + size > len(dec):
             raise ValueError(f"unnamed_1160: bloque {index} inválido")
         blocks.append(dec[offset:offset + size])
-    # In unnamed_1160, unlike EDIT01, the player PID is at +0x40
-    # within each 216-byte record. The first four bytes are not the PID.
+    # Block 0 starts at absolute decompressed offset 0x40.
+    # Each 216-byte record begins with its big-endian player PID.
     player_ids = {
-        int.from_bytes(blocks[0][i + 0x40:i + 0x44], "big")
+        int.from_bytes(blocks[0][i:i + 4], "big")
         for i in range(0, len(blocks[0]), RECORD_SIZE)
-        if int.from_bytes(blocks[0][i + 0x40:i + 0x44], "big")
+        if int.from_bytes(blocks[0][i:i + 4], "big")
     }
     roster_refs = defaultdict(list)
     for team in range(281):
