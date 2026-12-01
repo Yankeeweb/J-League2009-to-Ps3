@@ -63,6 +63,24 @@ jobs:
                   f"PS3={[{'slot': x['slot'], 'name': x['name'], 'shirt': x['shirt']} for x in item['ps3_unmatched']]} | "
                   f"PC={[{'slot': x['slot'], 'name': x['name'], 'shirt': x['shirt']} for x in item['pc_unmatched']]}"
               )
+              for p3 in item["ps3_unmatched"]:
+                  for pcp in item["pc_unmatched"]:
+                      stat_matches = sum(
+                          bridge.rol8(pcp["rec"][0x76 + i], 1) == p3["rec"][0x76 + i]
+                          for i in range(26)
+                      )
+                      print(
+                          f"[AMBIGUO_DETALLE] PS3_slot={p3['slot']} PC_slot={pcp['slot']} "
+                          f"stats_match={stat_matches}/26 "
+                          f"PC_stats={pcp['rec'][0x76:0x90].hex().upper()} "
+                          f"PS3_stats={p3['rec'][0x76:0x90].hex().upper()} "
+                          f"PC_facehair={pcp['rec'][0x9F:0xA4].hex().upper()} "
+                          f"PS3_facehair={p3['rec'][0x9F:0xA4].hex().upper()}"
+                      )
+              if len(item["pc_unmatched"]) > 1:
+                  a, b = item["pc_unmatched"][:2]
+                  differing = [i for i, (x, y) in enumerate(zip(a["rec"], b["rec"])) if x != y]
+                  print(f"[AMBIGUO_COPIAS] PC_slots={a['slot']},{b['slot']} differing_offsets={[hex(i) for i in differing]}")
           for item in only_ps3[:30]:
               print(f"[PS3_SIN_PAR_PC] PID={item['pid']} slot={item['slot']} nombre={item['name']}")
           if len(only_ps3) > 30:
