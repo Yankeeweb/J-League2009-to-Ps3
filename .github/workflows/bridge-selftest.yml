@@ -1,0 +1,34 @@
+name: Bridge self-tests
+
+on:
+  push:
+    branches:
+      - fix/puente-masivo-ps3-pc
+    paths:
+      - "puente_masivo_ps3_pc.py"
+      - ".github/workflows/bridge-selftest.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  self-test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Compile
+        run: python -m py_compile puente_masivo_ps3_pc.py
+      - name: Run isolated self-tests
+        run: |
+          python - <<'PY'
+          import importlib.util
+          spec = importlib.util.spec_from_file_location("bridge", "puente_masivo_ps3_pc.py")
+          bridge = importlib.util.module_from_spec(spec)
+          spec.loader.exec_module(bridge)
+          bridge.run_self_tests()
+          PY
