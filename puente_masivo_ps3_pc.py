@@ -836,11 +836,12 @@ def run_self_tests():
         raise AssertionError("Fallo en duplicados asimétricos.")
     bad_manifest = dict(manifest, version=True)
     try:
-        validate_manifest_strict(bad_manifest, bytes(f_ps3), bytes(f_pc))
-    except TypeError:
-        pass
+        validate_manifest_strict(bad_manifest, bytes(f_ps3), bytes(f_pc), bytes(f_pc))
+    except TypeError as exc:
+        if "Tipo inválido en version" not in str(exc):
+            raise AssertionError("El manifiesto fue rechazado por un TypeError inesperado.") from exc
     else:
-        raise AssertionError("El manifiesto con version=True debió rechazarse.")
+        raise AssertionError("El manifiesto con version=True debió rechazarse por tipo inválido.")
     print("[PASS] 4. Validación estricta del manifiesto.")
 
     validate_pc_delta_scope(bytes(f_pc), bytes(f_pc))
