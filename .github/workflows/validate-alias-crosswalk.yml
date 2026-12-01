@@ -11,6 +11,7 @@ on:
       - "EDIT01_PS3.bin"
       - "EDIT01_PC.bin"
       - "unnamed_1163.bin"
+      - "unnamed_1160.bin"
       - "Fake_Players.txt"
       - ".github/workflows/validate-alias-crosswalk.yml"
   workflow_dispatch:
