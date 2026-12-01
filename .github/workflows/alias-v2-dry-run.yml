@@ -1,0 +1,28 @@
+name: Alias crosswalk v2 DRY RUN simulator
+
+on:
+  push:
+    branches:
+      - fix/puente-masivo-ps3-pc
+    paths:
+      - "simular_alias_crosswalk_v2.py"
+      - ".github/workflows/alias-v2-dry-run.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  simulator-self-test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Compile simulator
+        run: python -m py_compile simular_alias_crosswalk_v2.py
+      - name: Run synthetic read-only simulation tests
+        run: python simular_alias_crosswalk_v2.py --self-test
