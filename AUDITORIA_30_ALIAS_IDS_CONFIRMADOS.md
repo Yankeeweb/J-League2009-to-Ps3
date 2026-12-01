@@ -133,3 +133,6 @@ No se copian plantillas entre plataformas ni se activa propagación espejo. El i
 
 
 Diseño de la siguiente versión del crosswalk (sin implementación): [DISENO_MANIFIESTO_V2_ALIAS.md](DISENO_MANIFIESTO_V2_ALIAS.md). Define IDs y slots separados por edición, destino primario y candidato espejo opcional para los nueve casos con referencia de plantilla coincidente.
+
+
+Se preparó además la tabla candidata [alias_crosswalk_v2_candidate.csv](alias_crosswalk_v2_candidate.csv), validada por CI: 30/30 filas, 9 destinos espejo activos con coincidencia exacta de plantilla, cero escrituras habilitadas y cero fallos. Ver [workflow de validación v2](https://github.com/Yankeeweb/J-League2009-to-Ps3/actions/runs/46657361320). El diseño está en [DISENO_MANIFIESTO_V2_ALIAS.md](DISENO_MANIFIESTO_V2_ALIAS.md).
