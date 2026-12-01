@@ -14,6 +14,7 @@ ROOT = Path(__file__).resolve().parent
 PS3_PATH = ROOT / "EDIT01_PS3.bin"
 PC_PATH = ROOT / "EDIT01_PC.bin"
 IDS1163_PATH = ROOT / "unnamed_1163.bin"
+IDS1160_PATH = ROOT / "unnamed_1160.bin"
 FAKE_PATH = ROOT / "Fake_Players.txt"
 CSV_PATH = ROOT / "auditoria_alias_ids_30_confirmados.csv"
 OUT_PATH = ROOT / "alias_crosswalk_validation.json"
@@ -88,6 +89,44 @@ def parse_1163_blocks(path):
     return blocks
 
 
+
+def parse_1160(path):
+    raw = path.read_bytes()
+    if len(raw) < 16 or raw[3:8] != b"WESYS":
+        raise ValueError("unnamed_1160: firma WESYS inválida")
+    compressed_size = int.from_bytes(raw[8:12], "big")
+    decompressed_size = int.from_bytes(raw[12:16], "big")
+    dec = zlib.decompress(raw[16:16 + compressed_size])
+    if len(dec) != decompressed_size or int.from_bytes(dec[:4], "big") != 4:
+        raise ValueError("unnamed_1160: cabecera o tamaño descomprimido inválido")
+    expected_sizes = [6309 * 216, 281 * 128, 281 * 32, 6309 * 12]
+    blocks = []
+    for index, expected_size in enumerate(expected_sizes):
+        pos = 8 + index * 12
+        offset = int.from_bytes(dec[pos:pos + 4], "big")
+        size = int.from_bytes(dec[pos + 4:pos + 8], "big")
+        marker = int.from_bytes(dec[pos + 8:pos + 12], "big")
+        if marker != 0xFFFFFFF0 or size != expected_size or offset + size > len(dec):
+            raise ValueError(f"unnamed_1160: bloque {index} inválido")
+        blocks.append(dec[offset:offset + size])
+    player_ids = {
+        int.from_bytes(blocks[0][i:i + 4], "big")
+        for i in range(0, len(blocks[0]), RECORD_SIZE)
+        if int.from_bytes(blocks[0][i:i + 4], "big")
+    }
+    roster_refs = defaultdict(list)
+    for team in range(281):
+        for position in range(32):
+            off = team * 128 + position * 4
+            pid = int.from_bytes(blocks[1][off:off + 4], "big")
+            if pid:
+                roster_refs[pid].append({
+                    "team_index": team,
+                    "position_zero_based": position,
+                    "shirt_number": blocks[2][team * 32 + position],
+                })
+    return player_ids, roster_refs
+
 def read_fake_ids(path):
     text = path.read_text(encoding="utf-8-sig", errors="replace")
     ids = set()
@@ -110,6 +149,7 @@ def main():
     pc_by_id = parse_records(pc, PC_OFF, "little")
     fake_ids = read_fake_ids(FAKE_PATH)
     blocks = parse_1163_blocks(IDS1163_PATH)
+    player_ids_1160, roster_refs_1160 = parse_1160(IDS1160_PATH)
 
     with CSV_PATH.open("r", encoding="utf-8-sig", newline="") as handle:
         rows = list(csv.DictReader(handle))
@@ -162,7 +202,8 @@ def main():
                 "candidate_pc_name": row["pc_name"],
                 "candidate_ps3_pid": ps3_pid,
                 "candidate_ps3_name": row["ps3_name"],
-                "ps3_records_with_same_numeric_id": collided,
+                "candidate_ps3_roster_references_1160": roster_refs_1160.get(ps3_pid, []),
+                "ps3_records_with_same_numeric_id": [{**item, "present_in_1160_player_base": pc_pid in player_ids_1160, "roster_references_1160": roster_refs_1160.get(pc_pid, [])} for item in collided],
             })
         if ps3_pid in pc_by_id:
             collided = []
@@ -240,6 +281,9 @@ def main():
         "pc_candidates_listed_in_fake_players": sum(x["pc_in_fake_players"] for x in results),
         "pc_candidate_ids_already_in_ps3": len(pc_id_collisions_in_ps3),
         "ps3_candidate_ids_already_in_pc": len(ps3_id_collisions_in_pc),
+        "candidate_ps3_ids_with_roster_refs_1160": sum(bool(roster_refs_1160.get(int(row["ps3_pid"]))) for row in rows),
+        "pc_id_collision_records_with_roster_refs_1160": sum(bool(roster_refs_1160.get(int(row["pc_pid"]))) for row in rows),
+        "pc_id_collision_records_in_1160_player_base": sum(int(row["pc_pid"]) in player_ids_1160 for row in rows),
         "internal_manifest_collisions": len(ps3_seen) != len(rows) or len(pc_seen) != len(rows),
         "failures": failures,
         "collision_details": {
@@ -251,6 +295,7 @@ def main():
         "source_hashes": {
             "EDIT01_PS3_sha256": __import__("hashlib").sha256(ps3).hexdigest(),
             "EDIT01_PC_sha256": __import__("hashlib").sha256(pc).hexdigest(),
+            "unnamed_1160_sha256": __import__("hashlib").sha256(IDS1160_PATH.read_bytes()).hexdigest(),
         },
     }
     OUT_PATH.write_text(json.dumps(summary, ensure_ascii=False, indent=2), encoding="utf-8")
