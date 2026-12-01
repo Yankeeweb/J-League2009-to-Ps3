@@ -32,11 +32,11 @@ def ror8(value):
 
 
 def decode_name(record):
-    return record[0x32:0x60].split(b"\\x00", 1)[0].decode("utf-8", errors="replace")
+    return record[0x32:0x60].split(bytes((0,)), 1)[0].decode("utf-8", errors="replace")
 
 
 def decode_shirt(record):
-    return record[0x60:0x70].split(b"\\x00", 1)[0].decode("ascii", errors="replace")
+    return record[0x60:0x70].split(bytes((0,)), 1)[0].decode("ascii", errors="replace")
 
 
 def stats_match_pc_to_ps3(pc_record, ps3_record):
@@ -202,8 +202,10 @@ def main():
             pc_id_collisions_in_ps3.append({
                 "candidate_pc_pid": pc_pid,
                 "candidate_pc_name": row["pc_name"],
+                "candidate_pc_pid_in_1160_player_base": pc_pid in player_ids_1160,
                 "candidate_ps3_pid": ps3_pid,
                 "candidate_ps3_name": row["ps3_name"],
+                "candidate_ps3_pid_in_1160_player_base": ps3_pid in player_ids_1160,
                 "candidate_ps3_roster_references_1160": roster_refs_1160.get(ps3_pid, []),
                 "ps3_records_with_same_numeric_id": [{**item, "present_in_1160_player_base": pc_pid in player_ids_1160, "roster_references_1160": roster_refs_1160.get(pc_pid, [])} for item in collided],
             })
@@ -286,6 +288,8 @@ def main():
         "candidate_ps3_ids_with_roster_refs_1160": sum(bool(roster_refs_1160.get(int(row["ps3_pid"]))) for row in rows),
         "pc_id_collision_records_with_roster_refs_1160": sum(bool(roster_refs_1160.get(int(row["pc_pid"]))) for row in rows),
         "pc_id_collision_records_in_1160_player_base": sum(int(row["pc_pid"]) in player_ids_1160 for row in rows),
+        "ps3_candidate_ids_in_1160_player_base": sum(int(row["ps3_pid"]) in player_ids_1160 for row in rows),
+        "unnamed_1160_player_ids_nonzero": len(player_ids_1160),
         "internal_manifest_collisions": len(ps3_seen) != len(rows) or len(pc_seen) != len(rows),
         "failures": failures,
         "collision_details": {
