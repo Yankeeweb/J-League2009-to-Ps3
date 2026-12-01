@@ -17,6 +17,7 @@ IDS1163_PATH = ROOT / "unnamed_1163.bin"
 IDS1160_PATH = ROOT / "unnamed_1160.bin"
 FAKE_PATH = ROOT / "Fake_Players.txt"
 CSV_PATH = ROOT / "auditoria_alias_ids_30_confirmados.csv"
+CROSSWALK_V2_PATH = ROOT / "alias_crosswalk_v2_candidate.csv"
 OUT_PATH = ROOT / "alias_crosswalk_validation.json"
 
 PS3_OFF = 0x20
@@ -389,6 +390,58 @@ def main():
             "ps3_candidate_id_already_in_pc": ps3_pid in pc_by_id,
         })
 
+    with CROSSWALK_V2_PATH.open("r", encoding="utf-8-sig", newline="") as handle:
+        v2_rows = list(csv.DictReader(handle))
+    if len(v2_rows) != 30:
+        failures.append(f"Manifiesto v2: se esperaban 30 filas, se encontraron {len(v2_rows)}")
+    v2_source_seen = set()
+    v2_primary_seen = set()
+    v2_mirror_active = 0
+    v2_mirror_exact = 0
+    v2_write_enabled = 0
+    for v2 in v2_rows:
+        source_pid = int(v2["source_pc_pid"])
+        source_slot = int(v2["source_pc_slot"])
+        primary_pid = int(v2["target_ps3_primary_pid"])
+        primary_slot = int(v2["target_ps3_primary_slot"])
+        mirror_pid = int(v2["target_ps3_mirror_pid"])
+        mirror_slot = int(v2["target_ps3_mirror_slot"])
+        source_entries = pc_by_id.get(source_pid, [])
+        primary_entries = ps3_by_id.get(primary_pid, [])
+        mirror_entries = ps3_by_id.get(mirror_pid, [])
+        if source_pid in v2_source_seen or source_slot in v2_source_seen:
+            failures.append(f"Manifiesto v2: origen PC duplicado PID/slot {source_pid}/{source_slot}")
+        if primary_pid in v2_primary_seen or primary_slot in v2_primary_seen:
+            failures.append(f"Manifiesto v2: destino primario PS3 duplicado PID/slot {primary_pid}/{primary_slot}")
+        v2_source_seen.add(source_pid)
+        v2_source_seen.add(source_slot)
+        v2_primary_seen.add(primary_pid)
+        v2_primary_seen.add(primary_slot)
+        if len(source_entries) != 1 or source_entries[0]["slot"] != source_slot:
+            failures.append(f"Manifiesto v2: origen PC {source_pid}/{source_slot} no coincide con EDIT01")
+        if len(primary_entries) != 1 or primary_entries[0]["slot"] != primary_slot:
+            failures.append(f"Manifiesto v2: destino primario PS3 {primary_pid}/{primary_slot} no coincide con EDIT01")
+        if mirror_pid != source_pid or len(mirror_entries) != 1 or mirror_entries[0]["slot"] != mirror_slot:
+            failures.append(f"Manifiesto v2: candidato espejo PS3 {mirror_pid}/{mirror_slot} no coincide con EDIT01")
+        expected_active = bool(ps3_edit_rosters.get(mirror_pid))
+        expected_exact = (
+            expected_active
+            and pc_edit_rosters.get(source_pid, []) == ps3_edit_rosters.get(mirror_pid, [])
+        )
+        declared_active = v2["mirror_active_in_ps3_roster"].strip().lower() == "true"
+        declared_exact = v2["mirror_roster_matches_pc_exactly"].strip().lower() == "true"
+        if declared_active != expected_active:
+            failures.append(f"Manifiesto v2: estado mirror_active incorrecto para {source_pid}")
+        if declared_exact != expected_exact:
+            failures.append(f"Manifiesto v2: estado mirror_roster_matches incorrecto para {source_pid}")
+        if v2["status"].strip() != "candidate_review":
+            failures.append(f"Manifiesto v2: status no permitido para {source_pid}")
+        if v2["write_enabled"].strip().lower() != "false":
+            failures.append(f"Manifiesto v2: escritura debe seguir deshabilitada para {source_pid}")
+        v2_mirror_active += int(expected_active)
+        v2_mirror_exact += int(expected_exact)
+        v2_write_enabled += int(v2["write_enabled"].strip().lower() == "true")
+
     # Cross-namespace numeric overlaps are recorded, not failed: they are
     # expected to be resolvable only by an explicit edition-aware crosswalk.
     summary = {
@@ -418,6 +471,10 @@ def main():
         "ps3_alias_ids_with_edit01_roster_refs": sum(bool(x["ps3_alias_roster_refs_edit01"]) for x in results),
         "ps3_edit01_roster_ids_without_player_record_nonreserved": len(ps3_roster_ids_without_player),
         "pc_edit01_roster_ids_without_player_record_nonreserved": len(pc_roster_ids_without_player),
+        "v2_candidate_rows": len(v2_rows),
+        "v2_mirror_active": v2_mirror_active,
+        "v2_mirror_exact_roster_match": v2_mirror_exact,
+        "v2_write_enabled_rows": v2_write_enabled,
         "primary_1160_records_byte_identical_to_edit01_ps3": sum(x["primary_1160_record_matches_edit01_ps3"] for x in results),
         "alias_1160_records_byte_identical_to_edit01_ps3": sum(x["alias_1160_record_matches_edit01_ps3"] for x in results),
         "internal_manifest_collisions": len(ps3_seen) != len(rows) or len(pc_seen) != len(rows),
@@ -435,6 +492,7 @@ def main():
             "EDIT01_PS3_sha256": __import__("hashlib").sha256(ps3).hexdigest(),
             "EDIT01_PC_sha256": __import__("hashlib").sha256(pc).hexdigest(),
             "unnamed_1160_sha256": __import__("hashlib").sha256(IDS1160_PATH.read_bytes()).hexdigest(),
+            "alias_crosswalk_v2_candidate_sha256": __import__("hashlib").sha256(CROSSWALK_V2_PATH.read_bytes()).hexdigest(),
         },
     }
     OUT_PATH.write_text(json.dumps(summary, ensure_ascii=False, indent=2), encoding="utf-8")
