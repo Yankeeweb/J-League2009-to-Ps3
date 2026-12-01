@@ -216,5 +216,53 @@ jobs:
           print("[PASS] Recorrido completo sin cambios: PS3 idéntico y CRC válido.")
           print(f"[PASS] Recorrido de importación sobre {len(slot_map)} pares; jugadores modificados={players_modified}.")
           print("[PASS] YAMASE Attack 73->74: PC 0x49->0x4A; PS3 0x92->0x94.")
+
+          # Prueba de integración multiatributo: modificar los 26 stats
+          # de un mismo jugador y verificar cada offset PS3 tras la importación.
+          multi_pc_buf = bytearray(pc_base)
+          multi_base_rec = pc_base[pc_offset:pc_offset + bridge.RECORD_SIZE]
+          requested_pc_stats = []
+          for i, stat_name in enumerate(bridge.STATS_PS3_ORDER):
+              off = 0x76 + i
+              old_value = multi_base_rec[off]
+              # Valor distintivo y siempre diferente del baseline.
+              new_value = (old_value + 1 + ((i * 7) % 31)) & 0xFF
+              if new_value == old_value:
+                  new_value = (old_value + 1) & 0xFF
+              requested_pc_stats.append(new_value)
+              multi_pc_buf[pc_offset + off] = new_value
+          multi_pc_edit = bridge.write_pc_crc32(bytes(multi_pc_buf))
+          bridge.validate_pc_crc32(multi_pc_edit, "EDIT01 multiatributo")
+          bridge.validate_pc_delta_scope(pc_base, multi_pc_edit)
+          multi_edit_slots, _, _, _ = bridge.index_records_with_duplicates(
+              multi_pc_edit, bridge.PC_PLAYERS_OFFSET, "little", "EDIT_MULTI"
+          )
+          multi_log = []
+          multi_rebuilt = bridge.apply_delta_pc_to_ps3(
+              ps3_slots[yamase["ps3_slot"]]["rec"],
+              multi_base_rec,
+              multi_edit_slots[yamase["pc_slot"]]["rec"],
+              yamase["pid"], yamase["ps3_occ"], yamase["ps3_slot"],
+              yamase["pc_slot"], False, False, multi_log
+          )
+          for i, stat_name in enumerate(bridge.STATS_PS3_ORDER):
+              off = 0x76 + i
+              expected = bridge.rol8(requested_pc_stats[i], 1)
+              assert multi_rebuilt[off] == expected, (
+                  f"Multiatributo: {stat_name} en +0x{off:02X}, "
+                  f"esperado 0x{expected:02X}, obtenido 0x{multi_rebuilt[off]:02X}"
+              )
+          logged_stats = [row for row in multi_log if str(row[5]).startswith("Stat:")]
+          assert len(logged_stats) == 26, f"Se esperaban 26 cambios, se registraron {len(logged_stats)}"
+          assert [row[5] for row in logged_stats] == [
+              f"Stat:{name}" for name in bridge.STATS_PS3_ORDER
+          ]
+          assert multi_rebuilt[0x70:0x76] == ps3_slots[yamase["ps3_slot"]]["rec"][0x70:0x76]
+          assert multi_rebuilt[0x90:0xD8] == ps3_slots[yamase["ps3_slot"]]["rec"][0x90:0xD8]
+          multi_ps3_result = bytearray(ps3)
+          multi_ps3_result[ps3_offset:ps3_offset + bridge.RECORD_SIZE] = multi_rebuilt
+          multi_ps3_result[0x08:0x0C] = bridge.compute_ps3_crc32(multi_ps3_result).to_bytes(4, "big")
+          bridge.validate_ps3_integrity(bytes(multi_ps3_result), "PS3 multiatributo")
+          print("[PASS] Integración multiatributo: 26/26 offsets, etiquetas y valores PS3 reconstruidos; CRC válido.")
           print("[PASS] Efectos laterales +0x70/+0x71 y +0x96 descartados; CRC PS3 válido.")
           PY
