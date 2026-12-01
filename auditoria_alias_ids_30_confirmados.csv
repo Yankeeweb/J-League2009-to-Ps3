@@ -1,0 +1,31 @@
+ps3_pid,ps3_name,pc_pid,pc_name,pc_minus_ps3,pc_fake_list,stats26_match,block_1163,real_player_name,evidence_status
+1601,YÉPES,67137,Yepel,65536,true,true,,Mario Yepes,CONFIRMED_ID_ALIAS
+1910,GUDJOHNSEN,67446,Gudbonsen,65536,true,true,,Eidur Gudjohnsen,CONFIRMED_ID_ALIAS
+1918,FOWLER,67454,Filler,65536,true,true,B12,Robbie Fowler,CONFIRMED_ID_ALIAS
+2057,LUCCIN,67593,Luetin,65536,true,true,,Peter Luccin,CONFIRMED_ID_ALIAS
+2107,KALOU,67643,Kadeu,65536,true,true,,Bonaventure Kalou,CONFIRMED_ID_ALIAS
+2132,FERRARI,67668,Femarri,65536,true,true,,Matteo Ferrari,CONFIRMED_ID_ALIAS
+4507,MANICHE,70043,Mainie,65536,true,true,,Maniche,CONFIRMED_ID_ALIAS
+5574,AKALÉ,71110,Arame,65536,true,true,,Kanga Akalé,CONFIRMED_ID_ALIAS
+6772,D. MILITO,72308,Delmilano,65536,true,true,,Diego Milito,CONFIRMED_ID_ALIAS
+6793,VITTEK,72329,Valzzak,65536,true,true,B06,Róbert Vittek,CONFIRMED_ID_ALIAS
+8126,MUSTAPHA,73662,Murtoke,65536,true,true,,Name conflict in historical lists; ID relationship confirmed,CONFIRMED_ID_ALIAS_NAME_CONFLICT
+9161,RICHARD DUFFY,74697,Rinard Taffy,65536,true,true,B06,Richard Duffy,CONFIRMED_ID_ALIAS
+9278,DUDU,74814,Doregen,65536,true,true,,Dudu Cearense,CONFIRMED_ID_ALIAS
+32582,ZAYATTE,98118,Zaloom,65536,true,true,,Kamil Zayatte,CONFIRMED_ID_ALIAS
+34613,SHOREY,100149,Shotrage,65536,true,true,,Nicky Shorey,CONFIRMED_ID_ALIAS
+34615,IBRAHIMA SONKO,100151,Sorin,65536,true,true,B06,Ibrahima Sonko,CONFIRMED_ID_ALIAS
+35462,MANUCHO,100998,Maridio,65536,true,true,,Manucho,CONFIRMED_ID_ALIAS
+37744,K. CISSE,103280,Kamolosilah,65536,true,true,B12,Karamoko Cissé,CONFIRMED_ID_ALIAS
+37746,A. SIDIBE,103282,Armositon,65536,true,true,,Amadou Sidibé,CONFIRMED_ID_ALIAS
+37899,M. MORENO,103435,Mavela Mogelo,65536,true,true,,Marcelo Martins Moreno,CONFIRMED_ID_ALIAS
+37920,M. EDU,103456,Ezlo,65536,true,true,B06,Maurice Edu,CONFIRMED_ID_ALIAS
+67164,REVANT,1628,Rivaldo,-65536,false,true,B03,Rivaldo,CONFIRMED_ID_ALIAS
+67189,PIDENA,1653,Pizarro,-65536,false,true,B03,Claudio Pizarro,CONFIRMED_ID_ALIAS
+68610,ANDRAZELO,3074,Andrade,-65536,false,true,B12,Jorge Andrade,CONFIRMED_ID_ALIAS
+68766,ENERZONE,3230,Ewerthon,-65536,false,true,B03,Ewerthon,CONFIRMED_ID_ALIAS
+69148,ORONDOR,3612,Odonkor,-65536,false,true,B12,David Odonkor,CONFIRMED_ID_ALIAS
+70031,RICHA ROSSA,4495,Ricardo Rocha,-65536,false,true,B12,Ricardo Rocha,CONFIRMED_ID_ALIAS
+70653,GHAURI,5117,Ghaly,-65536,false,true,B12,Hossam Ghaly,CONFIRMED_ID_ALIAS
+100436,RARA SORAN,34900,Rafael Sóbis,-65536,false,true,B03,Rafael Sóbis,CONFIRMED_ID_ALIAS
+102804,PARANCHI,37268,Paloschi,-65536,false,true,B03,Alberto Paloschi,CONFIRMED_ID_ALIAS
