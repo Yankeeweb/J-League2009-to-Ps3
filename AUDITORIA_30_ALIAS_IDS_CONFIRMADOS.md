@@ -69,3 +69,38 @@ La pareja MUSTAPHA (PS3 8126) ↔ MURTOKE (PC 73662) tiene vínculo de ID confir
 - No se ha modificado `main` ni se ha hecho merge.
 
 El CSV es un manifiesto de auditoría independiente. Antes de integrarlo al puente, falta ejecutar una comprobación global de colisiones contra todos los emparejamientos exactos y ambiguos, y luego añadir pruebas específicas de ida y vuelta para estas 30 equivalencias.
+## Revisión global de colisiones y plantillas (2026-12-01)
+
+Se ejecutó el validador global sobre los binarios actuales de PS3 y PC, incluyendo unnamed_1160.bin y unnamed_1163.bin.
+
+**Resultado de integridad del manifiesto:**
+- 30 filas; 30 PIDs PS3 únicos y 30 PIDs PC únicos.
+- 30/30 pares conservan coincidencia 26/26 de atributos.
+- 21/30 PIDs PC aparecen en Fake_Players.txt.
+- No hay colisiones internas dentro de los 30 PIDs de origen ni dentro de los 30 PIDs de destino.
+- Los 30 PIDs PC también existen como PIDs exactos en EDIT01 PS3. En los 30 registros PS3 de esos IDs, el nombre coincide con el nombre alternativo PC y los 26 atributos también coinciden.
+- Los 30 IDs de colisión aparecen en la base de jugadores de unnamed_1160.
+
+Esto demuestra que el candidato PC no es un ID ausente de la base PS3: existe otra copia PS3 con ese mismo PID y nombre alternativo. La correspondencia propuesta relaciona esa copia alternativa con otro registro PS3 de nombre real; por tanto, no debe tratarse como un simple jugador faltante ni como una equivalencia 1:1 ya lista para activar.
+
+**Referencias de plantillas de unnamed_1160:**
+- Registro PS3 de nombre real (ps3_pid): 24/30 tienen al menos una referencia de plantilla.
+- Registro PS3 que comparte el PID PC (pc_pid): 13/30 tienen al menos una referencia.
+- 8 pares tienen referencias de plantilla en ambos registros.
+- 16 pares solo tienen referencias en el registro PS3 de nombre real.
+- 5 pares solo tienen referencias en el registro PS3 con el PID PC.
+- 1 par no tiene referencias en ninguno de los dos registros.
+
+La coexistencia de dos copias del mismo jugador en plantillas distintas implica que el puente futuro podría necesitar propagar un mismo cambio a más de un registro PS3. No se debe implementar esa propagación hasta comprobar el contexto de roster de cada par y definir explícitamente el comportamiento uno-a-muchos.
+
+**Estado del importador:**
+- El manifiesto actual versión 1 exige que el PID PS3 y el PID PC sean numéricamente iguales.
+- resolve_player_correspondence() empareja por PID literal.
+- La importación recorre slot_map y escribe sobre el slot PS3 indicado.
+- Por ello, la versión actual del puente no admite estas correspondencias alternativas de forma segura. Se necesitaría un esquema de manifiesto nuevo con ps3_pid, pc_pid, ps3_slot y pc_slot independientes, además de pruebas para las copias múltiples.
+- No se ha cambiado el importador ni se han activado alias.
+
+**Ejecución reproducible:**
+- Workflow exitoso: https://github.com/Yankeeweb/J-League2009-to-Ps3/actions/runs/46646718981
+- Artefacto: alternate-player-id-crosswalk-validation (incluye alias_crosswalk_validation.json).
+- El validador registra las colisiones entre espacios de IDs como diagnósticos, no como fallos, porque las parejas usan PIDs distintos por edición. La salida no autoriza por sí sola la integración.
