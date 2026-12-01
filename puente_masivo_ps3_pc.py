@@ -50,7 +50,7 @@ STATS_PS3_ORDER = [
     "Attack", "Defence", "BodyBalance", "Stamina", "Top Speed", "Acceleration",
     "Response", "Agility", "Dribble Acc", "Dribble Speed", "S Pass Acc", "S Pass Speed",
     "L Pass Acc", "L Pass Speed", "Shot Acc", "Shot Power", "Shot Technique", "FK Acc",
-    "Swerve", "Heading", "Jump", "Teamwork", "Technique", "Aggression", "Mentality", "GK Skills",
+    "Swerve", "Heading", "Jump", "Technique", "Aggression", "Mentality", "GK Skills", "Teamwork",
 ]
 
 
@@ -531,7 +531,7 @@ def apply_delta_pc_to_ps3(
         if pc_edit_rec[off] != pc_base_rec[off]:
             old_b, new_b = ps3_orig_rec[off], rol8(pc_edit_rec[off], 1)
             buf[off] = new_b
-            est = "Validado_Consola" if stat_name == "Attack" else "Validado_Estructura"
+            est = "Validado_Consola" if stat_name == "Attack" else "Pendiente_Consola"
             changes_log.append([pid, ps3_occ, ps3_slot, pc_slot, pname, f"Stat:{stat_name}", f"0x{old_b:02X}({old_b>>1})->0x{new_b:02X}({new_b>>1})", est])
 
     if phys_on:
