@@ -487,8 +487,14 @@ def convert_record_ps3_to_pc(ps3_rec: bytes, pc_tpl: bytes, phys_on: bool, nat_o
 
 
 def verify_pc_protected_blocks(pc_base_rec: bytes, pc_edit_rec: bytes, pc_slot: int, phys_on: bool):
-    if pc_edit_rec[0x70:0x76] != pc_base_rec[0x70:0x76]:
-        raise ValueError(f"[BLOQUEO PC] Nacionalidad/callname +0x70..+0x75 alterados; no están habilitados en slot PC {pc_slot}.")
+    # En la prueba real ATTACK_74, PRO-EVO Editing Studio 2009 V1.4.0.0
+    # cambió +0x70..+0x71 de 00 00 a FF FF al guardar YAMASE.
+    # Se tolera exclusivamente ese patrón observado y nunca se propaga a PS3.
+    if (pc_edit_rec[0x70:0x72] != pc_base_rec[0x70:0x72]
+            and pc_edit_rec[0x70:0x72] != b"\\xFF\\xFF"):
+        raise ValueError(f"[BLOQUEO PC] Cambio no reconocido en efecto lateral +0x70..+0x71, slot PC {pc_slot}.")
+    if pc_edit_rec[0x72:0x76] != pc_base_rec[0x72:0x76]:
+        raise ValueError(f"[BLOQUEO PC] Bloque protegido +0x72..+0x75 alterado en slot PC {pc_slot}.")
     if pc_edit_rec[0x90:0x96] != pc_base_rec[0x90:0x96] or pc_edit_rec[0x97:0x9C] != pc_base_rec[0x97:0x9C]:
         raise ValueError(f"[BLOQUEO PC] Bloque protegido +0x90..+0x9B alterado en slot PC {pc_slot}.")
     if pc_edit_rec[0x9E:0xD8] != pc_base_rec[0x9E:0xD8]:
@@ -505,8 +511,6 @@ def apply_delta_pc_to_ps3(
     verify_pc_protected_blocks(pc_base_rec, pc_edit_rec, pc_slot, phys_on)
     if nat_on:
         raise NotImplementedError("Nacionalidad (+0x70..+0x71) pendiente.")
-    if pc_edit_rec[0x70:0x72] != pc_base_rec[0x70:0x72]:
-        raise ValueError(f"[BLOQUEO PC] Cambio de nacionalidad no soportado en slot PC {pc_slot}.")
     buf = bytearray(ps3_orig_rec)
     pname = decode_cstr(ps3_orig_rec[0x32:0x60], "utf-8")
 
@@ -535,6 +539,13 @@ def apply_delta_pc_to_ps3(
             old_b, new_b = ps3_orig_rec[0x9D], rol8(pc_edit_rec[0x9D], 1)
             buf[0x9D] = new_b
             changes_log.append([pid, ps3_occ, ps3_slot, pc_slot, pname, "Weight (+0x9D)", f"{old_b>>1}->{new_b>>1}", "Experimental"])
+
+    if pc_edit_rec[0x70:0x72] != pc_base_rec[0x70:0x72]:
+        changes_log.append([
+            pid, ps3_occ, ps3_slot, pc_slot, pname, "Efecto_lateral_PC:+0x70..+0x71",
+            f"{pc_base_rec[0x70:0x72].hex().upper()}->{pc_edit_rec[0x70:0x72].hex().upper()}",
+            "Ignorado_No_Propagado",
+        ])
 
     if pc_edit_rec[0x96] != pc_base_rec[0x96]:
         changes_log.append([
@@ -855,6 +866,32 @@ def run_self_tests():
         raise AssertionError("Se aceptó un cambio fuera de la tabla de jugadores.")
     print("[PASS] 5. Bloqueo de cambios fuera de la tabla de jugadores PC.")
 
+    # Efecto lateral observado al guardar ATTACK_74: solo se admite 00 00 -> FF FF
+    # en +0x70..+0x71; el dato se registra, pero no se copia a PS3.
+    side_base = bytearray(RECORD_SIZE)
+    side_edit = bytearray(side_base)
+    side_edit[0x70:0x72] = b"\\xFF\\xFF"
+    side_log = []
+    side_ps3 = bytes(RECORD_SIZE)
+    side_result = apply_delta_pc_to_ps3(
+        side_ps3, bytes(side_base), bytes(side_edit), 999, 0, 10, 10,
+        False, False, side_log
+    )
+    if side_result != side_ps3 or not any(
+        row[5] == "Efecto_lateral_PC:+0x70..+0x71" and row[-1] == "Ignorado_No_Propagado"
+        for row in side_log
+    ):
+        raise AssertionError("El efecto lateral +0x70..+0x71 no se ignoró correctamente.")
+    unexpected_side = bytearray(side_base)
+    unexpected_side[0x70] = 0x01
+    try:
+        verify_pc_protected_blocks(bytes(side_base), bytes(unexpected_side), 10, False)
+    except ValueError:
+        pass
+    else:
+        raise AssertionError("Se aceptó un patrón no reconocido en +0x70..+0x71.")
+    print("[PASS] 6. Efecto lateral conocido +0x70..+0x71: FF FF ignorado; otros cambios bloqueados.")
+
     previous_overwrite = ALLOW_OVERWRITE
     try:
         with tempfile.TemporaryDirectory(prefix="we2009_bridge_test_") as tmp_dir:
@@ -892,7 +929,7 @@ def run_self_tests():
                     raise AssertionError(f"Quedó un archivo temporal: {name}")
     finally:
         ALLOW_OVERWRITE = previous_overwrite
-    print("[PASS] 6. Rollback transaccional y limpieza de temporales.")
+    print("[PASS] 7. Rollback transaccional y limpieza de temporales.")
     print("[OK] TODAS LAS PRUEBAS SUPERADAS.")
 
 
