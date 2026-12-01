@@ -7,6 +7,7 @@ on:
     paths:
       - "validar_alias_crosswalk.py"
       - "auditoria_alias_ids_30_confirmados.csv"
+      - "AUDITORIA_30_ALIAS_IDS_CONFIRMADOS.md"
       - "EDIT01_PS3.bin"
       - "EDIT01_PC.bin"
       - "unnamed_1163.bin"
