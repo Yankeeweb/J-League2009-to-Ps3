@@ -394,8 +394,12 @@ def main():
         v2_rows = list(csv.DictReader(handle))
     if len(v2_rows) != 30:
         failures.append(f"Manifiesto v2: se esperaban 30 filas, se encontraron {len(v2_rows)}")
-    v2_source_seen = set()
-    v2_primary_seen = set()
+    v2_source_pids = set()
+    v2_source_slots = set()
+    v2_primary_pids = set()
+    v2_primary_slots = set()
+    v2_mirror_pids = set()
+    v2_mirror_slots = set()
     v2_mirror_active = 0
     v2_mirror_exact = 0
     v2_write_enabled = 0
@@ -409,14 +413,18 @@ def main():
         source_entries = pc_by_id.get(source_pid, [])
         primary_entries = ps3_by_id.get(primary_pid, [])
         mirror_entries = ps3_by_id.get(mirror_pid, [])
-        if source_pid in v2_source_seen or source_slot in v2_source_seen:
+        if source_pid in v2_source_pids or source_slot in v2_source_slots:
             failures.append(f"Manifiesto v2: origen PC duplicado PID/slot {source_pid}/{source_slot}")
-        if primary_pid in v2_primary_seen or primary_slot in v2_primary_seen:
+        if primary_pid in v2_primary_pids or primary_slot in v2_primary_slots:
             failures.append(f"Manifiesto v2: destino primario PS3 duplicado PID/slot {primary_pid}/{primary_slot}")
-        v2_source_seen.add(source_pid)
-        v2_source_seen.add(source_slot)
-        v2_primary_seen.add(primary_pid)
-        v2_primary_seen.add(primary_slot)
+        if mirror_pid in v2_mirror_pids or mirror_slot in v2_mirror_slots:
+            failures.append(f"Manifiesto v2: destino espejo PS3 duplicado PID/slot {mirror_pid}/{mirror_slot}")
+        v2_source_pids.add(source_pid)
+        v2_source_slots.add(source_slot)
+        v2_primary_pids.add(primary_pid)
+        v2_primary_slots.add(primary_slot)
+        v2_mirror_pids.add(mirror_pid)
+        v2_mirror_slots.add(mirror_slot)
         if len(source_entries) != 1 or source_entries[0]["slot"] != source_slot:
             failures.append(f"Manifiesto v2: origen PC {source_pid}/{source_slot} no coincide con EDIT01")
         if len(primary_entries) != 1 or primary_entries[0]["slot"] != primary_slot:
