@@ -30,6 +30,21 @@ def ror8(value):
     return ((value >> 1) | ((value << 7) & 0xFF)) & 0xFF
 
 
+def decode_name(record):
+    return record[0x32:0x60].split(b"\\x00", 1)[0].decode("utf-8", errors="replace")
+
+
+def decode_shirt(record):
+    return record[0x60:0x70].split(b"\\x00", 1)[0].decode("ascii", errors="replace")
+
+
+def stats_match_pc_to_ps3(pc_record, ps3_record):
+    return all(
+        pc_record[0x76 + i] == ror8(ps3_record[0x76 + i])
+        for i in range(26)
+    )
+
+
 def parse_records(data, offset, endian):
     by_id = defaultdict(list)
     for slot in range(TOTAL_SLOTS):
@@ -39,7 +54,10 @@ def parse_records(data, offset, endian):
             raise ValueError(f"Registro truncado en slot {slot}")
         pid = int.from_bytes(rec[:4], endian)
         if pid and pid not in RESERVED:
-            by_id[pid].append({"slot": slot, "record": rec})
+            by_id[pid].append({
+                "slot": slot, "record": rec,
+                "name": decode_name(rec), "shirt": decode_shirt(rec),
+            })
     return by_id
 
 
@@ -102,6 +120,9 @@ def main():
     pc_seen = set()
     results = []
     failures = []
+    # IDs PC and PS3 are separate namespaces. A numeric overlap across editions
+    # is diagnostic only; the future alias importer must use an explicit
+    # (PC PID -> PS3 PID, PC slot -> PS3 slot) mapping, never a shared-PID lookup.
     pc_id_collisions_in_ps3 = []
     ps3_id_collisions_in_pc = []
 
@@ -125,16 +146,42 @@ def main():
             failures.append(f"PC PID {pc_pid}: ocurrencias esperadas=1, reales={len(pc_entries)}")
 
         if pc_pid in ps3_by_id:
+            collided = []
+            for item in ps3_by_id[pc_pid]:
+                collided.append({
+                    "slot": item["slot"],
+                    "name": item["name"],
+                    "shirt": item["shirt"],
+                    "same_26_stats_as_alias_pc_record": (
+                        len(pc_entries) == 1
+                        and stats_match_pc_to_ps3(pc_entries[0]["record"], item["record"])
+                    ),
+                })
             pc_id_collisions_in_ps3.append({
                 "candidate_pc_pid": pc_pid,
-                "ps3_slots": [x["slot"] for x in ps3_by_id[pc_pid]],
+                "candidate_pc_name": row["pc_name"],
                 "candidate_ps3_pid": ps3_pid,
+                "candidate_ps3_name": row["ps3_name"],
+                "ps3_records_with_same_numeric_id": collided,
             })
         if ps3_pid in pc_by_id:
+            collided = []
+            for item in pc_by_id[ps3_pid]:
+                collided.append({
+                    "slot": item["slot"],
+                    "name": item["name"],
+                    "shirt": item["shirt"],
+                    "same_26_stats_as_alias_ps3_record": (
+                        len(ps3_entries) == 1
+                        and stats_match_pc_to_ps3(item["record"], ps3_entries[0]["record"])
+                    ),
+                })
             ps3_id_collisions_in_pc.append({
                 "candidate_ps3_pid": ps3_pid,
-                "pc_slots": [x["slot"] for x in pc_by_id[ps3_pid]],
+                "candidate_ps3_name": row["ps3_name"],
                 "candidate_pc_pid": pc_pid,
+                "candidate_pc_name": row["pc_name"],
+                "pc_records_with_same_numeric_id": collided,
             })
 
         delta_ok = (pc_pid - ps3_pid) == expected_delta and abs(expected_delta) == 65536
@@ -147,10 +194,7 @@ def main():
         if ps3_slot is not None and pc_slot is not None:
             ps3_rec = ps3_entries[0]["record"]
             pc_rec = pc_entries[0]["record"]
-            stats_match = all(
-                pc_rec[0x76 + i] == ror8(ps3_rec[0x76 + i])
-                for i in range(26)
-            )
+            stats_match = stats_match_pc_to_ps3(pc_rec, ps3_rec)
         if not stats_match:
             failures.append(f"PID {ps3_pid}->{pc_pid}: atributos no coinciden 26/26")
 
@@ -184,12 +228,11 @@ def main():
             "ps3_candidate_id_already_in_pc": ps3_pid in pc_by_id,
         })
 
-    if pc_id_collisions_in_ps3:
-        failures.append("Hay IDs candidatos PC que ya existen como IDs exactos en EDIT01 PS3")
-    if ps3_id_collisions_in_pc:
-        failures.append("Hay IDs PS3 candidatos que ya existen como IDs exactos en EDIT01 PC")
-
+    # Cross-namespace numeric overlaps are recorded, not failed: they are
+    # expected to be resolvable only by an explicit edition-aware crosswalk.
     summary = {
+        "validation_scope": "candidate alias integrity only; does not authorize importer integration",
+        "cross_namespace_collision_policy": "informational; PC PID and PS3 PID are distinct namespaces",
         "manifest_rows": len(rows),
         "unique_ps3_candidate_ids": len(ps3_seen),
         "unique_pc_candidate_ids": len(pc_seen),
@@ -202,6 +245,7 @@ def main():
         "collision_details": {
             "pc_candidate_ids_found_in_ps3": pc_id_collisions_in_ps3,
             "ps3_candidate_ids_found_in_pc": ps3_id_collisions_in_pc,
+            "warning": "These overlaps must never be resolved by treating PC and PS3 IDs as one shared namespace.",
         },
         "pairs": results,
         "source_hashes": {
