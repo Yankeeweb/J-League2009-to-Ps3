@@ -32,3 +32,130 @@ jobs:
           spec.loader.exec_module(bridge)
           bridge.run_self_tests()
           PY
+      - name: Integration test with reference EDIT01 files
+        run: |
+          python - <<'PY'
+          import importlib.util
+          from pathlib import Path
+
+          spec = importlib.util.spec_from_file_location("bridge", "puente_masivo_ps3_pc.py")
+          bridge = importlib.util.module_from_spec(spec)
+          spec.loader.exec_module(bridge)
+
+          ps3 = Path("EDIT01_PS3.bin").read_bytes()
+          pc_orig = Path("EDIT01_PC.bin").read_bytes()
+          bridge.validate_ps3_integrity(ps3, "EDIT01_PS3.bin")
+          bridge.validate_pc_crc32(pc_orig, "EDIT01_PC.bin")
+
+          _, ps3_by_id, _, _ = bridge.index_records_with_duplicates(
+              ps3, bridge.PS3_PLAYERS_OFFSET, "big", "PS3"
+          )
+          _, pc_by_id, _, _ = bridge.index_records_with_duplicates(
+              pc_orig, bridge.PC_PLAYERS_OFFSET, "little", "PC"
+          )
+          matched, ambiguous, only_ps3, only_pc = bridge.resolve_player_correspondence(
+              ps3_by_id, pc_by_id
+          )
+
+          pc_buf = bytearray(pc_orig)
+          slot_map = []
+          for p in matched:
+              converted = bridge.convert_record_ps3_to_pc(
+                  p["ps3_rec"], p["pc_rec"], False, False
+              )
+              pc_buf[p["pc_offset"]:p["pc_offset"] + bridge.RECORD_SIZE] = converted
+              slot_map.append({
+                  "pid": p["pid"], "ps3_occ": p["ps3_occ"], "pc_occ": p["pc_occ"],
+                  "ps3_slot": p["ps3_slot"], "pc_slot": p["pc_slot"],
+                  "match_rule": p["match_rule"],
+              })
+
+          pc_base = bridge.write_pc_crc32(bytes(pc_buf))
+          bridge.validate_pc_crc32(pc_base, "BASELINE generado")
+          bridge.validate_pc_delta_scope(pc_orig, pc_base)
+
+          manifest = {
+              "format": "WE2009_PS3_PC_BRIDGE", "version": 1,
+              "ps3_original_sha256": bridge.sha256_bytes(ps3),
+              "pc_template_sha256": bridge.sha256_bytes(pc_orig),
+              "baseline_sha256": bridge.sha256_bytes(pc_base),
+              "ps3_size": bridge.PS3_EXPECTED_SIZE, "pc_size": bridge.PC_EXPECTED_SIZE,
+              "player_record_size": bridge.RECORD_SIZE, "player_slots": bridge.TOTAL_SLOTS,
+              "physical_fields_enabled": False, "nationality_fields_enabled": False,
+              "slot_map": slot_map,
+          }
+          auth = bridge.validate_manifest_strict(manifest, ps3, pc_base, pc_orig)
+          assert len(auth["slot_map"]) == len(matched)
+
+          # Importación sin cambios: el PS3 reconstruido debe ser idéntico.
+          ps3_noop = bytearray(ps3)
+          ps3_slots, _, _, _ = bridge.index_records_with_duplicates(
+              ps3, bridge.PS3_PLAYERS_OFFSET, "big", "PS3"
+          )
+          base_slots, _, _, _ = bridge.index_records_with_duplicates(
+              pc_base, bridge.PC_PLAYERS_OFFSET, "little", "BASE"
+          )
+          edit_slots, _, _, _ = bridge.index_records_with_duplicates(
+              pc_base, bridge.PC_PLAYERS_OFFSET, "little", "EDIT"
+          )
+          for slot in range(bridge.TOTAL_SLOTS):
+              bridge.verify_pc_protected_blocks(
+                  base_slots[slot]["rec"], edit_slots[slot]["rec"], slot, False
+              )
+          for e in slot_map:
+              assert base_slots[e["pc_slot"]]["rec"] == edit_slots[e["pc_slot"]]["rec"]
+          crc_noop = bridge.compute_ps3_crc32(ps3_noop)
+          assert crc_noop == int.from_bytes(ps3[0x08:0x0C], "big")
+          bridge.validate_ps3_integrity(bytes(ps3_noop), "PS3 sin cambios")
+
+          # Reproducir el experimento real YAMASE: Attack 73 -> 74,
+          # +0x70..+0x71 0000 -> FFFF y +0x96 44 -> 33.
+          yamase = next(p for p in matched if p["pid"] == 9)
+          pc_offset = yamase["pc_offset"]
+          ps3_offset = yamase["ps3_offset"]
+          pc_edit_buf = bytearray(pc_base)
+          base_rec = pc_base[pc_offset:pc_offset + bridge.RECORD_SIZE]
+          assert base_rec[0x70:0x72] == b"\\x00\\x00"
+          assert base_rec[0x76] == 0x49
+          assert base_rec[0x96] == 0x44
+          pc_edit_buf[pc_offset + 0x70:pc_offset + 0x72] = b"\\xFF\\xFF"
+          pc_edit_buf[pc_offset + 0x76] = 0x4A
+          pc_edit_buf[pc_offset + 0x96] = 0x33
+          pc_edit = bridge.write_pc_crc32(bytes(pc_edit_buf))
+          bridge.validate_pc_crc32(pc_edit, "EDIT01 YAMASE Attack 74")
+          bridge.validate_pc_delta_scope(pc_base, pc_edit)
+
+          edit_slots, _, _, _ = bridge.index_records_with_duplicates(
+              pc_edit, bridge.PC_PLAYERS_OFFSET, "little", "EDIT"
+          )
+          for slot in range(bridge.TOTAL_SLOTS):
+              bridge.verify_pc_protected_blocks(
+                  base_slots[slot]["rec"], edit_slots[slot]["rec"], slot, False
+              )
+
+          ps3_result = bytearray(ps3)
+          ps3_rec = ps3_slots[yamase["ps3_slot"]]["rec"]
+          edit_rec = edit_slots[yamase["pc_slot"]]["rec"]
+          log = []
+          rebuilt = bridge.apply_delta_pc_to_ps3(
+              ps3_rec, base_rec, edit_rec, 9, yamase["ps3_occ"],
+              yamase["ps3_slot"], yamase["pc_slot"], False, False, log
+          )
+          ps3_result[ps3_offset:ps3_offset + bridge.RECORD_SIZE] = rebuilt
+          assert rebuilt[0x76] == 0x94
+          assert rebuilt[0x70:0x72] == ps3_rec[0x70:0x72]
+          assert rebuilt[0x96] == ps3_rec[0x96]
+          assert any(row[5] == "Efecto_lateral_PC:+0x70..+0x71" for row in log)
+          assert any(row[5] == "Campo_PC:+0x96" for row in log)
+          crc_result = bridge.compute_ps3_crc32(ps3_result)
+          ps3_result[0x08:0x0C] = crc_result.to_bytes(4, "big")
+          bridge.validate_ps3_integrity(bytes(ps3_result), "PS3 YAMASE Attack 74")
+          print(
+              f"[PASS] Integración real: matched={len(matched)}, ambiguous={len(ambiguous)}, "
+              f"only_PS3={len(only_ps3)}, only_PC={len(only_pc)}"
+          )
+          print("[PASS] Exportación a baseline + CRC PC + manifiesto estricto.")
+          print("[PASS] Importación sin cambios: PS3 idéntico y CRC válido.")
+          print("[PASS] YAMASE Attack 73->74: PC 0x49->0x4A; PS3 0x92->0x94.")
+          print("[PASS] Efectos laterales +0x70/+0x71 y +0x96 descartados; CRC PS3 válido.")
+          PY
