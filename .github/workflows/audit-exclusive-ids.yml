@@ -10,6 +10,10 @@ on:
       - "EDIT01_PC.bin"
       - "EDIT01_PS3.bin"
       - "puente_masivo_ps3_pc.py"
+      - "unnamed_1160.bin"
+      - "Teams.csv"
+      - "fase2_ausentes.csv"
+      - "26_AUSENTES_EDIT01_PS3.csv"
 
 permissions:
   contents: read
