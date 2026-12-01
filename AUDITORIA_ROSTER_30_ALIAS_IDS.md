@@ -112,3 +112,81 @@ Esto respalda una relación estructural de pares de registros con atributos igua
 - SHA-256 unnamed_1160: 7c0d92850d0808cbc7daadc9a1c0edbad612bc6c863a20a1bfe8da66a3419bb6
 
 El validador es de solo lectura respecto de los binarios fuente. Solo genera el JSON de auditoría como artefacto de Actions.
+
+
+## 6. Cruce con las plantillas actuales de EDIT01 PC y EDIT01 PS3
+
+Se amplió el validador para leer también las plantillas del EDIT01 actual de ambas plataformas.
+
+Offsets usados:
+- PS3: plantillas 0x15F380, dorsales 0x168000, UInt32 Big Endian.
+- PC: plantillas 0x15F480, dorsales 0x168100, UInt32 Little Endian.
+
+El inicio PC se deriva del final de la tabla de 6.660 registros de 216 bytes: 0x120 + 6660 × 216 = 0x15F480. La tabla de dorsales sigue inmediatamente después de las 281 × 32 referencias. La lectura es estructuralmente consistente: cero IDs de plantilla no reservados sin registro tanto en PC como en PS3.
+
+| Comprobación en EDIT01 actual | Resultado |
+|---|---:|
+| IDs PC alternativos con una referencia de plantilla PC | 30/30 |
+| IDs PS3 primarios con una referencia de plantilla PS3 | 30/30 |
+| IDs PS3 alternativos con referencia de plantilla PS3 | 9/30 |
+| IDs PC/PS3 de plantilla no reservados sin registro | 0 |
+| Pares en que la referencia PC y la referencia PS3 alternativa coinciden exactamente en equipo, posición y dorsal | 9/9 |
+
+| Par de registros | Plantilla PC del PID alternativo | Plantilla PS3 del PID primario | Plantilla PS3 del PID alternativo |
+|---|---|---|---|
+| YÉPES / Yepel | MASTERLEAGUE HIDE5 #32 (32) | A.C. CHIEVO VERONA #14 (33) | — |
+| GUDJOHNSEN / Gudbonsen | MASTERLEAGUE HIDE5 #8 (8) | FC BARCELONA #21 (7) | — |
+| FOWLER / Filler | MASTERLEAGUE HIDE4 #16 (16) | LANCASHIRE #22 (23) | — |
+| LUCCIN / Luetin | MASTERLEAGUE HIDE5 #9 (9) | SANT BLANCO/VERDE #6 (15) | — |
+| KALOU / Kadeu | MASTERLEAGUE HIDE4 #13 (13) | SC HEERENVEEN #20 (21) | — |
+| FERRARI / Femarri | MASTERLEAGUE HIDE4 #25 (25) | GENOA CFC #3 (13) | — |
+| MANICHE / Mainie | MASTERLEAGUE HIDE5 #10 (10) | MAD ROJO/BLANCO #19 (18) | — |
+| AKALÉ / Arame | MASTERLEAGUE HIDE4 #14 (14) | RHU AZUL/BLANCO #20 (7) | — |
+| D. MILITO / Delmilano | MASTERLEAGUE HIDE5 #19 (19) | GENOA CFC #11 (22) | — |
+| VITTEK / Valzzak | SLOVAKIA #11 (11) | LOSC LILLE MÉTROPOLE #23 (14) | SLOVAKIA #11 (11) |
+| MUSTAPHA / Murtoke | MASTERLEAGUE HIDE4 #20 (20) | MIDDLEBROOK #20 (17) | — |
+| RICHARD DUFFY / Rinard Taffy | WALES #16 (19) | POMPY #24 (24) | WALES #16 (19) |
+| DUDU / Doregen | MASTERLEAGUE HIDE4 #31 (31) | OLYMPIACOS #18 (20) | — |
+| ZAYATTE / Zaloom | MOROCCO #13 (6) | YORKSHIRE ORANGE #27 (24) | MOROCCO #13 (6) |
+| SHOREY / Shotrage | MASTERLEAGUE HIDE4 #18 (18) | WEST MIDLANDS VILLAGE #5 (21) | — |
+| IBRAHIMA SONKO / Sorin | SENEGAL #14 (2) | THE POTTERIES #25 (33) | SENEGAL #14 (2) |
+| MANUCHO / Maridio | MALI #11 (23) | MANCHESTER UNITED #29 (26) | MALI #11 (23) |
+| K. CISSE / Kamolosilah | MOROCCO #18 (19) | ATALANTA B.C. #26 (9) | MOROCCO #18 (19) |
+| A. SIDIBE / Armositon | HONDURAS #5 (9) | A.J. AUXERRE #28 (20) | HONDURAS #5 (9) |
+| M. MORENO / Mavela Mogelo | BAHRAIN #18 (18) | SHAKHTAR DONETSK #21 (99) | BAHRAIN #18 (18) |
+| M. EDU / Ezlo | UNITED STATES #17 (14) | RANGERS FOOTBALL CLUB #17 (2) | UNITED STATES #17 (14) |
+| REVANT / Rivaldo | A.E.K. ATHENS F.C. #9 (10) | MASTERLEAGUE HIDE5 #19 (19) | — |
+| PIDENA / Pizarro | LONDON FC #27 (14) | MASTERLEAGUE HIDE4 #20 (20) | — |
+| ANDRAZELO / Andrade | JUVENTUS F.C. #15 (14) | MASTERLEAGUE HIDE4 #26 (26) | — |
+| ENERZONE / Ewerthon | MLG BLANCO/AZUL #11 (15) | MASTERLEAGUE HIDE5 #5 (5) | — |
+| ORONDOR / Odonkor | SEV VERDE/BLANCO #20 (23) | MASTERLEAGUE HIDE5 #4 (4) | — |
+| RICHA ROSSA / Ricardo Rocha | NORTH EAST LONDON #24 (33) | MASTERLEAGUE HIDE4 #18 (18) | — |
+| GHAURI / Ghaly | NORTH EAST LONDON #22 (14) | MASTERLEAGUE HIDE4 #13 (13) | — |
+| RARA SORAN / Rafael Sóbis | SEV VERDE/BLANCO #10 (25) | MASTERLEAGUE HIDE5 #9 (9) | — |
+| PARANCHI / Paloschi | A.C. MILAN #21 (43) | MASTERLEAGUE HIDE4 #25 (25) | — |
+
+Posiciones mostradas 1-based. El número entre paréntesis es el dorsal. Los nombres de equipo se resuelven mediante Teams.csv; la asignación de índices del PC se mantiene como correspondencia de trabajo y no se debe utilizar para copiar plantillas entre plataformas sin una validación independiente.
+
+### Hallazgo de estructura
+
+Los 9 pares en los que el ID alternativo está asignado en ambas plataformas son exactamente:
+- VITTEK / VALZZAK
+- RICHARD DUFFY / RINARD TAFFY
+- ZAYATTE / ZALOOM
+- IBRAHIMA SONKO / SORIN
+- MANUCHO / MARIDIO
+- K. CISSE / KAMOLOSILAH
+- A. SIDIBE / ARMOSITON
+- M. MORENO / MAVELA MOGELO
+- M. EDU / EZLO
+
+En esos nueve, el registro alternativo PS3 conserva la misma referencia de equipo, posición y dorsal que el registro PC. A la vez, el registro primario PS3 tiene su propia referencia de plantilla, normalmente en el club. Es evidencia de dos entradas activas del mismo conjunto estadístico en contextos de plantilla distintos.
+
+En los otros 21 pares, el PC tiene una referencia para el PID alternativo y el PS3 tiene una referencia para el PID primario; el PID alternativo PS3 existe como registro, pero no está referenciado por una plantilla del EDIT01 actual.
+
+**Consecuencia para el puente:** no basta con elegir el mismo PID ni con copiar una plantilla. El destino de los atributos debe resolverse por un manifiesto explícito:
+- destino primario: el PID/slot PS3 del jugador correspondiente;
+- destino espejo opcional: solo cuando el registro alternativo PS3 está activo en una plantilla y coincide exactamente con la referencia PC;
+- nunca copiar automáticamente la plantilla PC a PS3.
+
+La decisión de propagar estadísticas a ambos registros en los nueve casos todavía requiere una prueba controlada y una decisión de diseño. Por ahora el importador permanece sin cambios.
