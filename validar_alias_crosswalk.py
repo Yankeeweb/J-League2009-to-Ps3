@@ -1,0 +1,219 @@
+#!/usr/bin/env python3
+"""Read-only validation of the 30 alternate PS3/PC player-ID pairs.
+
+This does not modify EDIT01 files or the bridge importer.
+"""
+import csv
+import json
+import re
+import zlib
+from collections import defaultdict
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent
+PS3_PATH = ROOT / "EDIT01_PS3.bin"
+PC_PATH = ROOT / "EDIT01_PC.bin"
+IDS1163_PATH = ROOT / "unnamed_1163.bin"
+FAKE_PATH = ROOT / "Fake_Players.txt"
+CSV_PATH = ROOT / "auditoria_alias_ids_30_confirmados.csv"
+OUT_PATH = ROOT / "alias_crosswalk_validation.json"
+
+PS3_OFF = 0x20
+PC_OFF = 0x120
+RECORD_SIZE = 216
+TOTAL_SLOTS = 6660
+RESERVED = set(range(1048576, 1048736))
+EXPECTED_1163 = [116, 44, 648, 644, 564, 296, 296, 296, 1664, 144, 1176, 132, 2372]
+
+
+def ror8(value):
+    return ((value >> 1) | ((value << 7) & 0xFF)) & 0xFF
+
+
+def parse_records(data, offset, endian):
+    by_id = defaultdict(list)
+    for slot in range(TOTAL_SLOTS):
+        start = offset + slot * RECORD_SIZE
+        rec = data[start:start + RECORD_SIZE]
+        if len(rec) != RECORD_SIZE:
+            raise ValueError(f"Registro truncado en slot {slot}")
+        pid = int.from_bytes(rec[:4], endian)
+        if pid and pid not in RESERVED:
+            by_id[pid].append({"slot": slot, "record": rec})
+    return by_id
+
+
+def parse_1163_blocks(path):
+    raw = path.read_bytes()
+    if len(raw) < 16 or raw[3:8] != b"WESYS":
+        raise ValueError("unnamed_1163: firma WESYS inválida")
+    compressed_size = int.from_bytes(raw[8:12], "big")
+    decompressed_size = int.from_bytes(raw[12:16], "big")
+    dec = zlib.decompress(raw[16:16 + compressed_size])
+    if len(dec) != decompressed_size or int.from_bytes(dec[:4], "big") != 13:
+        raise ValueError("unnamed_1163: cabecera o tamaño descomprimido inválido")
+    blocks = []
+    for index, expected_size in enumerate(EXPECTED_1163):
+        pos = 8 + index * 12
+        offset = int.from_bytes(dec[pos:pos + 4], "big")
+        size = int.from_bytes(dec[pos + 4:pos + 8], "big")
+        marker = int.from_bytes(dec[pos + 8:pos + 12], "big")
+        if marker != 0xFFFFFFF0 or size != expected_size or offset + size > len(dec):
+            raise ValueError(f"unnamed_1163: bloque {index} inválido")
+        block = dec[offset:offset + size]
+        ids = {
+            int.from_bytes(block[i:i + 4], "big")
+            for i in range(0, len(block), 4)
+            if int.from_bytes(block[i:i + 4], "big")
+        }
+        blocks.append(ids)
+    return blocks
+
+
+def read_fake_ids(path):
+    text = path.read_text(encoding="utf-8-sig", errors="replace")
+    ids = set()
+    for line in text.splitlines():
+        match = re.match(r"\s*(\d+)\s+", line)
+        if match:
+            ids.add(int(match.group(1)))
+    return ids
+
+
+def main():
+    ps3 = PS3_PATH.read_bytes()
+    pc = PC_PATH.read_bytes()
+    if len(ps3) != 3747344:
+        raise ValueError(f"EDIT01_PS3 tamaño inesperado: {len(ps3)}")
+    if len(pc) != 3747600:
+        raise ValueError(f"EDIT01_PC tamaño inesperado: {len(pc)}")
+
+    ps3_by_id = parse_records(ps3, PS3_OFF, "big")
+    pc_by_id = parse_records(pc, PC_OFF, "little")
+    fake_ids = read_fake_ids(FAKE_PATH)
+    blocks = parse_1163_blocks(IDS1163_PATH)
+
+    with CSV_PATH.open("r", encoding="utf-8-sig", newline="") as handle:
+        rows = list(csv.DictReader(handle))
+    if len(rows) != 30:
+        raise ValueError(f"Se esperaban 30 filas; se encontraron {len(rows)}")
+
+    ps3_seen = set()
+    pc_seen = set()
+    results = []
+    failures = []
+    pc_id_collisions_in_ps3 = []
+    ps3_id_collisions_in_pc = []
+
+    for row in rows:
+        ps3_pid = int(row["ps3_pid"])
+        pc_pid = int(row["pc_pid"])
+        expected_delta = int(row["pc_minus_ps3"])
+        ps3_entries = ps3_by_id.get(ps3_pid, [])
+        pc_entries = pc_by_id.get(pc_pid, [])
+
+        if ps3_pid in ps3_seen:
+            failures.append(f"PS3 PID duplicado en manifiesto: {ps3_pid}")
+        if pc_pid in pc_seen:
+            failures.append(f"PC PID duplicado en manifiesto: {pc_pid}")
+        ps3_seen.add(ps3_pid)
+        pc_seen.add(pc_pid)
+
+        if len(ps3_entries) != 1:
+            failures.append(f"PS3 PID {ps3_pid}: ocurrencias esperadas=1, reales={len(ps3_entries)}")
+        if len(pc_entries) != 1:
+            failures.append(f"PC PID {pc_pid}: ocurrencias esperadas=1, reales={len(pc_entries)}")
+
+        if pc_pid in ps3_by_id:
+            pc_id_collisions_in_ps3.append({
+                "candidate_pc_pid": pc_pid,
+                "ps3_slots": [x["slot"] for x in ps3_by_id[pc_pid]],
+                "candidate_ps3_pid": ps3_pid,
+            })
+        if ps3_pid in pc_by_id:
+            ps3_id_collisions_in_pc.append({
+                "candidate_ps3_pid": ps3_pid,
+                "pc_slots": [x["slot"] for x in pc_by_id[ps3_pid]],
+                "candidate_pc_pid": pc_pid,
+            })
+
+        delta_ok = (pc_pid - ps3_pid) == expected_delta and abs(expected_delta) == 65536
+        if not delta_ok:
+            failures.append(f"PID {ps3_pid}->{pc_pid}: delta declarado/real inválido")
+
+        stats_match = False
+        ps3_slot = ps3_entries[0]["slot"] if len(ps3_entries) == 1 else None
+        pc_slot = pc_entries[0]["slot"] if len(pc_entries) == 1 else None
+        if ps3_slot is not None and pc_slot is not None:
+            ps3_rec = ps3_entries[0]["record"]
+            pc_rec = pc_entries[0]["record"]
+            stats_match = all(
+                pc_rec[0x76 + i] == ror8(ps3_rec[0x76 + i])
+                for i in range(26)
+            )
+        if not stats_match:
+            failures.append(f"PID {ps3_pid}->{pc_pid}: atributos no coinciden 26/26")
+
+        fake_actual = pc_pid in fake_ids
+        fake_expected = row["pc_fake_list"].strip().lower() == "true"
+        if fake_actual != fake_expected:
+            failures.append(f"PC PID {pc_pid}: estado Fake_Players no coincide con el manifiesto")
+
+        actual_blocks = [
+            f"B{index:02d}" for index, ids in enumerate(blocks)
+            if ps3_pid in ids
+        ]
+        expected_blocks = [x for x in row["block_1163"].split(";") if x]
+        if sorted(actual_blocks) != sorted(expected_blocks):
+            failures.append(
+                f"PS3 PID {ps3_pid}: bloques 1163 esperados={expected_blocks}, reales={actual_blocks}"
+            )
+
+        results.append({
+            "ps3_pid": ps3_pid,
+            "ps3_name": row["ps3_name"],
+            "pc_pid": pc_pid,
+            "pc_name": row["pc_name"],
+            "ps3_slot": ps3_slot,
+            "pc_slot": pc_slot,
+            "id_delta": pc_pid - ps3_pid,
+            "stats_match_26_of_26": stats_match,
+            "pc_in_fake_players": fake_actual,
+            "blocks_1163": actual_blocks,
+            "pc_candidate_id_already_in_ps3": pc_pid in ps3_by_id,
+            "ps3_candidate_id_already_in_pc": ps3_pid in pc_by_id,
+        })
+
+    if pc_id_collisions_in_ps3:
+        failures.append("Hay IDs candidatos PC que ya existen como IDs exactos en EDIT01 PS3")
+    if ps3_id_collisions_in_pc:
+        failures.append("Hay IDs PS3 candidatos que ya existen como IDs exactos en EDIT01 PC")
+
+    summary = {
+        "manifest_rows": len(rows),
+        "unique_ps3_candidate_ids": len(ps3_seen),
+        "unique_pc_candidate_ids": len(pc_seen),
+        "pairs_with_stats_26_of_26": sum(x["stats_match_26_of_26"] for x in results),
+        "pc_candidates_listed_in_fake_players": sum(x["pc_in_fake_players"] for x in results),
+        "pc_candidate_ids_already_in_ps3": len(pc_id_collisions_in_ps3),
+        "ps3_candidate_ids_already_in_pc": len(ps3_id_collisions_in_pc),
+        "internal_manifest_collisions": len(ps3_seen) != len(rows) or len(pc_seen) != len(rows),
+        "failures": failures,
+        "collision_details": {
+            "pc_candidate_ids_found_in_ps3": pc_id_collisions_in_ps3,
+            "ps3_candidate_ids_found_in_pc": ps3_id_collisions_in_pc,
+        },
+        "pairs": results,
+        "source_hashes": {
+            "EDIT01_PS3_sha256": __import__("hashlib").sha256(ps3).hexdigest(),
+            "EDIT01_PC_sha256": __import__("hashlib").sha256(pc).hexdigest(),
+        },
+    }
+    OUT_PATH.write_text(json.dumps(summary, ensure_ascii=False, indent=2), encoding="utf-8")
+    print(json.dumps({k: v for k, v in summary.items() if k != "pairs"}, ensure_ascii=False, indent=2))
+    if failures:
+        raise SystemExit(1)
+
+
+if __name__ == "__main__":
+    main()
