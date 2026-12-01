@@ -119,3 +119,14 @@ La lectura correcta de unnamed_1160 es: bloque 0 comienza en el offset absoluto 
 Además, en 15 pares ambos registros son idénticos byte por byte entre unnamed_1160 y EDIT01 PS3; en los otros 15, ambos registros tienen exactamente los mismos offsets modificados. En 20 pares los atributos se mantienen iguales entre fuentes y en 10 hay cambios de atributos aplicados simétricamente a las dos copias.
 
 Esta auditoría no autoriza aún la integración automática: hay que preservar las dos referencias de plantilla cuando ambas copias están asignadas y definir la propagación de cambios antes de modificar el importador.
+
+
+## Segunda capa: plantillas de los EDIT01 actuales
+
+El informe complementario ahora incluye también las plantillas actuales de PC y PS3, no solamente las de unnamed_1160. Resultado: los 30 IDs PC tienen una referencia de plantilla en PC; los 30 IDs PS3 primarios tienen una referencia en PS3; solo 9 de los 30 registros PS3 alternativos tienen referencia en PS3. En esos nueve casos, la referencia alternativa PS3 coincide exactamente con la referencia PC en equipo, posición y dorsal.
+
+Esto separa dos escenarios de correspondencia: 21 casos en los que la plantilla PS3 usa el registro primario y no la copia alternativa; y 9 casos en los que la copia alternativa PS3 también está activa en la misma plantilla que el PC. La tabla completa está en [AUDITORIA_ROSTER_30_ALIAS_IDS.md](AUDITORIA_ROSTER_30_ALIAS_IDS.md).
+
+Validación automatizada de plantillas: https://github.com/Yankeeweb/J-League2009-to-Ps3/actions/runs/46655607750. Los offsets PC se derivan del inicio de jugadores 0x120 y el final de la tabla de 6.660 registros; los offsets PS3 ya estaban identificados. En ambas bases, cero referencias de plantilla no reservadas quedan sin registro.
+
+No se copian plantillas entre plataformas ni se activa propagación espejo. El importador sigue intacto.
