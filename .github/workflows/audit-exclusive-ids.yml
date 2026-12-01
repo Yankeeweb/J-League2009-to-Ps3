@@ -1,0 +1,35 @@
+name: Audit exclusive player IDs
+
+on:
+  push:
+    branches:
+      - fix/puente-masivo-ps3-pc
+    paths:
+      - "auditar_ids_exclusivos.py"
+      - ".github/workflows/audit-exclusive-ids.yml"
+      - "EDIT01_PC.bin"
+      - "EDIT01_PS3.bin"
+      - "puente_masivo_ps3_pc.py"
+
+permissions:
+  contents: read
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Run read-only inventory audit
+        run: python auditar_ids_exclusivos.py
+      - name: Upload audit report
+        uses: actions/upload-artifact@v4
+        with:
+          name: exclusive-player-id-audit
+          path: audit-output/
+          if-no-files-found: error
+          retention-days: 30
