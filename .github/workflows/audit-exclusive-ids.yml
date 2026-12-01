@@ -11,6 +11,8 @@ on:
       - "EDIT01_PS3.bin"
       - "puente_masivo_ps3_pc.py"
       - "unnamed_1160.bin"
+      - "unnamed_1163.bin"
+      - "Fake_Players.txt"
       - "Teams.csv"
       - "fase2_ausentes.csv"
       - "26_AUSENTES_EDIT01_PS3.csv"
@@ -30,6 +32,8 @@ jobs:
           python-version: "3.11"
       - name: Run read-only inventory audit
         run: python auditar_ids_exclusivos.py
+      - name: Deep cross-reference of exclusive IDs
+        run: python auditar_ids_exclusivos_detalle.py
       - name: Upload audit report
         uses: actions/upload-artifact@v4
         with:
