@@ -56,6 +56,17 @@ jobs:
           matched, ambiguous, only_ps3, only_pc = bridge.resolve_player_correspondence(
               ps3_by_id, pc_by_id
           )
+          print(f"[INVENTARIO] IDs PS3={len(ps3_by_id)} | IDs PC={len(pc_by_id)}")
+          for item in ambiguous:
+              print(
+                  f"[AMBIGUO] PID={item['pid']} | "
+                  f"PS3_slots={[x['slot'] for x in item['ps3_unmatched']]} | "
+                  f"PC_slots={[x['slot'] for x in item['pc_unmatched']]}"
+              )
+          for item in only_ps3[:30]:
+              print(f"[PS3_SIN_PAR_PC] PID={item['pid']} slot={item['slot']} nombre={item['name']}")
+          if len(only_ps3) > 30:
+              print(f"[PS3_SIN_PAR_PC] ... y {len(only_ps3) - 30} registros más")
 
           pc_buf = bytearray(pc_orig)
           slot_map = []
