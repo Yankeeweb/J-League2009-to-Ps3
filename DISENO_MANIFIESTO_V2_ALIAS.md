@@ -127,3 +127,12 @@ Cuando se implemente, el importador debería:
 ## 7. Decisión de seguridad
 
 **No activar el manifiesto v2 todavía.** Primero debe generarse desde el validador, revisarse como tabla de 30 entradas y probarse con un único jugador sobre copias. La escritura masiva permanece deshabilitada; DRY_RUN=True y ALLOW_OVERWRITE=False se mantienen como valores obligatorios.
+
+
+## 8. Tabla candidata y validación automatizada
+
+Se creó [alias_crosswalk_v2_candidate.csv](alias_crosswalk_v2_candidate.csv) con 30 entradas, slots PC y PS3 separados, destino primario y slot alternativo PS3 candidato. Todas las filas permanecen en estado candidate_review y write_enabled=false.
+
+La validación comprueba PID y slot contra ambos EDIT01, referencias de plantillas, correspondencia espejo y unicidad separada de IDs y slots. Resultado: 30 filas correctas, 9 espejos activos, 9 coincidencias exactas PC↔PS3 para el espejo, cero escrituras habilitadas y cero fallos.
+
+Workflow: https://github.com/Yankeeweb/J-League2009-to-Ps3/actions/runs/46657361320
