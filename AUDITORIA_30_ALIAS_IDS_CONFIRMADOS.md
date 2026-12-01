@@ -104,3 +104,18 @@ La coexistencia de dos copias del mismo jugador en plantillas distintas implica 
 - Workflow exitoso: https://github.com/Yankeeweb/J-League2009-to-Ps3/actions/runs/46646718981
 - Artefacto: alternate-player-id-crosswalk-validation (incluye alias_crosswalk_validation.json).
 - El validador registra las colisiones entre espacios de IDs como diagnósticos, no como fallos, porque las parejas usan PIDs distintos por edición. La salida no autoriza por sí sola la integración.
+
+
+## Auditoría detallada de plantillas y registros (2026-12-01)
+
+Se publicó un informe complementario con las 30 correspondencias, los slots primarios y alternativos de EDIT01 PC/PS3, las referencias de plantillas de unnamed_1160, los dorsales y las listas de unnamed_1163:
+
+- [AUDITORIA_ROSTER_30_ALIAS_IDS.md](AUDITORIA_ROSTER_30_ALIAS_IDS.md)
+
+La validación reproducible final está en https://github.com/Yankeeweb/J-League2009-to-Ps3/actions/runs/46654660363 y el artefacto alternate-player-id-crosswalk-validation.
+
+La lectura correcta de unnamed_1160 es: bloque 0 comienza en el offset absoluto 0x40; cada registro de 216 bytes comienza con el PID Big Endian. El auditor ahora valida 6.308 IDs no nulos, 30/30 IDs primarios y 30/30 alternativos presentes, 30/30 pares con los 26 atributos iguales en unnamed_1160 y en EDIT01 PS3, y cero referencias de plantilla no reservadas sin registro. Los 160 IDs reservados de Crear Jugador aparecen en plantillas y se contabilizan aparte.
+
+Además, en 15 pares ambos registros son idénticos byte por byte entre unnamed_1160 y EDIT01 PS3; en los otros 15, ambos registros tienen exactamente los mismos offsets modificados. En 20 pares los atributos se mantienen iguales entre fuentes y en 10 hay cambios de atributos aplicados simétricamente a las dos copias.
+
+Esta auditoría no autoriza aún la integración automática: hay que preservar las dos referencias de plantilla cuando ambas copias están asignadas y definir la propagación de cambios antes de modificar el importador.
