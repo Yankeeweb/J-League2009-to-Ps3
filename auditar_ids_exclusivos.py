@@ -30,7 +30,7 @@ def norm(value):
 
 def parse_1160(path):
     raw = path.read_bytes()
-    if len(raw) < 16 or raw[4:8] != b"WESYS":
+    if len(raw) < 16 or raw[3:8] != b"WESYS":
         raise ValueError("unnamed_1160.bin: firma WESYS incorrecta.")
     csize, dsize = int.from_bytes(raw[8:12], "big"), int.from_bytes(raw[12:16], "big")
     if 16 + csize > len(raw) or any(raw[16 + csize:]):
