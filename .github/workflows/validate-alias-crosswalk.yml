@@ -1,0 +1,39 @@
+name: Validate alternate player ID crosswalk
+
+on:
+  push:
+    branches:
+      - fix/puente-masivo-ps3-pc
+    paths:
+      - "validar_alias_crosswalk.py"
+      - "auditoria_alias_ids_30_confirmados.csv"
+      - "EDIT01_PS3.bin"
+      - "EDIT01_PC.bin"
+      - "unnamed_1163.bin"
+      - "Fake_Players.txt"
+      - ".github/workflows/validate-alias-crosswalk.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate-alias-crosswalk:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Compile validator
+        run: python -m py_compile validar_alias_crosswalk.py
+      - name: Validate IDs, statistics and collisions
+        run: python validar_alias_crosswalk.py
+      - name: Upload validation report
+        uses: actions/upload-artifact@v4
+        with:
+          name: alternate-player-id-crosswalk-validation
+          path: alias_crosswalk_validation.json
+          if-no-files-found: error
