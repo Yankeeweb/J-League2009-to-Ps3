@@ -5,8 +5,8 @@ Este directorio documenta la auditoría generada por GitHub Actions y conserva e
 ## Artefacto original
 
 - Workflow run: [46638708549 — Audit exclusive player IDs](https://github.com/Yankeeweb/J-League2009-to-Ps3/actions/runs/46638708549)
-- Artefacto: `exclusive-player-id-deep-audit`
-- Archivo: `exclusive-player-id-deep-audit.zip`
+- Artefacto: `exclusive-player-id-audit`
+- Archivo: `exclusive-player-id-audit.zip`
 - Contenido del ZIP:
   - `ambiguous_ids.json`
   - `deep_summary.json`
@@ -16,7 +16,7 @@ Este directorio documenta la auditoría generada por GitHub Actions y conserva e
   - `summary.json`
   - `summary.txt`
 
-Para descargarlo, abrir el enlace de la ejecución, desplazarse hasta **Artifacts** y seleccionar `exclusive-player-id-deep-audit`.
+Para descargarlo, abrir el enlace de la ejecución, desplazarse hasta **Artifacts** y seleccionar `exclusive-player-id-audit`. El artefacto figura con vencimiento el **31 de diciembre de 2026**.
 
 ## Qué contiene
 
