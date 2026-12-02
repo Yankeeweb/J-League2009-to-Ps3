@@ -160,7 +160,7 @@ KNOWN = {
     "MEIAR": ("Marko Marin", "confirmada", "PES 2009 v1.40"),
     "KOTTJIB": ("Umit Korkmaz", "confirmada", "PES 2009 v1.40"),
     "HETANOQUI": ("Henrique", "confirmada", "PES 2009 v1.40"),
-    "OGURA": ("Shinji Ono", "confirmada", "PES 2009 v1.40; PES 2008/2010"),
+    "OGURA": ("Shinji Ono", "discrepancia", "PES 2009 v1.40 lo identifica como Shinji Ono; otras listas/ediciones lo asocian a Masashi Oguro. No resolver sin fijar edición/región."),
     "M D HO": ("Hong Myung-Bo", "confirmada", "PES 2009 v1.40"),
     "ALBERT": ("Alessandro Santos", "confirmada", "PES 2009 v1.40"),
     "STJANORIC": ("Dragan Stojkovic", "confirmada", "PES 2009 v1.40"),
